@@ -352,3 +352,8 @@ Tüm tablo ve grafikler outputs/REPORT.md içinde.
 - %10 FPR eşiği dış sette FPR ~0.01, recall ~0.28–0.31, precision 0.85–0.94 → eşik maçlar arası kayıyor (test 0.17).
 - [KARAR] Rapor §7, sunuma `dis` slaytı (18 slayt), kontroller/sinirlar/sonuc/README/SORU_CEVAP güncellendi.
   external_round_features.csv.gz + external_manifest.json data/processed'ta (repoda; ham veri olmadan değerlendirme çalışır).
+
+### [2026-12-17 16:15] [KARAR] GitHub
+- Kullanıcı özel repoyu kendisi açtı: https://github.com/Metovskii/cs2-cheat-detection. İlk commit c806ac3 push edildi
+  (153 dosya, ~19 MB; ham veri hariç). Yazar: Metovskii + GitHub noreply e-postası (repo-yerel git ayarı).
+  Sunumun son slaytına repo linki eklendi.

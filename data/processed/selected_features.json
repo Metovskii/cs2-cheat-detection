@@ -1,0 +1,104 @@
+{
+  "k": 10,
+  "best_k": 12,
+  "selection_rule": "1-SE kuralı, KNN/RF/XGB ort. dengeli AUC, 3x5 gruplu CV (dev)",
+  "selected_features": [
+    "survival_ratio",
+    "accuracy",
+    "airborne_ratio",
+    "hidden_track_ratio",
+    "xhair_hidden_err_median",
+    "unspotted_kills",
+    "head_hits",
+    "damage",
+    "velocity_mean",
+    "shots"
+  ],
+  "full_ranking_non_redundant": [
+    "survival_ratio",
+    "accuracy",
+    "airborne_ratio",
+    "hidden_track_ratio",
+    "xhair_hidden_err_median",
+    "unspotted_kills",
+    "head_hits",
+    "damage",
+    "velocity_mean",
+    "shots",
+    "unseen_first_hits",
+    "aim_speed_p99",
+    "wallbang_kills",
+    "aim_speed_mean",
+    "aim_still_ratio",
+    "snap_rate",
+    "mouse_active_ratio",
+    "aim_no_mouse_ratio"
+  ],
+  "fold_stability": {
+    "survival_ratio": 14,
+    "accuracy": 15,
+    "airborne_ratio": 15,
+    "hidden_track_ratio": 15,
+    "xhair_hidden_err_median": 15,
+    "unspotted_kills": 15,
+    "head_hits": 7,
+    "damage": 15,
+    "velocity_mean": 10,
+    "shots": 12,
+    "unseen_first_hits": 13,
+    "aim_speed_p99": 0,
+    "wallbang_kills": 0,
+    "aim_speed_mean": 0,
+    "aim_still_ratio": 0,
+    "snap_rate": 0,
+    "mouse_active_ratio": 0,
+    "aim_no_mouse_ratio": 0
+  },
+  "redundant_pairs": [
+    [
+      "aim_speed_mean",
+      "aim_speed_p95",
+      0.946
+    ],
+    [
+      "aim_speed_mean",
+      "aim_accel_p95",
+      0.857
+    ],
+    [
+      "aim_speed_p95",
+      "aim_accel_p95",
+      0.867
+    ],
+    [
+      "survival_ratio",
+      "died",
+      -0.918
+    ],
+    [
+      "kills",
+      "damage",
+      0.869
+    ],
+    [
+      "hs_kills",
+      "head_hits",
+      0.916
+    ],
+    [
+      "damage",
+      "gun_hits",
+      0.905
+    ],
+    [
+      "damage",
+      "first_hits",
+      0.93
+    ],
+    [
+      "gun_hits",
+      "first_hits",
+      0.97
+    ]
+  ]
+}

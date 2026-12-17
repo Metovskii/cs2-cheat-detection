@@ -1,0 +1,4 @@
+model,dengeli_auc,kd_dengeli_auc,fark,fark_ci_alt,fark_ci_ust,p_model_daha_iyi
+KNN,0.8697,0.8447,0.0261,-0.0201,0.0735,0.871
+RandomForest,0.8657,0.8447,0.0224,-0.0206,0.0632,0.865
+XGBoost,0.8705,0.8447,0.0275,-0.0209,0.0744,0.883

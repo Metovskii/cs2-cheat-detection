@@ -1,0 +1,4 @@
+2026-12-17 15:05:24 | INFO    | T7 Birikimli nişangah feature'ları (dev 3x5 gruplu CV, XGBoost). Round eksik oranları: {'cum_prefire_err_median': 0.101, 'cum_time_to_target_median': 0.137, 'cum_xhair_vis_err_median': 0.101, 'cum_prehit_err_median': 0.143}
+                                  dengeli  dengeli_std  capraz  mac_ici  kisayol
+seçilen 10 feature                  0.895        0.031   0.858    0.931    0.512
++ 4 birikimli nişangah feature'ı    0.874        0.039   0.841    0.908    0.477

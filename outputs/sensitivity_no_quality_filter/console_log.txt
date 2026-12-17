@@ -1,0 +1,524 @@
+2026-12-17 13:48:38 | INFO    | Orkestratör başladı. Adımlar: ['split', 'round_features', 'design', 'preprocess', 'analysis', 'compare', 'final_test']
+2026-12-17 13:48:38 | INFO    | ======================================================================
+2026-12-17 13:48:38 | INFO    | ADIM BAŞLADI: split
+2026-12-17 13:48:38 | INFO    | with_cheater_present: 80 dev, 20 test maçı
+2026-12-17 13:48:38 | INFO    | no_cheater_present: 70 dev, 18 test maçı
+2026-12-17 13:48:38 | INFO    | ADIM BİTTİ: split (0.0 sn)
+2026-12-17 13:48:38 | INFO    | ======================================================================
+2026-12-17 13:48:38 | INFO    | ADIM BAŞLADI: round_features
+2026-12-17 13:48:41 | INFO    | with_cheater_present/0: 137 oyuncu-round, 10 oyuncu, 2 hileci
+2026-12-17 13:48:41 | INFO    | with_cheater_present/2: 117 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:48:41 | INFO    | with_cheater_present/3: 126 oyuncu-round, 10 oyuncu, 7 hileci
+2026-12-17 13:48:41 | INFO    | with_cheater_present/4: 140 oyuncu-round, 10 oyuncu, 6 hileci
+2026-12-17 13:48:42 | INFO    | with_cheater_present/5: 139 oyuncu-round, 10 oyuncu, 8 hileci
+2026-12-17 13:48:43 | INFO    | with_cheater_present/6: 139 oyuncu-round, 10 oyuncu, 9 hileci
+2026-12-17 13:48:43 | INFO    | with_cheater_present/8: 60 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:48:43 | INFO    | with_cheater_present/11: 125 oyuncu-round, 10 oyuncu, 7 hileci
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: All-NaN slice encountered
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: Mean of empty slice
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+2026-12-17 13:48:43 | INFO    | with_cheater_present/12: 120 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:48:44 | INFO    | with_cheater_present/14: 130 oyuncu-round, 10 oyuncu, 8 hileci
+2026-12-17 13:48:44 | INFO    | with_cheater_present/15: 140 oyuncu-round, 10 oyuncu, 3 hileci
+2026-12-17 13:48:44 | INFO    | with_cheater_present/17: 29 oyuncu-round, 10 oyuncu, 2 hileci
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: All-NaN slice encountered
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: Mean of empty slice
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+2026-12-17 13:48:45 | INFO    | with_cheater_present/19: 150 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:48:45 | INFO    | with_cheater_present/26: 150 oyuncu-round, 10 oyuncu, 7 hileci
+2026-12-17 13:48:45 | INFO    | with_cheater_present/29: 83 oyuncu-round, 10 oyuncu, 7 hileci
+2026-12-17 13:48:46 | INFO    | with_cheater_present/32: 140 oyuncu-round, 10 oyuncu, 2 hileci
+2026-12-17 13:48:47 | INFO    | with_cheater_present/34: 140 oyuncu-round, 10 oyuncu, 8 hileci
+2026-12-17 13:48:47 | INFO    | with_cheater_present/35: 130 oyuncu-round, 10 oyuncu, 2 hileci
+2026-12-17 13:48:47 | INFO    | with_cheater_present/39: 130 oyuncu-round, 10 oyuncu, 7 hileci
+2026-12-17 13:48:47 | INFO    | with_cheater_present/40: 30 oyuncu-round, 10 oyuncu, 3 hileci
+2026-12-17 13:48:49 | INFO    | with_cheater_present/42: 149 oyuncu-round, 10 oyuncu, 8 hileci
+2026-12-17 13:48:49 | INFO    | with_cheater_present/45: 68 oyuncu-round, 10 oyuncu, 7 hileci
+2026-12-17 13:48:49 | INFO    | with_cheater_present/47: 62 oyuncu-round, 10 oyuncu, 3 hileci
+2026-12-17 13:48:49 | INFO    | with_cheater_present/49: 120 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:48:49 | INFO    | with_cheater_present/50: 130 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:48:49 | INFO    | with_cheater_present/54: 40 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:48:51 | INFO    | with_cheater_present/55: 159 oyuncu-round, 10 oyuncu, 6 hileci
+2026-12-17 13:48:51 | INFO    | with_cheater_present/56: 130 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:48:51 | INFO    | with_cheater_present/59: 150 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:48:51 | INFO    | with_cheater_present/61: 140 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:48:52 | INFO    | with_cheater_present/62: 169 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:48:52 | INFO    | with_cheater_present/64: 140 oyuncu-round, 10 oyuncu, 6 hileci
+2026-12-17 13:48:53 | INFO    | with_cheater_present/67: 150 oyuncu-round, 10 oyuncu, 8 hileci
+2026-12-17 13:48:53 | INFO    | with_cheater_present/73: 80 oyuncu-round, 10 oyuncu, 1 hileci
+2026-12-17 13:48:54 | INFO    | with_cheater_present/85: 130 oyuncu-round, 10 oyuncu, 2 hileci
+2026-12-17 13:48:54 | INFO    | with_cheater_present/93: 63 oyuncu-round, 10 oyuncu, 6 hileci
+2026-12-17 13:48:54 | INFO    | with_cheater_present/96: 141 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:48:54 | INFO    | with_cheater_present/100: 80 oyuncu-round, 10 oyuncu, 1 hileci
+2026-12-17 13:48:54 | INFO    | with_cheater_present/104: 70 oyuncu-round, 10 oyuncu, 6 hileci
+2026-12-17 13:48:55 | INFO    | with_cheater_present/105: 130 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:48:55 | INFO    | with_cheater_present/113: 130 oyuncu-round, 10 oyuncu, 3 hileci
+2026-12-17 13:48:55 | INFO    | with_cheater_present/114: 110 oyuncu-round, 10 oyuncu, 3 hileci
+2026-12-17 13:48:56 | INFO    | with_cheater_present/115: 160 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:48:56 | INFO    | with_cheater_present/116: 67 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:48:57 | INFO    | with_cheater_present/120: 130 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:48:57 | INFO    | with_cheater_present/121: 130 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:48:57 | INFO    | with_cheater_present/125: 30 oyuncu-round, 10 oyuncu, 7 hileci
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: All-NaN slice encountered
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: Mean of empty slice
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+2026-12-17 13:48:58 | INFO    | with_cheater_present/130: 130 oyuncu-round, 10 oyuncu, 3 hileci
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: All-NaN slice encountered
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: Mean of empty slice
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: All-NaN slice encountered
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: Mean of empty slice
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: All-NaN slice encountered
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: Mean of empty slice
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: All-NaN slice encountered
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: Mean of empty slice
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: All-NaN slice encountered
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: Mean of empty slice
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: All-NaN slice encountered
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: Mean of empty slice
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+2026-12-17 13:48:58 | INFO    | with_cheater_present/133: 130 oyuncu-round, 10 oyuncu, 3 hileci
+2026-12-17 13:48:58 | INFO    | with_cheater_present/136: 40 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:48:58 | INFO    | with_cheater_present/139: 70 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:48:59 | INFO    | with_cheater_present/140: 139 oyuncu-round, 10 oyuncu, 6 hileci
+2026-12-17 13:48:59 | INFO    | with_cheater_present/142: 40 oyuncu-round, 10 oyuncu, 3 hileci
+2026-12-17 13:48:59 | INFO    | with_cheater_present/144: 112 oyuncu-round, 10 oyuncu, 3 hileci
+2026-12-17 13:48:59 | INFO    | with_cheater_present/150: 140 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:49:00 | INFO    | with_cheater_present/151: 118 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:49:01 | INFO    | with_cheater_present/152: 149 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:49:01 | INFO    | with_cheater_present/154: 140 oyuncu-round, 10 oyuncu, 3 hileci
+2026-12-17 13:49:01 | INFO    | with_cheater_present/163: 130 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:49:01 | INFO    | with_cheater_present/165: 48 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:49:02 | INFO    | with_cheater_present/167: 118 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:49:03 | INFO    | with_cheater_present/171: 94 oyuncu-round, 10 oyuncu, 1 hileci
+2026-12-17 13:49:03 | INFO    | with_cheater_present/186: 110 oyuncu-round, 10 oyuncu, 1 hileci
+2026-12-17 13:49:03 | INFO    | with_cheater_present/191: 115 oyuncu-round, 10 oyuncu, 8 hileci
+2026-12-17 13:49:03 | INFO    | with_cheater_present/192: 130 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:49:04 | INFO    | with_cheater_present/193: 130 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:49:04 | INFO    | with_cheater_present/194: 127 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:49:05 | INFO    | with_cheater_present/196: 130 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:49:05 | INFO    | with_cheater_present/197: 10 oyuncu-round, 10 oyuncu, 6 hileci
+2026-12-17 13:49:05 | INFO    | with_cheater_present/201: 130 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:49:05 | INFO    | with_cheater_present/202: 130 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:49:06 | INFO    | with_cheater_present/203: 110 oyuncu-round, 10 oyuncu, 6 hileci
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: All-NaN slice encountered
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: Mean of empty slice
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+2026-12-17 13:49:06 | INFO    | with_cheater_present/204: 130 oyuncu-round, 10 oyuncu, 5 hileci
+2026-12-17 13:49:07 | INFO    | with_cheater_present/205: 160 oyuncu-round, 10 oyuncu, 7 hileci
+2026-12-17 13:49:07 | INFO    | with_cheater_present/211: 111 oyuncu-round, 10 oyuncu, 7 hileci
+2026-12-17 13:49:07 | INFO    | with_cheater_present/212: 106 oyuncu-round, 9 oyuncu, 7 hileci
+2026-12-17 13:49:07 | INFO    | with_cheater_present/214: 60 oyuncu-round, 10 oyuncu, 6 hileci
+2026-12-17 13:49:08 | INFO    | with_cheater_present/218: 130 oyuncu-round, 10 oyuncu, 6 hileci
+2026-12-17 13:49:09 | INFO    | with_cheater_present/224: 130 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:49:09 | INFO    | with_cheater_present/232: 83 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:49:09 | INFO    | with_cheater_present/235: 10 oyuncu-round, 10 oyuncu, 2 hileci
+2026-12-17 13:49:09 | INFO    | with_cheater_present/236: 120 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:49:09 | INFO    | with_cheater_present/244: 70 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:49:09 | INFO    | with_cheater_present/245: 130 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:49:10 | INFO    | with_cheater_present/246: 130 oyuncu-round, 10 oyuncu, 6 hileci
+2026-12-17 13:49:10 | INFO    | with_cheater_present/247: 130 oyuncu-round, 10 oyuncu, 6 hileci
+2026-12-17 13:49:11 | INFO    | with_cheater_present/251: 124 oyuncu-round, 10 oyuncu, 6 hileci
+2026-12-17 13:49:11 | INFO    | with_cheater_present/253: 70 oyuncu-round, 10 oyuncu, 3 hileci
+2026-12-17 13:49:12 | INFO    | with_cheater_present/267: 118 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:49:12 | INFO    | with_cheater_present/269: 130 oyuncu-round, 10 oyuncu, 6 hileci
+2026-12-17 13:49:12 | INFO    | with_cheater_present/276: 39 oyuncu-round, 10 oyuncu, 1 hileci
+2026-12-17 13:49:13 | INFO    | with_cheater_present/278: 130 oyuncu-round, 10 oyuncu, 3 hileci
+2026-12-17 13:49:13 | INFO    | with_cheater_present/280: 20 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:49:14 | INFO    | with_cheater_present/285: 123 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:49:14 | INFO    | with_cheater_present/287: 140 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:49:14 | INFO    | with_cheater_present/291: 9 oyuncu-round, 9 oyuncu, 1 hileci
+2026-12-17 13:49:14 | INFO    | with_cheater_present/292: 108 oyuncu-round, 10 oyuncu, 1 hileci
+2026-12-17 13:49:14 | INFO    | with_cheater_present/304: 128 oyuncu-round, 10 oyuncu, 4 hileci
+2026-12-17 13:49:16 | INFO    | with_cheater_present/315: 180 oyuncu-round, 10 oyuncu, 7 hileci
+2026-12-17 13:49:16 | INFO    | with_cheater_present/316: 89 oyuncu-round, 10 oyuncu, 2 hileci
+2026-12-17 13:49:16 | INFO    | no_cheater_present/0: 16 oyuncu-round, 8 oyuncu, 0 hileci
+2026-12-17 13:49:16 | INFO    | no_cheater_present/8: 18 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:16 | INFO    | no_cheater_present/19: 90 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:17 | INFO    | no_cheater_present/46: 118 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:17 | INFO    | no_cheater_present/51: 79 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:18 | INFO    | no_cheater_present/60: 139 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:18 | INFO    | no_cheater_present/61: 130 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:18 | INFO    | no_cheater_present/62: 115 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:18 | INFO    | no_cheater_present/63: 10 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:18 | INFO    | no_cheater_present/64: 88 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:18 | INFO    | no_cheater_present/65: 48 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:20 | INFO    | no_cheater_present/66: 160 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:20 | INFO    | no_cheater_present/67: 130 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:20 | INFO    | no_cheater_present/68: 130 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:20 | INFO    | no_cheater_present/69: 20 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:21 | INFO    | no_cheater_present/70: 150 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:21 | INFO    | no_cheater_present/71: 130 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:21 | INFO    | no_cheater_present/72: 130 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:21 | INFO    | no_cheater_present/73: 130 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:22 | INFO    | no_cheater_present/74: 128 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:22 | INFO    | no_cheater_present/75: 140 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:22 | INFO    | no_cheater_present/76: 30 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:22 | INFO    | no_cheater_present/77: 110 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:22 | INFO    | no_cheater_present/78: 130 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:23 | INFO    | no_cheater_present/79: 108 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:23 | INFO    | no_cheater_present/80: 58 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:23 | INFO    | no_cheater_present/81: 29 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:23 | INFO    | no_cheater_present/82: 10 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:23 | INFO    | no_cheater_present/83: 40 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:24 | INFO    | no_cheater_present/85: 130 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:24 | INFO    | no_cheater_present/86: 100 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:25 | INFO    | no_cheater_present/88: 130 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:25 | INFO    | no_cheater_present/89: 132 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:25 | INFO    | no_cheater_present/90: 50 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:27 | INFO    | no_cheater_present/93: 140 oyuncu-round, 10 oyuncu, 0 hileci
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: All-NaN slice encountered
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: Mean of empty slice
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+2026-12-17 13:49:27 | INFO    | no_cheater_present/96: 140 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:27 | INFO    | no_cheater_present/97: 140 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:27 | INFO    | no_cheater_present/98: 128 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:28 | INFO    | no_cheater_present/100: 130 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:28 | INFO    | no_cheater_present/101: 129 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:29 | INFO    | no_cheater_present/103: 140 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:29 | INFO    | no_cheater_present/104: 134 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:29 | INFO    | no_cheater_present/105: 49 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:29 | INFO    | no_cheater_present/131: 36 oyuncu-round, 9 oyuncu, 0 hileci
+2026-12-17 13:49:31 | INFO    | no_cheater_present/143: 78 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:31 | INFO    | no_cheater_present/154: 39 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:31 | INFO    | no_cheater_present/166: 70 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:31 | INFO    | no_cheater_present/167: 30 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:31 | INFO    | no_cheater_present/184: 25 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:31 | INFO    | no_cheater_present/200: 36 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:31 | INFO    | no_cheater_present/212: 27 oyuncu-round, 9 oyuncu, 0 hileci
+2026-12-17 13:49:32 | INFO    | no_cheater_present/233: 130 oyuncu-round, 10 oyuncu, 0 hileci
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: All-NaN slice encountered
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+D:\Projects\CS2CheatDetection\src\round_features.py:253: RuntimeWarning: Mean of empty slice
+  r["prekill_flick_mean"] = float(np.nanmean([np.nanmax(sp[max(t - 16, 0):t + 1, i]) for t in kt]))
+2026-12-17 13:49:32 | INFO    | no_cheater_present/234: 149 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:32 | INFO    | no_cheater_present/237: 139 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:33 | INFO    | no_cheater_present/241: 159 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:34 | INFO    | no_cheater_present/242: 128 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:34 | INFO    | no_cheater_present/245: 90 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:35 | INFO    | no_cheater_present/247: 129 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:35 | INFO    | no_cheater_present/248: 49 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:35 | INFO    | no_cheater_present/249: 60 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:36 | INFO    | no_cheater_present/250: 130 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:36 | INFO    | no_cheater_present/251: 140 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:37 | INFO    | no_cheater_present/252: 170 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:37 | INFO    | no_cheater_present/253: 140 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:37 | INFO    | no_cheater_present/257: 20 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:39 | INFO    | no_cheater_present/279: 160 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:39 | INFO    | no_cheater_present/290: 130 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:39 | INFO    | no_cheater_present/298: 50 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:39 | INFO    | no_cheater_present/328: 86 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:39 | INFO    | no_cheater_present/329: 82 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:40 | INFO    | no_cheater_present/345: 144 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:40 | INFO    | no_cheater_present/347: 126 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:40 | INFO    | no_cheater_present/352: 60 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:41 | INFO    | no_cheater_present/365: 146 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:41 | INFO    | no_cheater_present/367: 77 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:42 | INFO    | no_cheater_present/368: 128 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:42 | INFO    | no_cheater_present/390: 100 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:43 | INFO    | no_cheater_present/391: 113 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:43 | INFO    | no_cheater_present/394: 94 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:44 | INFO    | no_cheater_present/411: 145 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:45 | INFO    | no_cheater_present/418: 140 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:45 | INFO    | no_cheater_present/424: 117 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:45 | INFO    | no_cheater_present/425: 130 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:45 | INFO    | no_cheater_present/426: 29 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:47 | INFO    | no_cheater_present/441: 121 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:47 | INFO    | no_cheater_present/455: 0 oyuncu-round, 0 oyuncu, 0 hileci
+2026-12-17 13:49:47 | INFO    | no_cheater_present/468: 93 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:47 | INFO    | no_cheater_present/469: 30 oyuncu-round, 10 oyuncu, 0 hileci
+2026-12-17 13:49:49 | INFO    | Toplam 19602 oyuncu-round, 1864 oyuncu-maç (464 hileci), 187 maç, 33 aday feature
+2026-12-17 13:49:49 | INFO    | Eksik oranları:
+snap_rate                  0.080
+xhair_vis_err_median       0.585
+xhair_hidden_err_median    0.104
+hidden_track_ratio         0.117
+prefire_err_median         0.585
+time_to_target_median      0.643
+prehit_err_median          0.574
+accuracy                   0.424
+head_hit_ratio             0.574
+reaction_time_median       0.784
+kill_distance_mean         0.685
+prekill_flick_mean         0.685
+2026-12-17 13:49:49 | INFO    | ADIM BİTTİ: round_features (71.1 sn)
+2026-12-17 13:49:49 | INFO    | ======================================================================
+2026-12-17 13:49:49 | INFO    | ADIM BAŞLADI: design
+2026-12-17 13:49:51 | INFO    | Kısayol teşhisi (round düzeyi, dev; medyan |AUC−0.5|):
+        baglam_gucu  sinyal_gucu
+tip                             
+göreli        0.056        0.130
+ham           0.076        0.153
+2026-12-17 13:49:51 | INFO    | Bağlamı en çok taşıyan 10 feature:
+           feature  mac_tipi_auc  mac_ici_auc
+            damage         0.352        0.664
+        first_hits         0.356        0.656
+          gun_hits         0.359        0.637
+             shots         0.378        0.549
+          rel_died         0.620        0.337
+             kills         0.388        0.659
+     aim_accel_p95         0.399        0.559
+ unseen_first_hits         0.406        0.679
+rel_survival_ratio         0.408        0.664
+     rel_head_hits         0.414        0.660
+2026-12-17 13:50:00 | INFO    | [clean_matches | raw] RandomForest: dengeli=0.888 (çapraz=0.863, maç-içi=0.913, çapraz PR=0.739) | dürüstlerde maç-tipi AUC=0.568
+2026-12-17 13:50:06 | INFO    | [clean_matches | raw] XGBoost: dengeli=0.880 (çapraz=0.856, maç-içi=0.904, çapraz PR=0.746) | dürüstlerde maç-tipi AUC=0.564
+2026-12-17 13:50:13 | INFO    | [clean_matches | relative] RandomForest: dengeli=0.883 (çapraz=0.869, maç-içi=0.896, çapraz PR=0.745) | dürüstlerde maç-tipi AUC=0.594
+2026-12-17 13:50:16 | INFO    | [clean_matches | relative] XGBoost: dengeli=0.874 (çapraz=0.861, maç-içi=0.886, çapraz PR=0.748) | dürüstlerde maç-tipi AUC=0.596
+2026-12-17 13:50:30 | INFO    | [clean_matches | both] RandomForest: dengeli=0.886 (çapraz=0.870, maç-içi=0.901, çapraz PR=0.762) | dürüstlerde maç-tipi AUC=0.602
+2026-12-17 13:50:38 | INFO    | [clean_matches | both] XGBoost: dengeli=0.875 (çapraz=0.864, maç-içi=0.887, çapraz PR=0.756) | dürüstlerde maç-tipi AUC=0.602
+2026-12-17 13:50:48 | INFO    | [all | raw] RandomForest: dengeli=0.897 (çapraz=0.860, maç-içi=0.935, çapraz PR=0.723) | dürüstlerde maç-tipi AUC=0.494
+2026-12-17 13:50:54 | INFO    | [all | raw] XGBoost: dengeli=0.896 (çapraz=0.857, maç-içi=0.935, çapraz PR=0.731) | dürüstlerde maç-tipi AUC=0.493
+2026-12-17 13:51:02 | INFO    | [all | relative] RandomForest: dengeli=0.896 (çapraz=0.862, maç-içi=0.930, çapraz PR=0.720) | dürüstlerde maç-tipi AUC=0.494
+2026-12-17 13:51:06 | INFO    | [all | relative] XGBoost: dengeli=0.893 (çapraz=0.859, maç-içi=0.928, çapraz PR=0.718) | dürüstlerde maç-tipi AUC=0.517
+2026-12-17 13:51:22 | INFO    | [all | both] RandomForest: dengeli=0.898 (çapraz=0.863, maç-içi=0.933, çapraz PR=0.728) | dürüstlerde maç-tipi AUC=0.522
+2026-12-17 13:51:30 | INFO    | [all | both] XGBoost: dengeli=0.891 (çapraz=0.857, maç-içi=0.924, çapraz PR=0.726) | dürüstlerde maç-tipi AUC=0.539
+2026-12-17 13:51:30 | INFO    | Tasarım ızgarası (RF+XGB ort.):
+                            balanced_auc  cross_auc  within_auc  honest_match_type_auc
+strateji      feature_seti                                                            
+all           both                 0.894      0.860       0.929                  0.531
+              raw                  0.897      0.858       0.935                  0.493
+              relative             0.895      0.861       0.929                  0.505
+clean_matches both                 0.881      0.867       0.894                  0.602
+              raw                  0.884      0.859       0.908                  0.566
+              relative             0.878      0.865       0.891                  0.595
+2026-12-17 13:51:30 | INFO    | SEÇİLEN TASARIM: strateji=all, feature seti=raw
+2026-12-17 13:51:30 | INFO    | ADIM BİTTİ: design (101.3 sn)
+2026-12-17 13:51:30 | INFO    | ======================================================================
+2026-12-17 13:51:30 | INFO    | ADIM BAŞLADI: preprocess
+2026-12-17 13:51:30 | INFO    | Feature seti: raw (33 aday)
+2026-12-17 13:51:30 | INFO    | Ham: 19602 oyuncu-round; 3 round'dan kısa maçlar çıkarıldı: ['no_0', 'no_257', 'no_63', 'no_69', 'no_8', 'no_82', 'wi_197', 'wi_235', 'wi_280', 'wi_291']
+2026-12-17 13:51:30 | INFO    | Tasarım: strateji=all, feature seti=raw
+2026-12-17 13:51:31 | INFO    | [dev] 15281 oyuncu-round (4400 pozitif), 1417 oyuncu-maç (370 hileci), 142 maç
+2026-12-17 13:51:31 | INFO    | [test] 4178 oyuncu-round (1017 pozitif), 350 oyuncu-maç (81 hileci), 35 maç
+2026-12-17 13:51:31 | INFO    | Dev'de eksik oranı >%50 → atıldı: {'xhair_vis_err_median': 0.578, 'prefire_err_median': 0.578, 'time_to_target_median': 0.636, 'prehit_err_median': 0.564, 'head_hit_ratio': 0.564, 'reaction_time_median': 0.776, 'kill_distance_mean': 0.68, 'prekill_flick_mean': 0.68}
+2026-12-17 13:51:31 | INFO    | Dev'de yarı-sabit (tek değer >%95) → atıldı: {}
+2026-12-17 13:51:31 | INFO    | |skew|>1 olan 18/25 feature → Yeo-Johnson + z-score
+2026-12-17 13:51:35 | INFO    | ADIM BİTTİ: preprocess (4.6 sn)
+2026-12-17 13:51:35 | INFO    | ======================================================================
+2026-12-17 13:51:35 | INFO    | ADIM BAŞLADI: analysis
+2026-12-17 13:51:36 | INFO    | Tek değişkenli (round düzeyi, dev): 23/25 BH p<0.05; |AUC-0.5|>0.1 olan: 10
+2026-12-17 13:51:36 | INFO    | 
+                feature    auc       direction  p_adj_BH  mutual_info  missing_rate
+               accuracy 0.6676 hilecide yüksek    0.0000       0.0494        0.4173
+         airborne_ratio 0.6381 hilecide yüksek    0.0000       0.0315        0.0000
+                   died 0.3633  hilecide düşük    0.0000       0.0331        0.0000
+         survival_ratio 0.6348 hilecide yüksek    0.0000       0.0240        0.0000
+     hidden_track_ratio 0.6289 hilecide yüksek    0.0000       0.0311        0.1169
+xhair_hidden_err_median 0.3734  hilecide düşük    0.0000       0.0248        0.1037
+      unseen_first_hits 0.6244 hilecide yüksek    0.0000       0.0337        0.0000
+        unspotted_kills 0.6220 hilecide yüksek    0.0000       0.0350        0.0000
+              head_hits 0.6136 hilecide yüksek    0.0000       0.0162        0.0000
+               hs_kills 0.6091 hilecide yüksek    0.0000       0.0341        0.0000
+                  kills 0.5944 hilecide yüksek    0.0000       0.0225        0.0000
+         wallbang_kills 0.5924 hilecide yüksek    0.0000       0.0285        0.0000
+                 damage 0.5890 hilecide yüksek    0.0000       0.0274        0.0000
+          velocity_mean 0.5883 hilecide yüksek    0.0000       0.0128        0.0000
+             first_hits 0.5722 hilecide yüksek    0.0000       0.0044        0.0000
+          aim_speed_p99 0.4491  hilecide düşük    0.0000       0.0103        0.0000
+               gun_hits 0.5448 hilecide yüksek    0.0000       0.0096        0.0000
+              snap_rate 0.4555  hilecide düşük    0.0000       0.0076        0.0789
+                  shots 0.4587  hilecide düşük    0.0000       0.0300        0.0000
+          aim_speed_p95 0.4609  hilecide düşük    0.0000       0.0110        0.0000
+         aim_speed_mean 0.4776  hilecide düşük    0.0000       0.0208        0.0000
+     mouse_active_ratio 0.5219 hilecide yüksek    0.0000       0.0149        0.0000
+     aim_no_mouse_ratio 0.4889  hilecide düşük    0.0152       0.0070        0.0000
+          aim_accel_p95 0.4933  hilecide düşük    0.1992       0.0043        0.0000
+        aim_still_ratio 0.4974  hilecide düşük    0.6127       0.0030        0.0000
+2026-12-17 13:51:36 | INFO    | |rho|>0.85 gereksiz çiftler: [('aim_speed_mean', 'aim_speed_p95', 0.938), ('aim_speed_mean', 'aim_accel_p95', 0.861), ('aim_speed_p95', 'aim_accel_p95', 0.867), ('survival_ratio', 'died', -0.921), ('kills', 'damage', 0.875), ('hs_kills', 'head_hits', 0.918), ('damage', 'gun_hits', 0.91), ('damage', 'first_hits', 0.934), ('gun_hits', 'first_hits', 0.975)]
+2026-12-17 13:51:37 | INFO    | k seçimi: 3x5 = 15 gruplu fold
+2026-12-17 13:51:52 | INFO    | Gereksizlik sonrası aday sayısı: [16, 17, 18] → k: [3, 5, 8, 10, 12, 15, 16]
+2026-12-17 13:52:18 | INFO    | k= 3 dengeli AUC: KNN=0.820, RandomForest=0.836, XGBoost=0.853, IsolationForest=0.665
+2026-12-17 13:52:50 | INFO    | k= 5 dengeli AUC: KNN=0.859, RandomForest=0.873, XGBoost=0.880, IsolationForest=0.689
+2026-12-17 13:53:29 | INFO    | k= 8 dengeli AUC: KNN=0.871, RandomForest=0.884, XGBoost=0.888, IsolationForest=0.744
+2026-12-17 13:54:14 | INFO    | k=10 dengeli AUC: KNN=0.879, RandomForest=0.892, XGBoost=0.894, IsolationForest=0.750
+2026-12-17 13:55:04 | INFO    | k=12 dengeli AUC: KNN=0.881, RandomForest=0.894, XGBoost=0.895, IsolationForest=0.759
+2026-12-17 13:56:04 | INFO    | k=15 dengeli AUC: KNN=0.884, RandomForest=0.896, XGBoost=0.897, IsolationForest=0.778
+2026-12-17 13:57:06 | INFO    | k=16 dengeli AUC: KNN=0.884, RandomForest=0.897, XGBoost=0.898, IsolationForest=0.777
+2026-12-17 13:57:06 | INFO    | k eğrisi (denetimli 3 model ort. dengeli AUC):
+      mean     std  count      se
+k                                
+3   0.8365  0.0198     15  0.0051
+5   0.8710  0.0208     15  0.0054
+8   0.8813  0.0166     15  0.0043
+10  0.8882  0.0164     15  0.0042
+12  0.8902  0.0166     15  0.0043
+15  0.8927  0.0170     15  0.0044
+16  0.8929  0.0166     15  0.0043
+2026-12-17 13:57:06 | INFO    | En iyi k=16 (0.893); 1-SE eşiği=0.889 → SEÇİLEN k=12
+2026-12-17 13:57:08 | INFO    | Seçilen 12 feature: ['accuracy', 'airborne_ratio', 'hidden_track_ratio', 'survival_ratio', 'xhair_hidden_err_median', 'unspotted_kills', 'unseen_first_hits', 'shots', 'velocity_mean', 'hs_kills', 'damage', 'wallbang_kills']
+2026-12-17 13:57:08 | INFO    | Fold kararlılığı (/15): {'accuracy': 15, 'airborne_ratio': 15, 'hidden_track_ratio': 13, 'survival_ratio': 15, 'xhair_hidden_err_median': 15, 'unspotted_kills': 15, 'unseen_first_hits': 15, 'shots': 15, 'velocity_mean': 15, 'hs_kills': 4, 'damage': 15, 'wallbang_kills': 14, 'aim_speed_p99': 6, 'mouse_active_ratio': 0, 'aim_speed_mean': 0, 'snap_rate': 0, 'aim_still_ratio': 0, 'aim_no_mouse_ratio': 0}
+2026-12-17 13:57:08 | INFO    | ADIM BİTTİ: analysis (332.6 sn)
+2026-12-17 13:57:08 | INFO    | ======================================================================
+2026-12-17 13:57:08 | INFO    | ADIM BAŞLADI: compare
+2026-12-17 13:57:26 | INFO    | Tuning KNN: {'n_neighbors': 15, 'weights': 'distance'} (iç CV round PR-AUC=0.530)
+2026-12-17 13:57:40 | INFO    | Tuning RandomForest: {'max_depth': 6, 'min_samples_leaf': 1} (iç CV round PR-AUC=0.580)
+2026-12-17 13:57:50 | INFO    | Tuning XGBoost: {'learning_rate': 0.05, 'max_depth': 2} (iç CV round PR-AUC=0.584)
+2026-12-17 13:58:08 | INFO    | Tekrar 1/5 tamam
+2026-12-17 13:58:26 | INFO    | Tekrar 2/5 tamam
+2026-12-17 13:58:44 | INFO    | Tekrar 3/5 tamam
+2026-12-17 13:59:02 | INFO    | Tekrar 4/5 tamam
+2026-12-17 13:59:20 | INFO    | Tekrar 5/5 tamam
+2026-12-17 13:59:20 | INFO    | Birleştirme yöntemi karşılaştırması (dengeli AUC):
+model       IsolationForest     KNN  RandomForest  XGBoost  denetimli_ort
+aggregator                                                               
+max                  0.8328  0.8524        0.8845   0.8846         0.8738
+mean                 0.7649  0.8889        0.8940   0.8933         0.8921
+median               0.7160  0.8763        0.8779   0.8796         0.8779
+p75                  0.7999  0.8826        0.8899   0.8918         0.8881
+top3_mean            0.8403  0.8725        0.8874   0.8874         0.8824
+2026-12-17 13:59:20 | INFO    | Seçilen birleştirme: mean
+2026-12-17 13:59:20 | INFO    | 5x5 CV özeti (oyuncu düzeyi, mean birleştirme):
+                balanced_auc        cross_auc        within_auc        cross_pr_auc        honest_match_type_auc       
+                        mean    std      mean    std       mean    std         mean    std                  mean    std
+model                                                                                                                  
+IsolationForest        0.765  0.034     0.677  0.043      0.853  0.031        0.537  0.045                 0.274  0.036
+KNN                    0.889  0.031     0.852  0.043      0.925  0.026        0.684  0.077                 0.487  0.055
+RandomForest           0.894  0.029     0.847  0.043      0.941  0.020        0.684  0.073                 0.476  0.054
+XGBoost                0.893  0.029     0.847  0.044      0.940  0.021        0.686  0.077                 0.497  0.058
+2026-12-17 13:59:20 | INFO    | Friedman: chi2=49.80, p=8.812e-11
+2026-12-17 13:59:20 | INFO    | İkili düzeltilmiş t-testleri (dengeli AUC, Holm):
+           A               B  fark_ort       t      p  p_holm  anlamli_0.05
+         KNN    RandomForest   -0.0051 -1.0506 0.3039  0.9117         False
+         KNN         XGBoost   -0.0044 -0.8257 0.4171  0.9117         False
+         KNN IsolationForest    0.1240  5.2333 0.0000  0.0001          True
+RandomForest         XGBoost    0.0007  0.4059 0.6884  0.9117         False
+RandomForest IsolationForest    0.1291  5.4402 0.0000  0.0001          True
+     XGBoost IsolationForest    0.1284  5.3419 0.0000  0.0001          True
+2026-12-17 13:59:21 | INFO    | Oyuncu düzeyi eşikler (dev OOF, max-F1): {'KNN': 0.3045001204043918, 'RandomForest': 0.4439286060349567, 'XGBoost': 0.42989813453621334, 'IsolationForest': 0.5081285373404101}
+2026-12-17 13:59:21 | INFO    | ADIM BİTTİ: compare (133.8 sn)
+2026-12-17 13:59:21 | INFO    | ======================================================================
+2026-12-17 13:59:21 | INFO    | ADIM BAŞLADI: final_test
+2026-12-17 13:59:21 | INFO    | Test: 2851 oyuncu-round, 241 oyuncu-maç (81 hileci), 35 maç. Birleştirme=mean
+2026-12-17 13:59:26 | INFO    | TEST KNN: oyuncu ROC-AUC=0.820 PR-AUC=0.584 F1=0.683 (P=0.58 R=0.84 FPR=0.31) | round ROC-AUC=0.720 | CI {'roc_auc': (0.7354527607181974, 0.8965915523748158), 'pr_auc': (0.39056442869294766, 0.8004770517020631), 'f1': (0.5300750170493295, 0.8036178894634777)}
+2026-12-17 13:59:32 | INFO    | TEST RandomForest: oyuncu ROC-AUC=0.815 PR-AUC=0.597 F1=0.698 (P=0.56 R=0.91 FPR=0.36) | round ROC-AUC=0.748 | CI {'roc_auc': (0.7391364413756715, 0.8844025297619048), 'pr_auc': (0.41218317762536055, 0.8024055153191836), 'f1': (0.53484496124031, 0.8214810924369748)}
+2026-12-17 13:59:37 | INFO    | TEST XGBoost: oyuncu ROC-AUC=0.814 PR-AUC=0.590 F1=0.682 (P=0.55 R=0.89 FPR=0.36) | round ROC-AUC=0.743 | CI {'roc_auc': (0.7392737529324608, 0.8854272705791748), 'pr_auc': (0.400843084718428, 0.7917607107093872), 'f1': (0.5251259272827182, 0.8080479338842975)}
+2026-12-17 13:59:42 | INFO    | TEST IsolationForest: oyuncu ROC-AUC=0.717 PR-AUC=0.514 F1=0.618 (P=0.57 R=0.68 FPR=0.26) | round ROC-AUC=0.615 | CI {'roc_auc': (0.6579250012495628, 0.7786469379639448), 'pr_auc': (0.35521479237684506, 0.6958839451517379), 'f1': (0.4809078715734764, 0.7234096011974768)}
+2026-12-17 13:59:43 | INFO    | TEST maç-içi AUC (hileci vs aynı maçtaki işaretlenmemiş oyuncu): KNN=0.961, RandomForest=0.950, XGBoost=0.948, IsolationForest=0.847
+2026-12-17 13:59:47 | INFO    | TEST Kural kd (> eşik): ROC-AUC=0.761 PR-AUC=0.547 F1=0.598 maç-içi AUC=0.927
+2026-12-17 13:59:51 | INFO    | TEST Kural head_hit_ratio (> eşik): ROC-AUC=0.753 PR-AUC=0.527 F1=0.609 maç-içi AUC=0.824
+2026-12-17 13:59:56 | INFO    | TEST Kural accuracy (> eşik): ROC-AUC=0.787 PR-AUC=0.590 F1=0.630 maç-içi AUC=0.907
+2026-12-17 14:00:00 | INFO    | TEST Kural unspotted_kill_ratio (> eşik): ROC-AUC=0.700 PR-AUC=0.450 F1=0.600 maç-içi AUC=0.833
+2026-12-17 14:00:05 | INFO    | TEST Kural unseen_first_hit_ratio (> eşik): ROC-AUC=0.675 PR-AUC=0.436 F1=0.564 maç-içi AUC=0.805
+2026-12-17 14:00:09 | INFO    | TEST Kural hidden_track_ratio (> eşik): ROC-AUC=0.704 PR-AUC=0.506 F1=0.592 maç-içi AUC=0.810
+2026-12-17 14:00:09 | INFO    | TEST özet (dengeli AUC'ye göre sıralı):
+                       yontem  roc_auc  pr_auc  mac_ici_auc  dengeli_auc    f1   fpr
+                          KNN    0.820   0.584        0.961        0.891 0.683 0.312
+                 RandomForest    0.815   0.597        0.950        0.882 0.698 0.356
+                      XGBoost    0.814   0.590        0.948        0.881 0.682 0.362
+              Kural: accuracy    0.787   0.590        0.907        0.847 0.630 0.281
+                    Kural: kd    0.761   0.547        0.927        0.844 0.598 0.300
+        Kural: head_hit_ratio    0.753   0.527        0.824        0.788 0.609 0.250
+              IsolationForest    0.717   0.514        0.847        0.782 0.618 0.262
+  Kural: unspotted_kill_ratio    0.700   0.450        0.833        0.766 0.600 0.369
+    Kural: hidden_track_ratio    0.704   0.506        0.810        0.757 0.592 0.356
+Kural: unseen_first_hit_ratio    0.675   0.436        0.805        0.740 0.564 0.481
+2026-12-17 14:00:10 | INFO    | Round→tespit KNN: 1r AUC=0.70/R=0.64, 3r AUC=0.80/R=0.80, 5r AUC=0.81/R=0.78, 8r AUC=0.81/R=0.78, 12r AUC=0.82/R=0.84
+2026-12-17 14:00:10 | INFO    | Round→tespit RandomForest: 1r AUC=0.74/R=0.68, 3r AUC=0.80/R=0.81, 5r AUC=0.80/R=0.80, 8r AUC=0.81/R=0.88, 12r AUC=0.81/R=0.90
+2026-12-17 14:00:10 | INFO    | Round→tespit XGBoost: 1r AUC=0.73/R=0.70, 3r AUC=0.79/R=0.81, 5r AUC=0.79/R=0.80, 8r AUC=0.81/R=0.85, 12r AUC=0.81/R=0.88
+2026-12-17 14:00:10 | INFO    | Round→tespit IsolationForest: 1r AUC=0.62/R=0.62, 3r AUC=0.70/R=0.67, 5r AUC=0.69/R=0.64, 8r AUC=0.71/R=0.68, 12r AUC=0.71/R=0.68
+2026-12-17 14:00:24 | INFO    | Permütasyon önemi (test):
+                            KNN  RandomForest  XGBoost  XGB_katki_ort_abs
+damage                   0.0068        0.0163  -0.0013             0.0894
+wallbang_kills           0.0093        0.0071   0.0017             0.0269
+unspotted_kills          0.0066        0.0142   0.0021             0.0564
+velocity_mean           -0.0010        0.0031   0.0027             0.0651
+hidden_track_ratio       0.0119        0.0128   0.0078             0.2190
+accuracy                 0.0060        0.0280   0.0078             0.1334
+xhair_hidden_err_median  0.0084        0.0148   0.0090             0.1881
+hs_kills                 0.0270        0.0186   0.0092             0.0950
+survival_ratio           0.0149        0.0174   0.0126             0.4091
+shots                    0.0108        0.0103   0.0155             0.3163
+unseen_first_hits       -0.0024        0.0124   0.0182             0.2276
+airborne_ratio           0.0340        0.0298   0.0202             0.3251
+2026-12-17 14:00:24 | INFO    | Hata analizi (KNN): 50 FP, 13 FN
+match_id   steamid tip  score  n_rounds     kd  accuracy  head_hit_ratio  unspotted_kill_ratio  hidden_track_ratio                                                                              neden_xgb
+  no_101  Player_1  FP  0.398        13  7.000     0.828           0.083                 1.000               0.199                    survival_ratio (+0.29), unseen_first_hits (+0.17), accuracy (+0.12)
+  no_101  Player_3  FP  0.326        13 29.000     0.880           0.045                 0.931               0.353                    unseen_first_hits (+0.33), accuracy (+0.23), survival_ratio (+0.20)
+  no_234  Player_1  FP  0.379        14  3.000     0.366           1.000                 0.778               0.295                           survival_ratio (+0.21), velocity_mean (+0.05), shots (+0.04)
+  no_234  Player_2  FP  0.531        15  6.000     0.485           0.688                 0.542               0.416                unseen_first_hits (+0.15), hidden_track_ratio (+0.15), hs_kills (+0.14)
+  no_237 Player_10  FP  0.398        14  2.000     0.200           0.667                 0.500               0.106                          airborne_ratio (+0.35), survival_ratio (+0.33), shots (+0.17)
+  no_237  Player_7  FP  0.718        14 21.000     0.871           0.889                 0.905               0.367              airborne_ratio (+0.67), survival_ratio (+0.32), unseen_first_hits (+0.18)
+  no_237  Player_9  FP  0.515        14  6.750     0.750           0.788                 0.963               0.155                    airborne_ratio (+0.36), unseen_first_hits (+0.26), accuracy (+0.14)
+  no_251 Player_10  FP  0.354        14  2.375     0.528           0.342                 0.526               0.367                          unseen_first_hits (+0.30), accuracy (+0.15), hs_kills (+0.09)
+  no_251  Player_5  FP  0.400        14  1.250     0.614           0.852                 0.800               0.569                hidden_track_ratio (+0.22), unseen_first_hits (+0.19), accuracy (+0.16)
+  no_251  Player_7  FP  0.475        14  6.250     0.561           0.691                 0.880               0.423                          unseen_first_hits (+0.29), accuracy (+0.18), hs_kills (+0.17)
+  no_290  Player_1  FP  0.325        13  1.400     0.288           0.368                 0.143               0.296        xhair_hidden_err_median (+0.08), survival_ratio (+0.08), airborne_ratio (+0.07)
+  no_290  Player_4  FP  0.553        13  5.000     0.667           0.833                 1.000               0.173                          airborne_ratio (+0.77), survival_ratio (+0.23), shots (+0.15)
+  no_290  Player_5  FP  0.413        13  4.333     1.000           0.733                 0.692               0.387                                shots (+0.21), accuracy (+0.16), survival_ratio (+0.15)
+  no_329  Player_1  FP  0.340        12  0.500     0.000           0.000                 1.000               0.116                           survival_ratio (+0.27), shots (+0.24), velocity_mean (+0.06)
+  no_329  Player_2  FP  0.416        13  2.000     0.500           0.833                 1.000               0.111                          survival_ratio (+0.36), shots (+0.16), airborne_ratio (+0.07)
+  no_329  Player_3  FP  0.427        13  3.000     0.400           0.250                 0.667               0.167                           survival_ratio (+0.38), shots (+0.19), velocity_mean (+0.11)
+  no_329  Player_4  FP  0.422        13  0.000     0.000           0.000                 0.000               0.257                 survival_ratio (+0.39), shots (+0.24), xhair_hidden_err_median (+0.06)
+   no_67 Player_10  FP  0.675        13  1.000     1.000           1.000                 1.000               0.000                          survival_ratio (+0.42), shots (+0.23), airborne_ratio (+0.11)
+   no_67  Player_6  FP  0.600        13  4.500     0.900           0.556                 0.778               0.201                          airborne_ratio (+0.54), survival_ratio (+0.25), shots (+0.20)
+   no_67  Player_7  FP  0.555        13  6.000     0.435           0.900                 1.000               0.345                          survival_ratio (+0.36), airborne_ratio (+0.33), shots (+0.09)
+   no_67  Player_9  FP  0.649        13  3.000     0.667           0.286                 1.000               0.440                          airborne_ratio (+0.72), survival_ratio (+0.35), shots (+0.13)
+   no_68  Player_1  FP  0.751        13  4.000     0.800           1.000                 1.000               0.360                          airborne_ratio (+0.47), survival_ratio (+0.42), shots (+0.23)
+   no_68  Player_2  FP  0.392        13  7.000     0.353           0.583                 0.286               0.474         survival_ratio (+0.43), xhair_hidden_err_median (+0.13), velocity_mean (+0.12)
+   no_68  Player_3  FP  0.527        13 18.000     0.258           0.410                 0.778               0.650              airborne_ratio (+0.73), survival_ratio (+0.31), unseen_first_hits (+0.25)
+   no_68  Player_4  FP  0.689        13 20.000     0.955           0.952                 1.000               0.741              airborne_ratio (+0.46), survival_ratio (+0.34), unseen_first_hits (+0.30)
+   no_68  Player_5  FP  0.418        13  3.000     0.235           0.188                 0.000               0.700    survival_ratio (+0.43), hidden_track_ratio (+0.23), xhair_hidden_err_median (+0.20)
+   no_70  Player_1  FP  0.343        15  2.000     0.254           0.294                 0.750               0.264                    survival_ratio (+0.19), accuracy (+0.01), unseen_first_hits (+0.01)
+   no_70  Player_2  FP  0.410        15  3.143     0.517           0.422                 0.864               0.477                unseen_first_hits (+0.21), hidden_track_ratio (+0.20), accuracy (+0.12)
+   no_70  Player_4  FP  0.356        15  2.600     0.276           0.481                 0.462               0.372             airborne_ratio (+0.30), hidden_track_ratio (+0.08), survival_ratio (+0.08)
+   no_70  Player_9  FP  0.360        15  1.333     0.429           0.407                 0.688               0.555                hidden_track_ratio (+0.21), unseen_first_hits (+0.19), accuracy (+0.14)
+   no_77  Player_1  FP  0.610        13  1.000     0.421           0.000                 0.000               0.396                          airborne_ratio (+0.88), survival_ratio (+0.35), shots (+0.13)
+   no_77  Player_2  FP  0.477        13  0.000     0.294           0.000                 0.000               0.481        survival_ratio (+0.43), airborne_ratio (+0.40), xhair_hidden_err_median (+0.20)
+   no_77  Player_3  FP  0.471        13 12.000     0.833           0.240                 1.000               0.583    survival_ratio (+0.32), xhair_hidden_err_median (+0.18), hidden_track_ratio (+0.16)
+   no_77  Player_4  FP  0.725        13 16.000     0.739           0.706                 0.688               0.567             airborne_ratio (+0.70), survival_ratio (+0.34), hidden_track_ratio (+0.21)
+   no_77  Player_5  FP  0.710        13  1.000     0.500           1.000                 1.000               0.209                 survival_ratio (+0.45), shots (+0.23), xhair_hidden_err_median (+0.15)
+   no_78 Player_10  FP  0.564        13  2.000     0.375           1.000                 0.500               0.158                      survival_ratio (+0.43), shots (+0.18), hidden_track_ratio (+0.08)
+   no_78  Player_6  FP  0.579        13  7.000     0.733           0.227                 0.643               0.406              airborne_ratio (+0.54), survival_ratio (+0.24), unseen_first_hits (+0.21)
+   no_78  Player_7  FP  0.600        13 11.000     0.714           0.533                 0.727               0.443                          survival_ratio (+0.37), shots (+0.17), airborne_ratio (+0.16)
+   no_78  Player_8  FP  0.675        13  7.500     0.750           0.733                 0.800               0.598             airborne_ratio (+0.55), hidden_track_ratio (+0.22), survival_ratio (+0.20)
+   no_78  Player_9  FP  0.580        13  9.000     0.733           0.727                 0.889               0.406                          survival_ratio (+0.40), airborne_ratio (+0.21), shots (+0.16)
+   no_80 Player_10  FP  0.615         6  0.000     0.000           0.000                 0.000               0.065                          airborne_ratio (+0.49), survival_ratio (+0.42), shots (+0.24)
+   no_80  Player_6  FP  0.706         6  6.000     1.000           0.667                 0.833               0.436                          airborne_ratio (+0.41), survival_ratio (+0.36), shots (+0.23)
+   no_80  Player_7  FP  0.781         6  1.000     1.000           1.000                 1.000               0.130                      survival_ratio (+0.42), shots (+0.23), hidden_track_ratio (+0.12)
+   no_80  Player_8  FP  0.674         6 13.000     0.971           0.441                 0.846               0.702              airborne_ratio (+0.50), unseen_first_hits (+0.36), survival_ratio (+0.32)
+   no_80  Player_9  FP  0.385         6  1.000     0.200           1.000                 1.000               0.506                      survival_ratio (+0.45), shots (+0.18), hidden_track_ratio (+0.16)
+   no_97  Player_1  FP  0.426        14  1.875     0.261           1.000                 0.667               0.544 hidden_track_ratio (+0.24), xhair_hidden_err_median (+0.14), unseen_first_hits (+0.12)
+   no_97 Player_10  FP  0.313        14  0.833     0.092           0.625                 0.600               0.182                               survival_ratio (+0.04), damage (+0.02), hs_kills (-0.00)
+   no_97  Player_6  FP  0.444        14  7.000     0.444           0.694                 1.000               0.396          survival_ratio (+0.22), unseen_first_hits (+0.14), hidden_track_ratio (+0.09)
+   no_97  Player_7  FP  0.358        14  1.222     0.314           0.750                 0.727               0.294                hs_kills (+0.06), hidden_track_ratio (+0.05), unseen_first_hits (+0.03)
+   no_97  Player_9  FP  0.600        14  3.400     0.636           0.607                 0.882               0.397          airborne_ratio (+0.19), unseen_first_hits (+0.18), hidden_track_ratio (+0.15)
+  wi_121  Player_3  FN  0.281        13  0.545     0.235           1.000                 0.333               0.462             hidden_track_ratio (+0.17), xhair_hidden_err_median (+0.12), shots (+0.05)
+  wi_121  Player_4  FN  0.190        13  0.182     0.095           1.000                 0.000               0.269                                  shots (+0.15), damage (+0.05), wallbang_kills (-0.02)
+  wi_133 Player_10  FN  0.236        13  5.667     0.200           0.172                 0.647               0.371    survival_ratio (+0.18), xhair_hidden_err_median (+0.12), hidden_track_ratio (+0.10)
+  wi_139  Player_8  FN  0.158         7  0.500     1.000           1.000                 0.667               0.148                                 shots (+0.18), velocity_mean (+0.01), accuracy (+0.01)
+   wi_14  Player_9  FN  0.191        13  0.091     0.333           0.000                 0.000               0.175                                   shots (+0.22), damage (+0.01), velocity_mean (-0.01)
+  wi_152  Player_1  FN  0.290        15  6.333     0.311           0.135                 0.579               0.266                    survival_ratio (+0.19), unseen_first_hits (+0.18), accuracy (+0.04)
+  wi_152  Player_3  FN  0.226        15  2.000     0.306           0.244                 0.312               0.387          hidden_track_ratio (+0.09), xhair_hidden_err_median (+0.05), hs_kills (+0.03)
+  wi_152  Player_9  FN  0.230        15  0.462     0.444           0.417                 0.167               0.378             shots (+0.12), hidden_track_ratio (+0.11), xhair_hidden_err_median (+0.06)
+  wi_193  Player_5  FN  0.248        13  1.000     0.273           0.333                 0.000               0.120                                  survival_ratio (+0.32), shots (+0.05), damage (+0.01)
+  wi_205  Player_7  FN  0.280        16  0.875     0.224           0.455                 0.571               0.435    hidden_track_ratio (+0.09), xhair_hidden_err_median (+0.09), survival_ratio (+0.03)
+  wi_214  Player_1  FN  0.269         6  2.333     0.366           0.267                 0.714               0.301                    airborne_ratio (+0.28), unseen_first_hits (+0.14), hs_kills (+0.07)
+  wi_214  Player_3  FN  0.253         6  5.500     0.234           0.269                 0.636               0.357          unseen_first_hits (+0.26), hidden_track_ratio (+0.14), survival_ratio (+0.11)
+  wi_214  Player_7  FN  0.270         6  1.750     0.279           0.368                 0.000               0.334                           hs_kills (+0.10), hidden_track_ratio (+0.08), damage (+0.07)
+2026-12-17 14:00:24 | INFO    | Yakalanan (TP) vs kaçırılan (FN) hileci medyanları:
+                         TP     FN
+kd                    4.000  1.000
+accuracy              0.750  0.279
+head_hit_ratio        0.690  0.333
+unspotted_kill_ratio  0.823  0.333
+hidden_track_ratio    0.386  0.334
+2026-12-17 14:00:24 | INFO    | Dürüst oyuncularda yanlış alarm: tümü 0.312, en yüksek K/D'li %20 → 0.750 (n=32); temizlerde skor–K/D korelasyonu r=0.44
+2026-12-17 14:00:25 | INFO    | Hileci maçlarında işaretlenmemiş 109 oyuncunun %10.1'i KNN tarafından işaretlendi (temiz maç FPR %31.2; veri kartı: bu grupta etiket kesinliği %55.6)
+2026-12-17 14:00:25 | INFO    | ADIM BİTTİ: final_test (63.8 sn)
+2026-12-17 14:00:25 | INFO    | Orkestratör tamamlandı.

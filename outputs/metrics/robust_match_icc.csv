@@ -1,0 +1,11 @@
+feature,mac_arasi_varyans_payi,hileci,hileci_maci_durust,temiz_mac
+velocity_mean,0.1596,151.3181,121.6258,143.9775
+accuracy,0.1505,0.5965,0.2024,0.3478
+airborne_ratio,0.1416,0.1822,0.085,0.1004
+shots,0.1399,3.1387,4.8971,7.1345
+xhair_hidden_err_median,0.0828,24.2472,36.2159,29.1555
+hidden_track_ratio,0.0792,0.3525,0.235,0.2712
+damage,0.0718,153.7212,34.6546,90.9435
+unspotted_kills,0.0687,0.5773,0.0553,0.2336
+survival_ratio,0.0642,0.8803,0.7548,0.7693
+head_hits,0.0488,0.8078,0.1581,0.4079

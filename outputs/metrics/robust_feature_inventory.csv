@@ -1,0 +1,34 @@
+feature,aciklama,nisangah,durum,round_eksik,round_auc,oyuncu_eksik,oyuncu_auc
+aim_speed_mean,Ortalama açısal hız (°/tick),False,seçilmedi (sıra 14),0.0,0.4663,,
+aim_speed_p95,Açısal hız 95. yüzdelik,False,elendi: gereksiz (aim_speed_mean ile ρ=0.95),0.0,0.4547,,
+aim_speed_p99,Açısal hız 99. yüzdelik,False,seçilmedi (sıra 12),0.0,0.4398,,
+aim_accel_p95,Açısal ivme 95. yüzdelik,False,elendi: gereksiz (aim_speed_mean ile ρ=0.86),0.0,0.4844,,
+snap_rate,Hareketli tick'lerde >10°/tick ani dönüş oranı,False,seçilmedi (sıra 16),0.0695,0.4598,,
+aim_still_ratio,Nişanın hiç oynamadığı tick oranı,False,seçilmedi (sıra 15),0.0,0.5248,,
+velocity_mean,Ortalama hareket hızı,False,seçildi (sıra 9),0.0,0.5755,,
+airborne_ratio,Havada geçen tick oranı,False,seçildi (sıra 3),0.0,0.6038,,
+mouse_active_ratio,Mouse girdisi ≠ 0 tick oranı,False,seçilmedi (sıra 17),0.0,0.4917,,
+aim_no_mouse_ratio,Nişan döndüğü halde mouse girdisi 0 olan tick oranı,False,seçilmedi (sıra 18),0.0,0.5047,,
+survival_ratio,Round'un canlı geçirilen oranı,False,seçildi (sıra 1),0.0,0.6473,,
+xhair_vis_err_median,Görünen en yakın düşmana nişangah açısı (medyan °),True,elendi: eksik > %50,0.5092,,0.0445,0.3995
+xhair_hidden_err_median,Görünmeyen (duvar arkası) düşmana nişangah açısı (medyan °),True,seçildi (sıra 5),0.0938,0.3975,0.0026,0.2759
+hidden_track_ratio,Görünmeyen düşman varken nişangahın ona <10° olduğu tick oranı,True,seçildi (sıra 4),0.1052,0.6062,0.0034,0.7281
+prefire_err_median,Düşman görünür olduğu anda nişangah açısı (medyan °),True,elendi: eksik > %50,0.5092,,0.0445,0.378
+time_to_target_median,Düşman göründükten sonra nişangahın <3° gelmesi (sn),True,elendi: eksik > %50,0.5743,,0.0676,0.3825
+prehit_err_median,İlk isabetten 8 tick önce kurbana nişangah açısı (°),True,elendi: eksik > %50,0.5452,,0.0599,0.5034
+kills,Kill sayısı,False,elendi: diğer,0.0,0.5942,,
+hs_kills,Headshot kill,False,elendi: diğer,0.0,0.6092,,
+unspotted_kills,Kurbanı görmeden kill,False,seçildi (sıra 6),0.0,0.6178,,
+wallbang_kills,Duvar delerek kill,False,seçilmedi (sıra 13),0.0,0.5748,,
+died,Round'da öldü mü (0/1),False,elendi: gereksiz (survival_ratio ile ρ=-0.92),0.0,0.3498,,
+damage,Verilen hasar,False,seçildi (sıra 8),0.0,0.5888,,
+shots,Silah atışı,False,seçildi (sıra 10),0.0,0.4505,,
+gun_hits,Silah isabeti,False,elendi: gereksiz (damage ile ρ=0.91),0.0,0.5396,,
+head_hits,Kafa isabeti,False,seçildi (sıra 7),0.0,0.6122,,
+first_hits,Çatışma başlatan isabet sayısı,False,elendi: gereksiz (damage ile ρ=0.93),0.0,0.5693,,
+unseen_first_hits,Görmeden çatışma başlatan isabet,False,seçilmedi (sıra 11),0.0,0.6189,,
+accuracy,İsabet / atış,False,seçildi (sıra 2),0.3838,0.6527,,
+head_hit_ratio,Kafa isabeti / isabet,False,elendi: eksik > %50,0.5452,,,
+reaction_time_median,"Görmeye başlamadan isabete süre (sn, medyan)",False,elendi: eksik > %50,0.7328,,,
+kill_distance_mean,Ortalama kill mesafesi,False,elendi: eksik > %50,0.6748,,,
+prekill_flick_mean,Kill öncesi 0.25 sn maks açısal hız,False,elendi: eksik > %50,0.6751,,,

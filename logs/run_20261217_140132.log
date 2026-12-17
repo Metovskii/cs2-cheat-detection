@@ -1,0 +1,269 @@
+2026-12-17 14:01:32 | INFO    | Orkestratör başladı. Adımlar: ['design', 'preprocess', 'analysis', 'compare', 'final_test', 'report']
+2026-12-17 14:01:32 | INFO    | ======================================================================
+2026-12-17 14:01:32 | INFO    | ADIM BAŞLADI: design
+2026-12-17 14:01:35 | INFO    | Kısayol teşhisi (round düzeyi, dev; medyan |AUC−0.5|):
+        baglam_gucu  sinyal_gucu
+tip                             
+göreli        0.046        0.126
+ham           0.066        0.129
+2026-12-17 14:01:35 | INFO    | Bağlamı en çok taşıyan 10 feature:
+           feature  mac_tipi_auc  mac_ici_auc
+            damage         0.359        0.660
+        first_hits         0.364        0.649
+          gun_hits         0.366        0.629
+          rel_died         0.620        0.329
+             shots         0.388        0.534
+             kills         0.394        0.655
+     aim_accel_p95         0.398        0.551
+rel_survival_ratio         0.412        0.670
+ unseen_first_hits         0.417        0.668
+          accuracy         0.417        0.696
+2026-12-17 14:01:43 | INFO    | [clean_matches | raw] RandomForest: dengeli=0.883 (çapraz=0.862, maç-içi=0.904, çapraz PR=0.693) | dürüstlerde maç-tipi AUC=0.565
+2026-12-17 14:01:48 | INFO    | [clean_matches | raw] XGBoost: dengeli=0.874 (çapraz=0.856, maç-içi=0.892, çapraz PR=0.689) | dürüstlerde maç-tipi AUC=0.570
+2026-12-17 14:01:55 | INFO    | [clean_matches | relative] RandomForest: dengeli=0.876 (çapraz=0.865, maç-içi=0.886, çapraz PR=0.700) | dürüstlerde maç-tipi AUC=0.598
+2026-12-17 14:01:57 | INFO    | [clean_matches | relative] XGBoost: dengeli=0.870 (çapraz=0.859, maç-içi=0.882, çapraz PR=0.701) | dürüstlerde maç-tipi AUC=0.598
+2026-12-17 14:02:10 | INFO    | [clean_matches | both] RandomForest: dengeli=0.877 (çapraz=0.863, maç-içi=0.891, çapraz PR=0.696) | dürüstlerde maç-tipi AUC=0.599
+2026-12-17 14:02:17 | INFO    | [clean_matches | both] XGBoost: dengeli=0.871 (çapraz=0.859, maç-içi=0.882, çapraz PR=0.710) | dürüstlerde maç-tipi AUC=0.600
+2026-12-17 14:02:26 | INFO    | [all | raw] RandomForest: dengeli=0.894 (çapraz=0.860, maç-içi=0.929, çapraz PR=0.680) | dürüstlerde maç-tipi AUC=0.488
+2026-12-17 14:02:31 | INFO    | [all | raw] XGBoost: dengeli=0.894 (çapraz=0.860, maç-içi=0.928, çapraz PR=0.685) | dürüstlerde maç-tipi AUC=0.499
+2026-12-17 14:02:38 | INFO    | [all | relative] RandomForest: dengeli=0.891 (çapraz=0.861, maç-içi=0.921, çapraz PR=0.676) | dürüstlerde maç-tipi AUC=0.481
+2026-12-17 14:02:41 | INFO    | [all | relative] XGBoost: dengeli=0.887 (çapraz=0.857, maç-içi=0.917, çapraz PR=0.685) | dürüstlerde maç-tipi AUC=0.501
+2026-12-17 14:02:55 | INFO    | [all | both] RandomForest: dengeli=0.895 (çapraz=0.864, maç-içi=0.926, çapraz PR=0.681) | dürüstlerde maç-tipi AUC=0.510
+2026-12-17 14:03:02 | INFO    | [all | both] XGBoost: dengeli=0.891 (çapraz=0.860, maç-içi=0.922, çapraz PR=0.684) | dürüstlerde maç-tipi AUC=0.534
+2026-12-17 14:03:02 | INFO    | Tasarım ızgarası (RF+XGB ort.):
+                            balanced_auc  cross_auc  within_auc  honest_match_type_auc
+strateji      feature_seti                                                            
+all           both                 0.893      0.862       0.924                  0.522
+              raw                  0.894      0.860       0.928                  0.493
+              relative             0.889      0.859       0.919                  0.491
+clean_matches both                 0.874      0.861       0.887                  0.600
+              raw                  0.879      0.859       0.898                  0.567
+              relative             0.873      0.862       0.884                  0.598
+2026-12-17 14:03:02 | INFO    | SEÇİLEN TASARIM: strateji=all, feature seti=raw
+2026-12-17 14:03:02 | INFO    | ADIM BİTTİ: design (90.2 sn)
+2026-12-17 14:03:02 | INFO    | ======================================================================
+2026-12-17 14:03:02 | INFO    | ADIM BAŞLADI: preprocess
+2026-12-17 14:03:02 | INFO    | Feature seti: raw (33 aday)
+2026-12-17 14:03:02 | INFO    | Ham: 19602 oyuncu-round; 3 round'dan kısa maçlar çıkarıldı: ['no_0', 'no_257', 'no_63', 'no_69', 'no_8', 'no_82', 'wi_197', 'wi_235', 'wi_280', 'wi_291']
+2026-12-17 14:03:02 | INFO    | Veri kalitesi: lobi kill başına atış < 3.0 olan 37 maç çıkarıldı (26 hileci maçı, 11 temiz): ['no_241', 'no_257', 'no_61', 'no_63', 'no_65', 'no_66', 'no_67', 'no_69', 'no_73', 'no_79', 'no_82', 'wi_116', 'wi_125', 'wi_14', 'wi_140', 'wi_142', 'wi_150', 'wi_151', 'wi_167', 'wi_191', 'wi_197', 'wi_2', 'wi_202', 'wi_203', 'wi_205', 'wi_211', 'wi_212', 'wi_218', 'wi_235', 'wi_3', 'wi_315', 'wi_39', 'wi_4', 'wi_5', 'wi_6', 'wi_93', 'wi_96']
+2026-12-17 14:03:02 | INFO    | Tasarım: strateji=all, feature seti=raw
+2026-12-17 14:03:02 | INFO    | [dev] 12382 oyuncu-round (2955 pozitif), 1168 oyuncu-maç (250 hileci), 117 maç
+2026-12-17 14:03:02 | INFO    | [test] 3393 oyuncu-round (640 pozitif), 290 oyuncu-maç (53 hileci), 29 maç
+2026-12-17 14:03:02 | INFO    | Dev'de eksik oranı >%50 → atıldı: {'xhair_vis_err_median': 0.509, 'prefire_err_median': 0.509, 'time_to_target_median': 0.574, 'prehit_err_median': 0.545, 'head_hit_ratio': 0.545, 'reaction_time_median': 0.733, 'kill_distance_mean': 0.675, 'prekill_flick_mean': 0.675}
+2026-12-17 14:03:02 | INFO    | Dev'de yarı-sabit (tek değer >%95) → atıldı: {}
+2026-12-17 14:03:02 | INFO    | |skew|>1 olan 18/25 feature → Yeo-Johnson + z-score
+2026-12-17 14:03:06 | INFO    | ADIM BİTTİ: preprocess (4.0 sn)
+2026-12-17 14:03:06 | INFO    | ======================================================================
+2026-12-17 14:03:06 | INFO    | ADIM BAŞLADI: analysis
+2026-12-17 14:03:07 | INFO    | Tek değişkenli (round düzeyi, dev): 23/25 BH p<0.05; |AUC-0.5|>0.1 olan: 10
+2026-12-17 14:03:07 | INFO    | 
+                feature    auc       direction  p_adj_BH  mutual_info  missing_rate
+               accuracy 0.6527 hilecide yüksek    0.0000       0.0366        0.3838
+                   died 0.3498  hilecide düşük    0.0000       0.0277        0.0000
+         survival_ratio 0.6473 hilecide yüksek    0.0000       0.0297        0.0000
+      unseen_first_hits 0.6189 hilecide yüksek    0.0000       0.0207        0.0000
+        unspotted_kills 0.6178 hilecide yüksek    0.0000       0.0292        0.0000
+              head_hits 0.6122 hilecide yüksek    0.0000       0.0340        0.0000
+               hs_kills 0.6092 hilecide yüksek    0.0000       0.0228        0.0000
+     hidden_track_ratio 0.6062 hilecide yüksek    0.0000       0.0211        0.1052
+         airborne_ratio 0.6038 hilecide yüksek    0.0000       0.0317        0.0000
+xhair_hidden_err_median 0.3975  hilecide düşük    0.0000       0.0180        0.0938
+                  kills 0.5942 hilecide yüksek    0.0000       0.0074        0.0000
+                 damage 0.5888 hilecide yüksek    0.0000       0.0305        0.0000
+          velocity_mean 0.5755 hilecide yüksek    0.0000       0.0126        0.0000
+         wallbang_kills 0.5748 hilecide yüksek    0.0000       0.0277        0.0000
+             first_hits 0.5693 hilecide yüksek    0.0000       0.0057        0.0000
+          aim_speed_p99 0.4398  hilecide düşük    0.0000       0.0078        0.0000
+                  shots 0.4505  hilecide düşük    0.0000       0.0222        0.0000
+          aim_speed_p95 0.4547  hilecide düşük    0.0000       0.0051        0.0000
+              snap_rate 0.4598  hilecide düşük    0.0000       0.0115        0.0695
+               gun_hits 0.5396 hilecide yüksek    0.0000       0.0013        0.0000
+         aim_speed_mean 0.4663  hilecide düşük    0.0000       0.0091        0.0000
+        aim_still_ratio 0.5248 hilecide yüksek    0.0001       0.0060        0.0000
+          aim_accel_p95 0.4844  hilecide düşük    0.0114       0.0067        0.0000
+     mouse_active_ratio 0.4917  hilecide düşük    0.1783       0.0035        0.0000
+     aim_no_mouse_ratio 0.5047 hilecide yüksek    0.3826       0.0054        0.0000
+2026-12-17 14:03:07 | INFO    | |rho|>0.85 gereksiz çiftler: [('aim_speed_mean', 'aim_speed_p95', 0.946), ('aim_speed_mean', 'aim_accel_p95', 0.857), ('aim_speed_p95', 'aim_accel_p95', 0.867), ('survival_ratio', 'died', -0.918), ('kills', 'damage', 0.869), ('hs_kills', 'head_hits', 0.916), ('damage', 'gun_hits', 0.905), ('damage', 'first_hits', 0.93), ('gun_hits', 'first_hits', 0.97)]
+2026-12-17 14:03:08 | INFO    | k seçimi: 3x5 = 15 gruplu fold
+2026-12-17 14:03:22 | INFO    | Gereksizlik sonrası aday sayısı: [17, 18] → k: [3, 5, 8, 10, 12, 15, 17]
+2026-12-17 14:03:46 | INFO    | k= 3 dengeli AUC: KNN=0.810, RandomForest=0.845, XGBoost=0.857, IsolationForest=0.597
+2026-12-17 14:04:14 | INFO    | k= 5 dengeli AUC: KNN=0.856, RandomForest=0.876, XGBoost=0.883, IsolationForest=0.731
+2026-12-17 14:04:49 | INFO    | k= 8 dengeli AUC: KNN=0.871, RandomForest=0.887, XGBoost=0.894, IsolationForest=0.735
+2026-12-17 14:05:30 | INFO    | k=10 dengeli AUC: KNN=0.879, RandomForest=0.893, XGBoost=0.899, IsolationForest=0.732
+2026-12-17 14:06:15 | INFO    | k=12 dengeli AUC: KNN=0.882, RandomForest=0.894, XGBoost=0.900, IsolationForest=0.751
+2026-12-17 14:07:08 | INFO    | k=15 dengeli AUC: KNN=0.873, RandomForest=0.894, XGBoost=0.898, IsolationForest=0.784
+2026-12-17 14:08:05 | INFO    | k=17 dengeli AUC: KNN=0.875, RandomForest=0.895, XGBoost=0.898, IsolationForest=0.790
+2026-12-17 14:08:05 | INFO    | k eğrisi (denetimli 3 model ort. dengeli AUC):
+      mean     std  count      se
+k                                
+3   0.8372  0.0245     15  0.0063
+5   0.8718  0.0253     15  0.0065
+8   0.8838  0.0248     15  0.0064
+10  0.8901  0.0216     15  0.0056
+12  0.8919  0.0228     15  0.0059
+15  0.8884  0.0201     15  0.0052
+17  0.8891  0.0216     15  0.0056
+2026-12-17 14:08:05 | INFO    | En iyi k=12 (0.892); 1-SE eşiği=0.886 → SEÇİLEN k=10
+2026-12-17 14:08:06 | INFO    | Seçilen 10 feature: ['survival_ratio', 'accuracy', 'airborne_ratio', 'hidden_track_ratio', 'xhair_hidden_err_median', 'unspotted_kills', 'head_hits', 'damage', 'velocity_mean', 'shots']
+2026-12-17 14:08:06 | INFO    | Fold kararlılığı (/15): {'survival_ratio': 14, 'accuracy': 15, 'airborne_ratio': 15, 'hidden_track_ratio': 15, 'xhair_hidden_err_median': 15, 'unspotted_kills': 15, 'head_hits': 7, 'damage': 15, 'velocity_mean': 10, 'shots': 12, 'unseen_first_hits': 13, 'aim_speed_p99': 0, 'wallbang_kills': 0, 'aim_speed_mean': 0, 'aim_still_ratio': 0, 'snap_rate': 0, 'mouse_active_ratio': 0, 'aim_no_mouse_ratio': 0}
+2026-12-17 14:08:06 | INFO    | ADIM BİTTİ: analysis (299.6 sn)
+2026-12-17 14:08:06 | INFO    | ======================================================================
+2026-12-17 14:08:06 | INFO    | ADIM BAŞLADI: compare
+2026-12-17 14:08:19 | INFO    | Tuning KNN: {'n_neighbors': 15, 'weights': 'distance'} (iç CV round PR-AUC=0.486)
+2026-12-17 14:08:30 | INFO    | Tuning RandomForest: {'max_depth': 6, 'min_samples_leaf': 1} (iç CV round PR-AUC=0.530)
+2026-12-17 14:08:39 | INFO    | Tuning XGBoost: {'learning_rate': 0.05, 'max_depth': 3} (iç CV round PR-AUC=0.530)
+2026-12-17 14:08:53 | INFO    | Tekrar 1/5 tamam
+2026-12-17 14:09:08 | INFO    | Tekrar 2/5 tamam
+2026-12-17 14:09:23 | INFO    | Tekrar 3/5 tamam
+2026-12-17 14:09:38 | INFO    | Tekrar 4/5 tamam
+2026-12-17 14:09:52 | INFO    | Tekrar 5/5 tamam
+2026-12-17 14:09:53 | INFO    | Birleştirme yöntemi karşılaştırması (dengeli AUC):
+model       IsolationForest     KNN  RandomForest  XGBoost  denetimli_ort
+aggregator                                                               
+max                  0.7878  0.8531        0.8731   0.8836         0.8700
+mean                 0.7470  0.8835        0.8905   0.8961         0.8900
+median               0.7292  0.8684        0.8749   0.8811         0.8748
+p75                  0.7963  0.8803        0.8841   0.8919         0.8854
+top3_mean            0.8193  0.8718        0.8820   0.8869         0.8802
+2026-12-17 14:09:53 | INFO    | Seçilen birleştirme: mean
+2026-12-17 14:09:53 | INFO    | 5x5 CV özeti (oyuncu düzeyi, mean birleştirme):
+                balanced_auc        cross_auc        within_auc        cross_pr_auc        honest_match_type_auc       
+                        mean    std      mean    std       mean    std         mean    std                  mean    std
+model                                                                                                                  
+IsolationForest        0.747  0.030     0.682  0.041      0.812  0.024        0.493  0.049                 0.335  0.042
+KNN                    0.884  0.025     0.850  0.032      0.917  0.025        0.645  0.057                 0.488  0.051
+RandomForest           0.891  0.020     0.851  0.029      0.931  0.019        0.643  0.056                 0.480  0.049
+XGBoost                0.896  0.018     0.859  0.030      0.933  0.018        0.652  0.058                 0.516  0.060
+2026-12-17 14:09:53 | INFO    | Friedman: chi2=54.55, p=8.556e-12
+2026-12-17 14:09:53 | INFO    | İkili düzeltilmiş t-testleri (dengeli AUC, Holm):
+           A               B  fark_ort       t      p  p_holm  anlamli_0.05
+         KNN    RandomForest   -0.0070 -1.1080 0.2788  0.3509         False
+         KNN         XGBoost   -0.0126 -2.0526 0.0512  0.1535         False
+         KNN IsolationForest    0.1365  7.7246 0.0000  0.0000          True
+RandomForest         XGBoost   -0.0056 -1.3962 0.1754  0.3509         False
+RandomForest IsolationForest    0.1435  7.9804 0.0000  0.0000          True
+     XGBoost IsolationForest    0.1491  8.6569 0.0000  0.0000          True
+2026-12-17 14:09:54 | INFO    | Oyuncu düzeyi eşikler (dev OOF, max-F1): {'KNN': 0.22464279561835568, 'RandomForest': 0.46174410720466624, 'XGBoost': 0.43489835049957043, 'IsolationForest': 0.508712719598575}
+2026-12-17 14:09:54 | INFO    | ADIM BİTTİ: compare (108.2 sn)
+2026-12-17 14:09:54 | INFO    | ======================================================================
+2026-12-17 14:09:54 | INFO    | ADIM BAŞLADI: final_test
+2026-12-17 14:09:54 | INFO    | Test: 2344 oyuncu-round, 203 oyuncu-maç (53 hileci), 29 maç. Birleştirme=mean
+2026-12-17 14:09:59 | INFO    | TEST KNN: oyuncu ROC-AUC=0.791 PR-AUC=0.454 F1=0.573 (P=0.43 R=0.85 FPR=0.39) | round ROC-AUC=0.686 | CI {'roc_auc': (0.6951883223488544, 0.8794952224310777), 'pr_auc': (0.2691351049083615, 0.7131481088301972), 'f1': (0.3839419847328244, 0.7284969448611466)}
+2026-12-17 14:10:04 | INFO    | TEST RandomForest: oyuncu ROC-AUC=0.796 PR-AUC=0.463 F1=0.609 (P=0.47 R=0.87 FPR=0.35) | round ROC-AUC=0.723 | CI {'roc_auc': (0.7092549526270457, 0.8764287487176093), 'pr_auc': (0.2791387846212487, 0.7136195586712655), 'f1': (0.4203042661412272, 0.7614204545454545)}
+2026-12-17 14:10:09 | INFO    | TEST XGBoost: oyuncu ROC-AUC=0.803 PR-AUC=0.466 F1=0.597 (P=0.46 R=0.87 FPR=0.37) | round ROC-AUC=0.722 | CI {'roc_auc': (0.7157174657534247, 0.883853889106583), 'pr_auc': (0.2822136363371357, 0.7144659617644286), 'f1': (0.40904882154882155, 0.7516161616161615)}
+2026-12-17 14:10:14 | INFO    | TEST IsolationForest: oyuncu ROC-AUC=0.740 PR-AUC=0.429 F1=0.551 (P=0.45 R=0.72 FPR=0.31) | round ROC-AUC=0.637 | CI {'roc_auc': (0.6697543709245836, 0.8078068985849056), 'pr_auc': (0.26297887821216887, 0.6375559150960849), 'f1': (0.3851388888888889, 0.684602949101063)}
+2026-12-17 14:10:14 | INFO    | TEST maç-içi AUC (hileci vs aynı maçtaki işaretlenmemiş oyuncu): KNN=0.948, RandomForest=0.935, XGBoost=0.938, IsolationForest=0.847
+2026-12-17 14:10:19 | INFO    | TEST Kural kd (> eşik): ROC-AUC=0.768 PR-AUC=0.468 F1=0.560 maç-içi AUC=0.921
+2026-12-17 14:10:23 | INFO    | TEST Kural head_hit_ratio (> eşik): ROC-AUC=0.741 PR-AUC=0.436 F1=0.500 maç-içi AUC=0.822
+2026-12-17 14:10:27 | INFO    | TEST Kural accuracy (> eşik): ROC-AUC=0.766 PR-AUC=0.482 F1=0.548 maç-içi AUC=0.892
+2026-12-17 14:10:32 | INFO    | TEST Kural unspotted_kill_ratio (> eşik): ROC-AUC=0.711 PR-AUC=0.378 F1=0.542 maç-içi AUC=0.834
+2026-12-17 14:10:36 | INFO    | TEST Kural unseen_first_hit_ratio (> eşik): ROC-AUC=0.683 PR-AUC=0.360 F1=0.500 maç-içi AUC=0.820
+2026-12-17 14:10:40 | INFO    | TEST Kural hidden_track_ratio (> eşik): ROC-AUC=0.673 PR-AUC=0.377 F1=0.500 maç-içi AUC=0.770
+2026-12-17 14:10:40 | INFO    | TEST özet (dengeli AUC'ye göre sıralı):
+                       yontem  roc_auc  pr_auc  mac_ici_auc  dengeli_auc    f1   fpr
+                      XGBoost    0.803   0.466        0.938        0.870 0.597 0.367
+                          KNN    0.791   0.454        0.948        0.870 0.573 0.393
+                 RandomForest    0.796   0.463        0.935        0.866 0.609 0.347
+                    Kural: kd    0.768   0.468        0.921        0.845 0.560 0.247
+              Kural: accuracy    0.766   0.482        0.892        0.829 0.548 0.247
+              IsolationForest    0.740   0.429        0.847        0.793 0.551 0.313
+        Kural: head_hit_ratio    0.741   0.436        0.822        0.781 0.500 0.227
+  Kural: unspotted_kill_ratio    0.711   0.378        0.834        0.773 0.542 0.347
+Kural: unseen_first_hit_ratio    0.683   0.360        0.820        0.752 0.500 0.447
+    Kural: hidden_track_ratio    0.673   0.377        0.770        0.722 0.500 0.347
+2026-12-17 14:10:42 | INFO    | Round→tespit KNN: 1r AUC=0.67/R=0.64, 3r AUC=0.78/R=0.81, 5r AUC=0.77/R=0.81, 8r AUC=0.78/R=0.83, 12r AUC=0.79/R=0.83
+2026-12-17 14:10:42 | INFO    | Round→tespit RandomForest: 1r AUC=0.74/R=0.60, 3r AUC=0.78/R=0.77, 5r AUC=0.78/R=0.74, 8r AUC=0.79/R=0.83, 12r AUC=0.80/R=0.87
+2026-12-17 14:10:42 | INFO    | Round→tespit XGBoost: 1r AUC=0.73/R=0.68, 3r AUC=0.79/R=0.79, 5r AUC=0.77/R=0.75, 8r AUC=0.80/R=0.79, 12r AUC=0.80/R=0.85
+2026-12-17 14:10:42 | INFO    | Round→tespit IsolationForest: 1r AUC=0.63/R=0.64, 3r AUC=0.71/R=0.62, 5r AUC=0.71/R=0.70, 8r AUC=0.73/R=0.74, 12r AUC=0.73/R=0.70
+2026-12-17 14:10:49 | INFO    | Permütasyon önemi (test):
+                            KNN  RandomForest  XGBoost  XGB_katki_ort_abs
+damage                  -0.0017        0.0082  -0.0100             0.1013
+xhair_hidden_err_median -0.0185        0.0067   0.0016             0.1694
+accuracy                 0.0028        0.0170   0.0059             0.1051
+hidden_track_ratio      -0.0068        0.0082   0.0069             0.2062
+shots                   -0.0023        0.0041   0.0082             0.3216
+velocity_mean           -0.0013       -0.0027   0.0085             0.1285
+airborne_ratio           0.0101        0.0096   0.0101             0.2997
+unspotted_kills          0.0022        0.0122   0.0102             0.1471
+survival_ratio           0.0230        0.0156   0.0126             0.4840
+head_hits                0.0248        0.0182   0.0388             0.2624
+2026-12-17 14:10:49 | INFO    | Hata analizi (XGBoost): 55 FP, 7 FN
+match_id   steamid tip  score  n_rounds     kd  accuracy  head_hit_ratio  unspotted_kill_ratio  hidden_track_ratio                                                                           neden_xgb
+  no_101  Player_1  FP  0.535        13  7.000     0.828           0.083                 1.000               0.199                      survival_ratio (+0.33), unspotted_kills (+0.14), shots (+0.08)
+  no_101  Player_2  FP  0.469        13  5.000     0.380           0.000                 0.800               0.457 survival_ratio (+0.36), xhair_hidden_err_median (+0.16), hidden_track_ratio (+0.06)
+  no_101  Player_3  FP  0.569        13 29.000     0.880           0.045                 0.931               0.353             airborne_ratio (+0.25), unspotted_kills (+0.25), survival_ratio (+0.24)
+  no_101  Player_4  FP  0.477        13  1.667     0.469           0.667                 0.100               0.302                                  shots (+0.13), head_hits (+0.12), accuracy (+0.06)
+  no_101  Player_5  FP  0.445        13  0.000     0.120           0.000                 0.000               0.204                               survival_ratio (+0.16), shots (+0.11), damage (+0.05)
+  no_101  Player_9  FP  0.450        13  0.600     0.342           0.308                 0.667               0.480                  hidden_track_ratio (+0.18), unspotted_kills (+0.08), shots (+0.07)
+  no_105  Player_1  FP  0.437         5  1.250     0.333           0.444                 0.600               0.378              unspotted_kills (+0.14), head_hits (+0.11), hidden_track_ratio (+0.05)
+  no_234  Player_1  FP  0.583        14  3.000     0.366           1.000                 0.778               0.295                            survival_ratio (+0.24), head_hits (+0.15), shots (+0.10)
+  no_234  Player_2  FP  0.671        15  6.000     0.485           0.688                 0.542               0.416                          head_hits (+0.30), unspotted_kills (+0.20), damage (+0.15)
+  no_237 Player_10  FP  0.623        14  2.000     0.200           0.667                 0.500               0.106                       airborne_ratio (+0.43), survival_ratio (+0.37), shots (+0.19)
+  no_237  Player_7  FP  0.847        14 21.000     0.871           0.889                 0.905               0.367             airborne_ratio (+0.79), survival_ratio (+0.31), unspotted_kills (+0.17)
+  no_237  Player_9  FP  0.596        14  6.750     0.750           0.788                 0.963               0.155                  airborne_ratio (+0.43), head_hits (+0.27), unspotted_kills (+0.18)
+  no_251 Player_10  FP  0.466        14  2.375     0.528           0.342                 0.526               0.367                        head_hits (+0.35), accuracy (+0.12), unspotted_kills (+0.12)
+  no_251  Player_5  FP  0.622        14  1.250     0.614           0.852                 0.800               0.569                        head_hits (+0.29), unspotted_kills (+0.23), accuracy (+0.19)
+  no_251  Player_7  FP  0.703        14  6.250     0.561           0.691                 0.880               0.423                          head_hits (+0.53), unspotted_kills (+0.26), damage (+0.16)
+  no_290  Player_1  FP  0.501        13  1.400     0.288           0.368                 0.143               0.296     airborne_ratio (+0.11), survival_ratio (+0.05), xhair_hidden_err_median (+0.04)
+  no_290  Player_2  FP  0.508        13 12.000     0.346           0.200                 0.333               0.435 survival_ratio (+0.44), hidden_track_ratio (+0.20), xhair_hidden_err_median (+0.14)
+  no_290  Player_4  FP  0.805        13  5.000     0.667           0.833                 1.000               0.173               airborne_ratio (+0.88), survival_ratio (+0.27), velocity_mean (+0.15)
+  no_290  Player_5  FP  0.628        13  4.333     1.000           0.733                 0.692               0.387                            shots (+0.25), survival_ratio (+0.17), head_hits (+0.12)
+  no_329  Player_1  FP  0.564        12  0.500     0.000           0.000                 1.000               0.116                        survival_ratio (+0.30), shots (+0.22), velocity_mean (+0.08)
+  no_329 Player_10  FP  0.486        13  0.000     0.077           0.000                 0.000               0.226                        survival_ratio (+0.31), shots (+0.16), velocity_mean (+0.03)
+  no_329  Player_2  FP  0.625        13  2.000     0.500           0.833                 1.000               0.111                       survival_ratio (+0.40), shots (+0.16), airborne_ratio (+0.06)
+  no_329  Player_3  FP  0.634        13  3.000     0.400           0.250                 0.667               0.167                        survival_ratio (+0.43), shots (+0.16), velocity_mean (+0.15)
+  no_329  Player_4  FP  0.615        13  0.000     0.000           0.000                 0.000               0.257              survival_ratio (+0.47), shots (+0.23), xhair_hidden_err_median (+0.10)
+  no_329  Player_5  FP  0.550        12  2.000     0.161           0.300                 0.000               0.135           survival_ratio (+0.47), xhair_hidden_err_median (+0.07), accuracy (+0.06)
+   no_68  Player_1  FP  0.806        13  4.000     0.800           1.000                 1.000               0.360                       airborne_ratio (+0.57), survival_ratio (+0.46), shots (+0.22)
+   no_68  Player_2  FP  0.666        13  7.000     0.353           0.583                 0.286               0.474           survival_ratio (+0.52), velocity_mean (+0.22), hidden_track_ratio (+0.10)
+   no_68  Player_3  FP  0.846        13 18.000     0.258           0.410                 0.778               0.650     airborne_ratio (+0.94), survival_ratio (+0.34), xhair_hidden_err_median (+0.24)
+   no_68  Player_4  FP  0.896        13 20.000     0.955           0.952                 1.000               0.741             airborne_ratio (+0.56), survival_ratio (+0.39), unspotted_kills (+0.25)
+   no_68  Player_5  FP  0.633        13  3.000     0.235           0.188                 0.000               0.700      survival_ratio (+0.54), xhair_hidden_err_median (+0.19), velocity_mean (+0.18)
+   no_70  Player_1  FP  0.457        15  2.000     0.254           0.294                 0.750               0.264                      survival_ratio (+0.19), unspotted_kills (+0.04), shots (+0.01)
+   no_70  Player_2  FP  0.599        15  3.143     0.517           0.422                 0.864               0.477              head_hits (+0.22), unspotted_kills (+0.21), hidden_track_ratio (+0.20)
+   no_70  Player_3  FP  0.455        15  1.400     0.353           0.500                 0.571               0.280                      shots (+0.13), survival_ratio (+0.11), unspotted_kills (+0.03)
+   no_70  Player_4  FP  0.568        15  2.600     0.276           0.481                 0.462               0.372         airborne_ratio (+0.32), hidden_track_ratio (+0.11), unspotted_kills (+0.11)
+   no_70  Player_9  FP  0.543        15  1.333     0.429           0.407                 0.688               0.555               hidden_track_ratio (+0.21), unspotted_kills (+0.19), accuracy (+0.12)
+   no_77  Player_1  FP  0.795        13  1.000     0.421           0.000                 0.000               0.396                       airborne_ratio (+1.06), survival_ratio (+0.41), shots (+0.09)
+   no_77  Player_2  FP  0.728        13  0.000     0.294           0.000                 0.000               0.481     airborne_ratio (+0.52), survival_ratio (+0.48), xhair_hidden_err_median (+0.28)
+   no_77  Player_3  FP  0.708        13 12.000     0.833           0.240                 1.000               0.583     survival_ratio (+0.36), xhair_hidden_err_median (+0.19), airborne_ratio (+0.16)
+   no_77  Player_4  FP  0.871        13 16.000     0.739           0.706                 0.688               0.567          airborne_ratio (+0.87), survival_ratio (+0.42), hidden_track_ratio (+0.18)
+   no_77  Player_5  FP  0.695        13  1.000     0.500           1.000                 1.000               0.209              survival_ratio (+0.52), xhair_hidden_err_median (+0.24), shots (+0.24)
+   no_78 Player_10  FP  0.628        13  2.000     0.375           1.000                 0.500               0.158                               survival_ratio (+0.49), shots (+0.20), damage (+0.07)
+   no_78  Player_6  FP  0.789        13  7.000     0.733           0.227                 0.643               0.406          airborne_ratio (+0.67), survival_ratio (+0.27), hidden_track_ratio (+0.13)
+   no_78  Player_7  FP  0.736        13 11.000     0.714           0.533                 0.727               0.443                       survival_ratio (+0.42), airborne_ratio (+0.21), shots (+0.19)
+   no_78  Player_8  FP  0.843        13  7.500     0.750           0.733                 0.800               0.598          airborne_ratio (+0.68), survival_ratio (+0.26), hidden_track_ratio (+0.19)
+   no_78  Player_9  FP  0.766        13  9.000     0.733           0.727                 0.889               0.406                       survival_ratio (+0.46), airborne_ratio (+0.25), shots (+0.18)
+   no_80 Player_10  FP  0.706         6  0.000     0.000           0.000                 0.000               0.065                       airborne_ratio (+0.57), survival_ratio (+0.47), shots (+0.23)
+   no_80  Player_6  FP  0.839         6  6.000     1.000           0.667                 0.833               0.436                       airborne_ratio (+0.50), survival_ratio (+0.44), shots (+0.23)
+   no_80  Player_7  FP  0.739         6  1.000     1.000           1.000                 1.000               0.130              survival_ratio (+0.49), shots (+0.25), xhair_hidden_err_median (+0.18)
+   no_80  Player_8  FP  0.878         6 13.000     0.971           0.441                 0.846               0.702                   airborne_ratio (+0.69), survival_ratio (+0.41), head_hits (+0.34)
+   no_80  Player_9  FP  0.654         6  1.000     0.200           1.000                 1.000               0.506              survival_ratio (+0.52), shots (+0.18), xhair_hidden_err_median (+0.14)
+   no_97  Player_1  FP  0.605        14  1.875     0.261           1.000                 0.667               0.544              hidden_track_ratio (+0.25), head_hits (+0.23), unspotted_kills (+0.14)
+   no_97 Player_10  FP  0.466        14  0.833     0.092           0.625                 0.600               0.182                  damage (+0.09), hidden_track_ratio (+0.04), survival_ratio (+0.02)
+   no_97  Player_6  FP  0.649        14  7.000     0.444           0.694                 1.000               0.396                  survival_ratio (+0.28), head_hits (+0.23), unspotted_kills (+0.14)
+   no_97  Player_7  FP  0.487        14  1.222     0.314           0.750                 0.727               0.294              unspotted_kills (+0.12), head_hits (+0.10), hidden_track_ratio (+0.04)
+   no_97  Player_9  FP  0.714        14  3.400     0.636           0.607                 0.882               0.397                  unspotted_kills (+0.23), airborne_ratio (+0.21), head_hits (+0.17)
+  wi_121  Player_4  FN  0.358        13  0.182     0.095           1.000                 0.000               0.269                           shots (+0.17), damage (+0.09), hidden_track_ratio (-0.01)
+  wi_139  Player_8  FN  0.407         7  0.500     1.000           1.000                 0.667               0.148                        shots (+0.16), airborne_ratio (+0.08), velocity_mean (+0.04)
+  wi_152  Player_3  FN  0.403        15  2.000     0.306           0.244                 0.312               0.387              hidden_track_ratio (+0.10), head_hits (+0.05), unspotted_kills (+0.05)
+  wi_152  Player_9  FN  0.397        15  0.462     0.444           0.417                 0.167               0.378          shots (+0.15), hidden_track_ratio (+0.15), xhair_hidden_err_median (+0.03)
+  wi_214  Player_3  FN  0.432         6  5.500     0.234           0.269                 0.636               0.357              hidden_track_ratio (+0.20), unspotted_kills (+0.19), head_hits (+0.17)
+  wi_214  Player_4  FN  0.431         6  0.333     0.296           0.000                 0.000               0.397 airborne_ratio (+0.12), xhair_hidden_err_median (+0.10), hidden_track_ratio (+0.08)
+  wi_214  Player_7  FN  0.405         6  1.750     0.279           0.368                 0.000               0.334           head_hits (+0.19), xhair_hidden_err_median (+0.12), velocity_mean (+0.11)
+2026-12-17 14:10:49 | INFO    | Yakalanan (TP) vs kaçırılan (FN) hileci medyanları:
+                         TP     FN
+kd                    4.000  0.500
+accuracy              0.648  0.296
+head_hit_ratio        0.602  0.368
+unspotted_kill_ratio  0.774  0.167
+hidden_track_ratio    0.345  0.357
+2026-12-17 14:10:49 | INFO    | Dürüst oyuncularda yanlış alarm: tümü 0.367, en yüksek K/D'li %20 → 0.800 (n=30); temizlerde skor–K/D korelasyonu r=0.60
+2026-12-17 14:10:49 | INFO    | Hileci maçlarında işaretlenmemiş 87 oyuncunun %18.4'i XGBoost tarafından işaretlendi (temiz maç FPR %36.7; veri kartı: bu grupta etiket kesinliği %55.6)
+2026-12-17 14:10:50 | INFO    | ADIM BİTTİ: final_test (56.0 sn)
+2026-12-17 14:10:50 | INFO    | ======================================================================
+2026-12-17 14:10:50 | INFO    | ADIM BAŞLADI: report
+2026-12-17 14:10:50 | INFO    | Demo tabloları: outputs/demo/ (290 oyuncu, 3393 oyuncu-round), eşik=0.4349
+2026-12-17 14:10:50 | INFO    | Rapor yazıldı: outputs/REPORT.md
+2026-12-17 14:10:50 | INFO    | ADIM BİTTİ: report (0.1 sn)
+2026-12-17 14:10:50 | INFO    | Orkestratör tamamlandı.

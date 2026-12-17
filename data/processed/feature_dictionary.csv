@@ -1,0 +1,34 @@
+feature,aciklama
+aim_speed_mean,Ortalama açısal hız (°/tick)
+aim_speed_p95,Açısal hız 95. yüzdelik
+aim_speed_p99,Açısal hız 99. yüzdelik
+aim_accel_p95,Açısal ivme 95. yüzdelik
+snap_rate,Hareketli tick'lerde >10°/tick ani dönüş oranı
+aim_still_ratio,Nişanın hiç oynamadığı tick oranı
+velocity_mean,Ortalama hareket hızı
+airborne_ratio,Havada geçen tick oranı
+mouse_active_ratio,Mouse girdisi ≠ 0 tick oranı
+aim_no_mouse_ratio,Nişan döndüğü halde mouse girdisi 0 olan tick oranı
+survival_ratio,Round'un canlı geçirilen oranı
+xhair_vis_err_median,Görünen en yakın düşmana nişangah açısı (medyan °)
+xhair_hidden_err_median,Görünmeyen (duvar arkası) düşmana nişangah açısı (medyan °)
+hidden_track_ratio,Görünmeyen düşman varken nişangahın ona <10° olduğu tick oranı
+prefire_err_median,Düşman görünür olduğu anda nişangah açısı (medyan °)
+time_to_target_median,Düşman göründükten sonra nişangahın <3° gelmesi (sn)
+prehit_err_median,İlk isabetten 8 tick önce kurbana nişangah açısı (°)
+kills,Kill sayısı
+hs_kills,Headshot kill
+unspotted_kills,Kurbanı görmeden kill
+wallbang_kills,Duvar delerek kill
+died,Round'da öldü mü (0/1)
+damage,Verilen hasar
+shots,Silah atışı
+gun_hits,Silah isabeti
+head_hits,Kafa isabeti
+first_hits,Çatışma başlatan isabet sayısı
+unseen_first_hits,Görmeden çatışma başlatan isabet
+accuracy,İsabet / atış
+head_hit_ratio,Kafa isabeti / isabet
+reaction_time_median,"Görmeye başlamadan isabete süre (sn, medyan)"
+kill_distance_mean,Ortalama kill mesafesi
+prekill_flick_mean,Kill öncesi 0.25 sn maks açısal hız

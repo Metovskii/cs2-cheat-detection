@@ -1,0 +1,4 @@
+duzen,olcut,cv_tahmini,test_ayni_olcut,test_capraz,test_mac_ici,test_dengeli,iyimserlik
+Rastgele round bölme (aynı oyuncu iki tarafta),round ROC-AUC,0.7981,0.7637,0.8031,0.9378,0.8705,0.0344
+"Maç gruplu, yalnız temiz etiket, yalnız çapraz AUC (pilot v1)",çapraz AUC,0.8556,0.7889,0.7889,0.902,0.8455,0.0666
+"Maç gruplu, tüm oyuncular, dengeli AUC (bu çalışma)",dengeli AUC,0.8935,0.8705,0.8031,0.9378,0.8705,0.0231

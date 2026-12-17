@@ -1,0 +1,56 @@
+2026-12-17 15:03:49 | INFO    | Orkestratör başladı. Adımlar: ['robustness']
+2026-12-17 15:03:49 | INFO    | ======================================================================
+2026-12-17 15:03:49 | INFO    | ADIM BAŞLADI: robustness
+2026-12-17 15:04:00 | INFO    | T1 Değerlendirme tuzakları (XGBoost):
+                                                        duzen         olcut  cv_tahmini  test_ayni_olcut  test_capraz  test_mac_ici  test_dengeli  iyimserlik
+               Rastgele round bölme (aynı oyuncu iki tarafta) round ROC-AUC       0.798            0.764        0.803         0.938         0.870       0.034
+Maç gruplu, yalnız temiz etiket, yalnız çapraz AUC (pilot v1)    çapraz AUC       0.856            0.789        0.789         0.902         0.845       0.067
+          Maç gruplu, tüm oyuncular, dengeli AUC (bu çalışma)   dengeli AUC       0.894            0.870        0.803         0.938         0.870       0.023
+2026-12-17 15:04:22 | INFO    | T2 Model − K/D kuralı, test dengeli AUC, maç düzeyi eşleştirilmiş bootstrap (1000):
+       model  dengeli_auc  kd_dengeli_auc  fark  fark_ci_alt  fark_ci_ust  p_model_daha_iyi
+         KNN        0.870           0.845 0.026       -0.020        0.073             0.871
+RandomForest        0.866           0.845 0.022       -0.021        0.063             0.865
+     XGBoost        0.870           0.845 0.027       -0.021        0.074             0.883
+2026-12-17 15:04:22 | INFO    | T3 Nişangah feature'ları envanteri:
+                feature               durum  round_eksik  round_auc  oyuncu_eksik  oyuncu_auc
+   xhair_vis_err_median elendi: eksik > %50        0.509        NaN         0.045       0.399
+xhair_hidden_err_median    seçildi (sıra 5)        0.094      0.397         0.003       0.276
+     hidden_track_ratio    seçildi (sıra 4)        0.105      0.606         0.003       0.728
+     prefire_err_median elendi: eksik > %50        0.509        NaN         0.045       0.378
+  time_to_target_median elendi: eksik > %50        0.574        NaN         0.068       0.382
+      prehit_err_median elendi: eksik > %50        0.545        NaN         0.060       0.503
+2026-12-17 15:04:22 | INFO    | T3 Durum özeti: {'elendi': 15, 'seçildi': 10, 'seçilmedi': 8}
+2026-12-17 15:04:22 | INFO    | T4 Kalite eşiği duyarlılığı (dev ve test eşit oranda etkileniyor mu?):
+ esik  dev_cikan  dev_toplam  test_cikan  test_toplam  hileci_maci  temiz_mac  dev_oran  test_oran
+  2.0          4         149           2           38            3          3     0.027      0.053
+  2.5         24         149           3           38           19          8     0.161      0.079
+  3.0         30         149           7           38           26         11     0.201      0.184
+  3.5         36         149           8           38           28         16     0.242      0.211
+  4.0         41         149           9           38           34         16     0.275      0.237
+Lobi kill başına atış dağılımı:
+      count  mean   std   min   10%   25%   50%    max
+set                                                   
+dev   149.0  9.48  7.14  1.33  2.26  3.51  6.61  28.95
+test   38.0  9.68  8.75  1.25  2.81  4.04  6.23  49.44
+2026-12-17 15:04:23 | INFO    | T5 Örneklem temsiliyeti:
+              klasor  toplam  boyut_filtresi  medyan_mb_tum  medyan_mb_ornek  indirilen  analizde  analizde_test  medyan_round
+with_cheater_present     317             174           41.6             29.3        100        72             14          13.0
+  no_cheater_present     478              88           72.0             29.6         88        74             15          13.0
+2026-12-17 15:04:23 | INFO    | T6 Dürüst oyuncularda varyansın maçlar arası payı (yüksek = feature maç koşullarına bağlı):
+                feature  mac_arasi_varyans_payi  hileci  hileci_maci_durust  temiz_mac
+          velocity_mean                   0.160 151.318             121.626    143.978
+               accuracy                   0.151   0.597               0.202      0.348
+         airborne_ratio                   0.142   0.182               0.085      0.100
+                  shots                   0.140   3.139               4.897      7.134
+xhair_hidden_err_median                   0.083  24.247              36.216     29.156
+     hidden_track_ratio                   0.079   0.353               0.235      0.271
+                 damage                   0.072 153.721              34.655     90.944
+        unspotted_kills                   0.069   0.577               0.055      0.234
+         survival_ratio                   0.064   0.880               0.755      0.769
+              head_hits                   0.049   0.808               0.158      0.408
+2026-12-17 15:04:28 | INFO    | T6b airborne_ratio ablasyonu (dev 5-fold, XGBoost):
+                        dengeli  capraz  mac_ici  kisayol
+tüm 10 feature            0.894   0.857    0.930    0.510
+airborne_ratio olmadan    0.887   0.850    0.923    0.491
+2026-12-17 15:04:28 | INFO    | ADIM BİTTİ: robustness (39.1 sn)
+2026-12-17 15:04:28 | INFO    | Orkestratör tamamlandı.

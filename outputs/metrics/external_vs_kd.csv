@@ -1,0 +1,5 @@
+model,fark,ci_alt,ci_ust,p_model_daha_iyi
+KNN,0.1098,0.0626,0.1618,1.0
+RandomForest,0.1143,0.0633,0.1663,1.0
+XGBoost,0.1084,0.0584,0.1625,1.0
+IsolationForest,0.0162,-0.0588,0.0917,0.668

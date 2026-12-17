@@ -1,0 +1,97 @@
+{
+  "k": 8,
+  "best_k": 8,
+  "selection_rule": "1-SE kuralı, KNN/RF/XGB ort. PR-AUC, 3x5 gruplu CV",
+  "selected_features": [
+    "head_hit_ratio",
+    "deaths_per_round",
+    "accuracy",
+    "reaction_unspotted_hit_ratio",
+    "kd_ratio",
+    "unspotted_kill_ratio",
+    "airborne_ratio",
+    "hs_kill_ratio"
+  ],
+  "full_ranking_non_redundant": [
+    "head_hit_ratio",
+    "deaths_per_round",
+    "accuracy",
+    "reaction_unspotted_hit_ratio",
+    "kd_ratio",
+    "unspotted_kill_ratio",
+    "airborne_ratio",
+    "hs_kill_ratio",
+    "reaction_time_median",
+    "adr",
+    "wallbang_kill_ratio",
+    "mouse_active_ratio",
+    "aim_speed_p99",
+    "snap_rate",
+    "aim_still_ratio",
+    "kill_distance_mean",
+    "aim_no_mouse_ratio",
+    "yaw_pitch_ratio",
+    "prekill_flick_mean",
+    "velocity_mean",
+    "aim_speed_std",
+    "aim_accel_p95",
+    "aim_speed_p95",
+    "blind_kill_ratio",
+    "prekill_settle_mean",
+    "prekill_rotation_mean",
+    "air_kill_ratio",
+    "thrusmoke_kill_ratio"
+  ],
+  "fold_stability": {
+    "head_hit_ratio": 15,
+    "deaths_per_round": 15,
+    "accuracy": 15,
+    "reaction_unspotted_hit_ratio": 15,
+    "kd_ratio": 13,
+    "unspotted_kill_ratio": 12,
+    "airborne_ratio": 15,
+    "hs_kill_ratio": 7,
+    "reaction_time_median": 5,
+    "adr": 0,
+    "wallbang_kill_ratio": 5,
+    "mouse_active_ratio": 1,
+    "aim_speed_p99": 0,
+    "snap_rate": 0,
+    "aim_still_ratio": 0,
+    "kill_distance_mean": 2,
+    "aim_no_mouse_ratio": 0,
+    "yaw_pitch_ratio": 0,
+    "prekill_flick_mean": 0,
+    "velocity_mean": 0,
+    "aim_speed_std": 0,
+    "aim_accel_p95": 0,
+    "aim_speed_p95": 0,
+    "blind_kill_ratio": 0,
+    "prekill_settle_mean": 0,
+    "prekill_rotation_mean": 0,
+    "air_kill_ratio": 0,
+    "thrusmoke_kill_ratio": 0
+  },
+  "redundant_pairs": [
+    [
+      "aim_speed_mean",
+      "aim_speed_p95",
+      0.966
+    ],
+    [
+      "aim_speed_mean",
+      "aim_speed_p99",
+      0.887
+    ],
+    [
+      "aim_accel_p95",
+      "aim_accel_mean",
+      0.957
+    ],
+    [
+      "kills_per_round",
+      "adr",
+      0.946
+    ]
+  ]
+}

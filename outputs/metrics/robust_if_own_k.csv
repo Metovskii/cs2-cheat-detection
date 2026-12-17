@@ -1,0 +1,3 @@
+ayar,k,dev_5x5_dengeli,dev_5x5_std,test_dengeli,test_capraz,test_mac_ici
+k=10 (ortak),10,0.747,0.029,0.7931,0.7396,0.8467
+k=17 (IF'nin kendi 1-SE seçimi),17,0.7884,0.0184,0.8369,0.781,0.8929

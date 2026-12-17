@@ -1,0 +1,9 @@
+{
+  "aggregator": "mean",
+  "thresholds": {
+    "KNN": 0.3045001204043918,
+    "RandomForest": 0.4439286060349567,
+    "XGBoost": 0.42989813453621334,
+    "IsolationForest": 0.5081285373404101
+  }
+}

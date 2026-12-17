@@ -1,0 +1,13 @@
+strateji,feature_seti,model,n_feature,cross_auc,within_auc,cross_pr_auc,balanced_auc,honest_match_type_auc
+clean_matches,raw,RandomForest,29,0.8619,0.9039,0.6935,0.8829,0.565
+clean_matches,raw,XGBoost,29,0.856,0.8924,0.6888,0.8742,0.5699
+clean_matches,relative,RandomForest,29,0.8648,0.8863,0.6996,0.8756,0.5977
+clean_matches,relative,XGBoost,29,0.859,0.8817,0.7008,0.8703,0.5981
+clean_matches,both,RandomForest,58,0.8627,0.8912,0.696,0.877,0.5991
+clean_matches,both,XGBoost,58,0.8592,0.8822,0.7104,0.8707,0.6002
+all,raw,RandomForest,25,0.8603,0.9287,0.6803,0.8945,0.4877
+all,raw,XGBoost,25,0.8598,0.9282,0.6849,0.894,0.4985
+all,relative,RandomForest,25,0.861,0.9211,0.676,0.8911,0.4807
+all,relative,XGBoost,25,0.8572,0.9167,0.6847,0.887,0.5011
+all,both,RandomForest,50,0.8644,0.9264,0.6809,0.8954,0.5096
+all,both,XGBoost,50,0.8596,0.9223,0.6845,0.8909,0.5335

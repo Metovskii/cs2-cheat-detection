@@ -1,0 +1,9 @@
+{
+  "best_model": "XGBoost",
+  "best_rule": "Kural: kd",
+  "fpr_all": 0.36666666666666664,
+  "fpr_top_kd": 0.8,
+  "kd_score_corr_clean": 0.6013609729206182,
+  "unlabeled_flag_rate": 0.1839080459770115,
+  "n_unlabeled": 87
+}

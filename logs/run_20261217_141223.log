@@ -1,0 +1,7 @@
+2026-12-17 14:12:23 | INFO    | Orkestratör başladı. Adımlar: ['report']
+2026-12-17 14:12:23 | INFO    | ======================================================================
+2026-12-17 14:12:23 | INFO    | ADIM BAŞLADI: report
+2026-12-17 14:12:25 | INFO    | Demo tabloları: outputs/demo/ (290 oyuncu, 3393 oyuncu-round), eşik=0.4349
+2026-12-17 14:12:25 | INFO    | Rapor yazıldı: outputs/REPORT.md
+2026-12-17 14:12:25 | INFO    | ADIM BİTTİ: report (2.1 sn)
+2026-12-17 14:12:25 | INFO    | Orkestratör tamamlandı.

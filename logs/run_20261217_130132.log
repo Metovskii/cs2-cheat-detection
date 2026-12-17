@@ -1,0 +1,18 @@
+2026-12-17 13:01:32 | INFO    | Orkestratör başladı. Adımlar: ['train', 'report']
+2026-12-17 13:01:32 | INFO    | ======================================================================
+2026-12-17 13:01:32 | INFO    | ADIM BAŞLADI: train
+2026-12-17 13:01:34 | ERROR   | ADIM HATA: train
+Traceback (most recent call last):
+  File "D:\Projects\CS2CheatDetection\src\logger.py", line 60, in step
+    yield lg
+  File "D:\Projects\CS2CheatDetection\run_pipeline.py", line 33, in main
+    from src import train_eval; train_eval.run(lg)
+                                ^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\CS2CheatDetection\src\train_eval.py", line 107, in run
+    sel = json.loads((config.PROCESSED_DIR / "selected_features.json").read_text(encoding="utf-8"))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1028, in read_text
+    return f.read()
+           ^^^^^^^^
+  File "<frozen codecs>", line 322, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xfd in position 61: invalid start byte

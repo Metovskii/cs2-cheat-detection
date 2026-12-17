@@ -1,0 +1,9 @@
+{
+  "best_model": "KNN",
+  "best_rule": "Kural: accuracy",
+  "fpr_all": 0.3125,
+  "fpr_top_kd": 0.75,
+  "kd_score_corr_clean": 0.44383912122338587,
+  "unlabeled_flag_rate": 0.10091743119266056,
+  "n_unlabeled": 109
+}

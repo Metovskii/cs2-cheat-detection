@@ -1,0 +1,25 @@
+2026-12-17 16:06:02 | INFO    | Orkestratör başladı. Adımlar: ['external', 'report']
+2026-12-17 16:06:02 | INFO    | ======================================================================
+2026-12-17 16:06:02 | INFO    | ADIM BAŞLADI: external
+2026-12-17 16:06:05 | INFO    | Dış set özellikleri hazır: external_round_features.csv.gz (70 maç)
+2026-12-17 16:06:06 | INFO    | Dış set: 70 maç → filtre sonrası 67 maç, 670 oyuncu-maç (103 hileci)
+2026-12-17 16:06:10 | INFO    | DIŞ DOĞRULAMA (donmuş modeller, yeni maçlar):
+         yontem  capraz  mac_ici  dengeli  n_oyuncu  dengeli_kisa_le45  n_mac_kisa_le45  dengeli_uzun_gt45  n_mac_uzun_gt45  maxF1_recall  maxF1_fpr_temiz  maxF1_precision_capraz  fpr10_recall  fpr10_fpr_temiz  fpr10_precision_capraz
+            KNN   0.933    0.882    0.907       670              0.863               10              0.902               57         0.660            0.051                   0.791         0.311            0.006                   0.941
+   RandomForest   0.932    0.892    0.912       670              0.873               10              0.904               57         0.573            0.037                   0.819         0.291            0.009                   0.909
+        XGBoost   0.935    0.877    0.906       670              0.864               10              0.901               57         0.592            0.040                   0.813         0.282            0.014                   0.853
+IsolationForest   0.780    0.847    0.813       670              0.865               10              0.847               57         0.680            0.206                   0.493         0.272            0.026                   0.757
+     Kural: K/D   0.752    0.843    0.798       670              0.890               10              0.792               57           NaN              NaN                     NaN         0.252            0.017                   0.812
+2026-12-17 16:06:38 | INFO    | DIŞ DOĞRULAMA model − K/D (dengeli AUC, eşleştirilmiş bootstrap):
+          model  fark  ci_alt  ci_ust  p_model_daha_iyi
+            KNN 0.110   0.063   0.162             1.000
+   RandomForest 0.114   0.063   0.166             1.000
+        XGBoost 0.108   0.058   0.162             1.000
+IsolationForest 0.016  -0.059   0.092             0.668
+2026-12-17 16:06:38 | INFO    | ADIM BİTTİ: external (36.2 sn)
+2026-12-17 16:06:38 | INFO    | ======================================================================
+2026-12-17 16:06:38 | INFO    | ADIM BAŞLADI: report
+2026-12-17 16:06:39 | INFO    | Demo tabloları: outputs/demo/ (290 oyuncu, 3393 oyuncu-round), eşik=0.4349
+2026-12-17 16:06:39 | INFO    | Rapor yazıldı: outputs/REPORT.md
+2026-12-17 16:06:39 | INFO    | ADIM BİTTİ: report (0.4 sn)
+2026-12-17 16:06:39 | INFO    | Orkestratör tamamlandı.

@@ -1,0 +1,32 @@
+feature,aciklama
+aim_speed_mean,Canlıyken tick başına ortalama açısal hız (°/tick)
+aim_speed_std,Açısal hız standart sapması
+aim_speed_p95,Açısal hızın 95. yüzdeliği
+aim_speed_p99,Açısal hızın 99. yüzdeliği
+aim_accel_p95,Açısal ivmenin (|Δhız|) 95. yüzdeliği
+aim_accel_mean,Ortalama açısal ivme
+snap_rate,Hareketli tick'lerde >10°/tick ani dönüş oranı
+aim_still_ratio,Canlı tick'lerde nişanın hiç oynamadığı oran
+yaw_pitch_ratio,Yatay/dikey açısal hız oranı
+prekill_flick_mean,Kill'den önceki 0.25 sn'de maks açısal hız (ort.)
+prekill_settle_mean,Kill'den önceki son 4 tick'te toplam dönüş (kilitlenme)
+prekill_rotation_mean,Kill'den önceki 0.5 sn'de toplam dönüş
+unspotted_kill_ratio,"Kurban, kill anında katil tarafından görülmüyorken kill oranı"
+reaction_time_median,Düşmanı görmeye başlamadan ilk isabete kadar medyan süre (sn)
+reaction_unspotted_hit_ratio,Görmeden isabet ettirme oranı (ilk vuruşlarda)
+wallbang_kill_ratio,Duvar delerek kill oranı
+thrusmoke_kill_ratio,Smoke içinden kill oranı
+kills_per_round,Round başına kill
+deaths_per_round,Round başına ölüm
+kd_ratio,Kill/Death
+hs_kill_ratio,Headshot kill oranı
+adr,Round başına verilen hasar
+accuracy,Silah isabet oranı (isabet / atış)
+head_hit_ratio,İsabetlerin kafaya gelme oranı
+kill_distance_mean,Ortalama kill mesafesi
+blind_kill_ratio,Kör (flash) iken kill oranı
+air_kill_ratio,Havadayken kill oranı
+velocity_mean,Canlıyken ortalama hız
+airborne_ratio,Havada geçirilen tick oranı
+mouse_active_ratio,usercmd mouse girdisi ≠ 0 olan tick oranı
+aim_no_mouse_ratio,Nişan döndüğü halde mouse girdisi 0 olan tick oranı

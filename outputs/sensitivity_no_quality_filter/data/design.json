@@ -1,0 +1,5 @@
+{
+  "strategy": "all",
+  "feature_mode": "raw",
+  "criterion": "dengeli AUC (çapraz+maç-içi)/2, dev 5-fold"
+}

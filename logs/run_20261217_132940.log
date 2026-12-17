@@ -1,0 +1,385 @@
+2026-12-17 13:29:40 | INFO    | Orkestratör başladı. Adımlar: ['download']
+2026-12-17 13:29:40 | INFO    | ======================================================================
+2026-12-17 13:29:40 | INFO    | ADIM BAŞLADI: download
+2026-12-17 13:29:41 | INFO    | with_cheater_present: toplam 317 maç, boyut filtresi sonrası 174, seçilen 100 -> ['0', '2', '3', '4', '5', '6', '8', '11', '12', '14', '15', '17', '19', '26', '29', '32', '34', '35', '39', '40', '42', '45', '47', '49', '50', '54', '55', '56', '59', '61', '62', '64', '67', '73', '85', '93', '96', '100', '104', '105', '113', '114', '115', '116', '120', '121', '125', '130', '133', '136', '139', '140', '142', '144', '150', '151', '152', '154', '163', '165', '167', '171', '186', '191', '192', '193', '194', '196', '197', '201', '202', '203', '204', '205', '211', '212', '214', '218', '224', '232', '235', '236', '244', '245', '246', '247', '251', '253', '267', '269', '276', '278', '280', '285', '287', '291', '292', '304', '315', '316']
+2026-12-17 13:29:46 | INFO    |   indirildi: with_cheater_present/0.parquet
+2026-12-17 13:29:47 | INFO    |   indirildi: with_cheater_present/0.json
+2026-12-17 13:29:50 | INFO    |   indirildi: with_cheater_present/2.parquet
+2026-12-17 13:29:51 | INFO    |   indirildi: with_cheater_present/2.json
+2026-12-17 13:29:55 | INFO    |   indirildi: with_cheater_present/3.parquet
+2026-12-17 13:29:56 | INFO    |   indirildi: with_cheater_present/3.json
+2026-12-17 13:30:01 | INFO    |   indirildi: with_cheater_present/4.parquet
+2026-12-17 13:30:02 | INFO    |   indirildi: with_cheater_present/4.json
+2026-12-17 13:30:06 | INFO    |   indirildi: with_cheater_present/5.parquet
+2026-12-17 13:30:07 | INFO    |   indirildi: with_cheater_present/5.json
+2026-12-17 13:30:12 | INFO    |   indirildi: with_cheater_present/6.parquet
+2026-12-17 13:30:13 | INFO    |   indirildi: with_cheater_present/6.json
+2026-12-17 13:30:13 | INFO    |   zaten var: with_cheater_present/8.parquet
+2026-12-17 13:30:13 | INFO    |   zaten var: with_cheater_present/8.json
+2026-12-17 13:30:17 | INFO    |   indirildi: with_cheater_present/11.parquet
+2026-12-17 13:30:19 | INFO    |   indirildi: with_cheater_present/11.json
+2026-12-17 13:30:23 | INFO    |   indirildi: with_cheater_present/12.parquet
+2026-12-17 13:30:26 | INFO    |   indirildi: with_cheater_present/12.json
+2026-12-17 13:30:32 | INFO    |   indirildi: with_cheater_present/14.parquet
+2026-12-17 13:30:34 | INFO    |   indirildi: with_cheater_present/14.json
+2026-12-17 13:31:39 | INFO    |   indirildi: with_cheater_present/15.parquet
+2026-12-17 13:31:41 | INFO    |   indirildi: with_cheater_present/15.json
+2026-12-17 13:31:41 | INFO    |   zaten var: with_cheater_present/17.parquet
+2026-12-17 13:31:41 | INFO    |   zaten var: with_cheater_present/17.json
+2026-12-17 13:31:45 | INFO    |   indirildi: with_cheater_present/19.parquet
+2026-12-17 13:31:46 | INFO    |   indirildi: with_cheater_present/19.json
+2026-12-17 13:31:51 | INFO    |   indirildi: with_cheater_present/26.parquet
+2026-12-17 13:31:52 | INFO    |   indirildi: with_cheater_present/26.json
+2026-12-17 13:31:52 | INFO    |   zaten var: with_cheater_present/29.parquet
+2026-12-17 13:31:52 | INFO    |   zaten var: with_cheater_present/29.json
+2026-12-17 13:31:52 | INFO    |   zaten var: with_cheater_present/32.parquet
+2026-12-17 13:31:52 | INFO    |   zaten var: with_cheater_present/32.json
+2026-12-17 13:31:57 | INFO    |   indirildi: with_cheater_present/34.parquet
+2026-12-17 13:31:58 | INFO    |   indirildi: with_cheater_present/34.json
+2026-12-17 13:32:02 | INFO    |   indirildi: with_cheater_present/35.parquet
+2026-12-17 13:32:03 | INFO    |   indirildi: with_cheater_present/35.json
+2026-12-17 13:32:03 | INFO    |   zaten var: with_cheater_present/39.parquet
+2026-12-17 13:32:03 | INFO    |   zaten var: with_cheater_present/39.json
+2026-12-17 13:32:05 | INFO    |   indirildi: with_cheater_present/40.parquet
+2026-12-17 13:32:06 | INFO    |   indirildi: with_cheater_present/40.json
+2026-12-17 13:32:11 | INFO    |   indirildi: with_cheater_present/42.parquet
+2026-12-17 13:32:12 | INFO    |   indirildi: with_cheater_present/42.json
+2026-12-17 13:32:12 | INFO    |   zaten var: with_cheater_present/45.parquet
+2026-12-17 13:32:12 | INFO    |   zaten var: with_cheater_present/45.json
+2026-12-17 13:32:14 | INFO    |   indirildi: with_cheater_present/47.parquet
+2026-12-17 13:32:15 | INFO    |   indirildi: with_cheater_present/47.json
+2026-12-17 13:32:19 | INFO    |   indirildi: with_cheater_present/49.parquet
+2026-12-17 13:32:20 | INFO    |   indirildi: with_cheater_present/49.json
+2026-12-17 13:32:20 | INFO    |   zaten var: with_cheater_present/50.parquet
+2026-12-17 13:32:20 | INFO    |   zaten var: with_cheater_present/50.json
+2026-12-17 13:32:23 | INFO    |   indirildi: with_cheater_present/54.parquet
+2026-12-17 13:32:24 | INFO    |   indirildi: with_cheater_present/54.json
+2026-12-17 13:32:28 | INFO    |   indirildi: with_cheater_present/55.parquet
+2026-12-17 13:32:30 | INFO    |   indirildi: with_cheater_present/55.json
+2026-12-17 13:32:30 | INFO    |   zaten var: with_cheater_present/56.parquet
+2026-12-17 13:32:30 | INFO    |   zaten var: with_cheater_present/56.json
+2026-12-17 13:32:34 | INFO    |   indirildi: with_cheater_present/59.parquet
+2026-12-17 13:32:36 | INFO    |   indirildi: with_cheater_present/59.json
+2026-12-17 13:32:36 | INFO    |   zaten var: with_cheater_present/61.parquet
+2026-12-17 13:32:36 | INFO    |   zaten var: with_cheater_present/61.json
+2026-12-17 13:32:41 | INFO    |   indirildi: with_cheater_present/62.parquet
+2026-12-17 13:32:42 | INFO    |   indirildi: with_cheater_present/62.json
+2026-12-17 13:32:47 | INFO    |   indirildi: with_cheater_present/64.parquet
+2026-12-17 13:32:48 | INFO    |   indirildi: with_cheater_present/64.json
+2026-12-17 13:32:54 | INFO    |   indirildi: with_cheater_present/67.parquet
+2026-12-17 13:32:55 | INFO    |   indirildi: with_cheater_present/67.json
+2026-12-17 13:32:55 | INFO    |   zaten var: with_cheater_present/73.parquet
+2026-12-17 13:32:55 | INFO    |   zaten var: with_cheater_present/73.json
+2026-12-17 13:32:55 | INFO    |   zaten var: with_cheater_present/85.parquet
+2026-12-17 13:32:55 | INFO    |   zaten var: with_cheater_present/85.json
+2026-12-17 13:32:58 | INFO    |   indirildi: with_cheater_present/93.parquet
+2026-12-17 13:32:59 | INFO    |   indirildi: with_cheater_present/93.json
+2026-12-17 13:32:59 | INFO    |   zaten var: with_cheater_present/96.parquet
+2026-12-17 13:32:59 | INFO    |   zaten var: with_cheater_present/96.json
+2026-12-17 13:32:59 | INFO    |   zaten var: with_cheater_present/100.parquet
+2026-12-17 13:32:59 | INFO    |   zaten var: with_cheater_present/100.json
+2026-12-17 13:33:02 | INFO    |   indirildi: with_cheater_present/104.parquet
+2026-12-17 13:33:03 | INFO    |   indirildi: with_cheater_present/104.json
+2026-12-17 13:33:07 | INFO    |   indirildi: with_cheater_present/105.parquet
+2026-12-17 13:33:08 | INFO    |   indirildi: with_cheater_present/105.json
+2026-12-17 13:33:08 | INFO    |   zaten var: with_cheater_present/113.parquet
+2026-12-17 13:33:08 | INFO    |   zaten var: with_cheater_present/113.json
+2026-12-17 13:33:12 | INFO    |   indirildi: with_cheater_present/114.parquet
+2026-12-17 13:33:13 | INFO    |   indirildi: with_cheater_present/114.json
+2026-12-17 13:33:18 | INFO    |   indirildi: with_cheater_present/115.parquet
+2026-12-17 13:33:20 | INFO    |   indirildi: with_cheater_present/115.json
+2026-12-17 13:33:23 | INFO    |   indirildi: with_cheater_present/116.parquet
+2026-12-17 13:33:24 | INFO    |   indirildi: with_cheater_present/116.json
+2026-12-17 13:33:28 | INFO    |   indirildi: with_cheater_present/120.parquet
+2026-12-17 13:33:29 | INFO    |   indirildi: with_cheater_present/120.json
+2026-12-17 13:33:29 | INFO    |   zaten var: with_cheater_present/121.parquet
+2026-12-17 13:33:29 | INFO    |   zaten var: with_cheater_present/121.json
+2026-12-17 13:33:31 | INFO    |   indirildi: with_cheater_present/125.parquet
+2026-12-17 13:33:32 | INFO    |   indirildi: with_cheater_present/125.json
+2026-12-17 13:33:36 | INFO    |   indirildi: with_cheater_present/130.parquet
+2026-12-17 13:33:38 | INFO    |   indirildi: with_cheater_present/130.json
+2026-12-17 13:33:55 | INFO    |   indirildi: with_cheater_present/133.parquet
+2026-12-17 13:33:56 | INFO    |   indirildi: with_cheater_present/133.json
+2026-12-17 13:33:56 | INFO    |   zaten var: with_cheater_present/136.parquet
+2026-12-17 13:33:56 | INFO    |   zaten var: with_cheater_present/136.json
+2026-12-17 13:33:59 | INFO    |   indirildi: with_cheater_present/139.parquet
+2026-12-17 13:34:00 | INFO    |   indirildi: with_cheater_present/139.json
+2026-12-17 13:34:04 | INFO    |   indirildi: with_cheater_present/140.parquet
+2026-12-17 13:34:05 | INFO    |   indirildi: with_cheater_present/140.json
+2026-12-17 13:34:05 | INFO    |   zaten var: with_cheater_present/142.parquet
+2026-12-17 13:34:05 | INFO    |   zaten var: with_cheater_present/142.json
+2026-12-17 13:34:10 | INFO    |   indirildi: with_cheater_present/144.parquet
+2026-12-17 13:34:11 | INFO    |   indirildi: with_cheater_present/144.json
+2026-12-17 13:34:11 | INFO    |   zaten var: with_cheater_present/150.parquet
+2026-12-17 13:34:11 | INFO    |   zaten var: with_cheater_present/150.json
+2026-12-17 13:34:14 | INFO    |   indirildi: with_cheater_present/151.parquet
+2026-12-17 13:34:15 | INFO    |   indirildi: with_cheater_present/151.json
+2026-12-17 13:34:15 | INFO    |   zaten var: with_cheater_present/152.parquet
+2026-12-17 13:34:15 | INFO    |   zaten var: with_cheater_present/152.json
+2026-12-17 13:34:19 | INFO    |   indirildi: with_cheater_present/154.parquet
+2026-12-17 13:34:20 | INFO    |   indirildi: with_cheater_present/154.json
+2026-12-17 13:34:20 | INFO    |   zaten var: with_cheater_present/163.parquet
+2026-12-17 13:34:20 | INFO    |   zaten var: with_cheater_present/163.json
+2026-12-17 13:34:23 | INFO    |   indirildi: with_cheater_present/165.parquet
+2026-12-17 13:34:24 | INFO    |   indirildi: with_cheater_present/165.json
+2026-12-17 13:34:24 | INFO    |   zaten var: with_cheater_present/167.parquet
+2026-12-17 13:34:24 | INFO    |   zaten var: with_cheater_present/167.json
+2026-12-17 13:34:28 | INFO    |   indirildi: with_cheater_present/171.parquet
+2026-12-17 13:34:29 | INFO    |   indirildi: with_cheater_present/171.json
+2026-12-17 13:34:29 | INFO    |   zaten var: with_cheater_present/186.parquet
+2026-12-17 13:34:29 | INFO    |   zaten var: with_cheater_present/186.json
+2026-12-17 13:34:34 | INFO    |   indirildi: with_cheater_present/191.parquet
+2026-12-17 13:34:35 | INFO    |   indirildi: with_cheater_present/191.json
+2026-12-17 13:34:38 | INFO    |   indirildi: with_cheater_present/192.parquet
+2026-12-17 13:34:40 | INFO    |   indirildi: with_cheater_present/192.json
+2026-12-17 13:34:40 | INFO    |   zaten var: with_cheater_present/193.parquet
+2026-12-17 13:34:40 | INFO    |   zaten var: with_cheater_present/193.json
+2026-12-17 13:34:43 | INFO    |   indirildi: with_cheater_present/194.parquet
+2026-12-17 13:34:44 | INFO    |   indirildi: with_cheater_present/194.json
+2026-12-17 13:34:48 | INFO    |   indirildi: with_cheater_present/196.parquet
+2026-12-17 13:34:50 | INFO    |   indirildi: with_cheater_present/196.json
+2026-12-17 13:34:51 | INFO    |   indirildi: with_cheater_present/197.parquet
+2026-12-17 13:34:52 | INFO    |   indirildi: with_cheater_present/197.json
+2026-12-17 13:34:52 | INFO    |   zaten var: with_cheater_present/201.parquet
+2026-12-17 13:34:52 | INFO    |   zaten var: with_cheater_present/201.json
+2026-12-17 13:34:55 | INFO    |   indirildi: with_cheater_present/202.parquet
+2026-12-17 13:34:57 | INFO    |   indirildi: with_cheater_present/202.json
+2026-12-17 13:35:00 | INFO    |   indirildi: with_cheater_present/203.parquet
+2026-12-17 13:35:01 | INFO    |   indirildi: with_cheater_present/203.json
+2026-12-17 13:35:05 | INFO    |   indirildi: with_cheater_present/204.parquet
+2026-12-17 13:35:06 | INFO    |   indirildi: with_cheater_present/204.json
+2026-12-17 13:35:10 | INFO    |   indirildi: with_cheater_present/205.parquet
+2026-12-17 13:35:12 | INFO    |   indirildi: with_cheater_present/205.json
+2026-12-17 13:35:15 | INFO    |   indirildi: with_cheater_present/211.parquet
+2026-12-17 13:35:16 | INFO    |   indirildi: with_cheater_present/211.json
+2026-12-17 13:35:19 | INFO    |   indirildi: with_cheater_present/212.parquet
+2026-12-17 13:35:21 | INFO    |   indirildi: with_cheater_present/212.json
+2026-12-17 13:35:26 | INFO    |   indirildi: with_cheater_present/214.parquet
+2026-12-17 13:35:27 | INFO    |   indirildi: with_cheater_present/214.json
+2026-12-17 13:35:33 | INFO    |   indirildi: with_cheater_present/218.parquet
+2026-12-17 13:35:34 | INFO    |   indirildi: with_cheater_present/218.json
+2026-12-17 13:35:39 | INFO    |   indirildi: with_cheater_present/224.parquet
+2026-12-17 13:35:40 | INFO    |   indirildi: with_cheater_present/224.json
+2026-12-17 13:35:43 | INFO    |   indirildi: with_cheater_present/232.parquet
+2026-12-17 13:35:44 | INFO    |   indirildi: with_cheater_present/232.json
+2026-12-17 13:35:45 | INFO    |   indirildi: with_cheater_present/235.parquet
+2026-12-17 13:35:46 | INFO    |   indirildi: with_cheater_present/235.json
+2026-12-17 13:35:46 | INFO    |   zaten var: with_cheater_present/236.parquet
+2026-12-17 13:35:46 | INFO    |   zaten var: with_cheater_present/236.json
+2026-12-17 13:35:50 | INFO    |   indirildi: with_cheater_present/244.parquet
+2026-12-17 13:35:51 | INFO    |   indirildi: with_cheater_present/244.json
+2026-12-17 13:35:55 | INFO    |   indirildi: with_cheater_present/245.parquet
+2026-12-17 13:35:56 | INFO    |   indirildi: with_cheater_present/245.json
+2026-12-17 13:36:00 | INFO    |   indirildi: with_cheater_present/246.parquet
+2026-12-17 13:36:02 | INFO    |   indirildi: with_cheater_present/246.json
+2026-12-17 13:36:02 | INFO    |   zaten var: with_cheater_present/247.parquet
+2026-12-17 13:36:02 | INFO    |   zaten var: with_cheater_present/247.json
+2026-12-17 13:36:07 | INFO    |   indirildi: with_cheater_present/251.parquet
+2026-12-17 13:36:08 | INFO    |   indirildi: with_cheater_present/251.json
+2026-12-17 13:36:12 | INFO    |   indirildi: with_cheater_present/253.parquet
+2026-12-17 13:36:13 | INFO    |   indirildi: with_cheater_present/253.json
+2026-12-17 13:36:18 | INFO    |   indirildi: with_cheater_present/267.parquet
+2026-12-17 13:36:19 | INFO    |   indirildi: with_cheater_present/267.json
+2026-12-17 13:36:19 | INFO    |   zaten var: with_cheater_present/269.parquet
+2026-12-17 13:36:19 | INFO    |   zaten var: with_cheater_present/269.json
+2026-12-17 13:36:22 | INFO    |   indirildi: with_cheater_present/276.parquet
+2026-12-17 13:36:23 | INFO    |   indirildi: with_cheater_present/276.json
+2026-12-17 13:36:27 | INFO    |   indirildi: with_cheater_present/278.parquet
+2026-12-17 13:36:28 | INFO    |   indirildi: with_cheater_present/278.json
+2026-12-17 13:36:30 | INFO    |   indirildi: with_cheater_present/280.parquet
+2026-12-17 13:36:31 | INFO    |   indirildi: with_cheater_present/280.json
+2026-12-17 13:36:36 | INFO    |   indirildi: with_cheater_present/285.parquet
+2026-12-17 13:36:38 | INFO    |   indirildi: with_cheater_present/285.json
+2026-12-17 13:36:38 | INFO    |   zaten var: with_cheater_present/287.parquet
+2026-12-17 13:36:38 | INFO    |   zaten var: with_cheater_present/287.json
+2026-12-17 13:36:38 | INFO    |   zaten var: with_cheater_present/291.parquet
+2026-12-17 13:36:38 | INFO    |   zaten var: with_cheater_present/291.json
+2026-12-17 13:36:42 | INFO    |   indirildi: with_cheater_present/292.parquet
+2026-12-17 13:36:44 | INFO    |   indirildi: with_cheater_present/292.json
+2026-12-17 13:36:48 | INFO    |   indirildi: with_cheater_present/304.parquet
+2026-12-17 13:36:49 | INFO    |   indirildi: with_cheater_present/304.json
+2026-12-17 13:36:54 | INFO    |   indirildi: with_cheater_present/315.parquet
+2026-12-17 13:36:55 | INFO    |   indirildi: with_cheater_present/315.json
+2026-12-17 13:36:55 | INFO    |   zaten var: with_cheater_present/316.parquet
+2026-12-17 13:36:55 | INFO    |   zaten var: with_cheater_present/316.json
+2026-12-17 13:36:55 | INFO    | with_cheater_present: ~2945 MB
+2026-12-17 13:36:56 | INFO    | no_cheater_present: toplam 478 maç, boyut filtresi sonrası 88, seçilen 88 -> ['0', '8', '19', '46', '51', '60', '61', '62', '63', '64', '65', '66', '67', '68', '69', '70', '71', '72', '73', '74', '75', '76', '77', '78', '79', '80', '81', '82', '83', '85', '86', '88', '89', '90', '93', '96', '97', '98', '100', '101', '103', '104', '105', '131', '143', '154', '166', '167', '184', '200', '212', '233', '234', '237', '241', '242', '245', '247', '248', '249', '250', '251', '252', '253', '257', '279', '290', '298', '328', '329', '345', '347', '352', '365', '367', '368', '390', '391', '394', '411', '418', '424', '425', '426', '441', '455', '468', '469']
+2026-12-17 13:36:58 | INFO    |   indirildi: no_cheater_present/0.parquet
+2026-12-17 13:36:59 | INFO    |   indirildi: no_cheater_present/0.json
+2026-12-17 13:37:01 | INFO    |   indirildi: no_cheater_present/8.parquet
+2026-12-17 13:37:01 | INFO    |   indirildi: no_cheater_present/8.json
+2026-12-17 13:37:07 | INFO    |   indirildi: no_cheater_present/19.parquet
+2026-12-17 13:37:08 | INFO    |   indirildi: no_cheater_present/19.json
+2026-12-17 13:37:08 | INFO    |   zaten var: no_cheater_present/46.parquet
+2026-12-17 13:37:08 | INFO    |   zaten var: no_cheater_present/46.json
+2026-12-17 13:37:11 | INFO    |   indirildi: no_cheater_present/51.parquet
+2026-12-17 13:37:12 | INFO    |   indirildi: no_cheater_present/51.json
+2026-12-17 13:37:17 | INFO    |   indirildi: no_cheater_present/60.parquet
+2026-12-17 13:37:18 | INFO    |   indirildi: no_cheater_present/60.json
+2026-12-17 13:37:22 | INFO    |   indirildi: no_cheater_present/61.parquet
+2026-12-17 13:37:23 | INFO    |   indirildi: no_cheater_present/61.json
+2026-12-17 13:37:26 | INFO    |   indirildi: no_cheater_present/62.parquet
+2026-12-17 13:37:27 | INFO    |   indirildi: no_cheater_present/62.json
+2026-12-17 13:37:28 | INFO    |   indirildi: no_cheater_present/63.parquet
+2026-12-17 13:37:29 | INFO    |   indirildi: no_cheater_present/63.json
+2026-12-17 13:37:32 | INFO    |   indirildi: no_cheater_present/64.parquet
+2026-12-17 13:37:33 | INFO    |   indirildi: no_cheater_present/64.json
+2026-12-17 13:37:35 | INFO    |   indirildi: no_cheater_present/65.parquet
+2026-12-17 13:37:36 | INFO    |   indirildi: no_cheater_present/65.json
+2026-12-17 13:37:41 | INFO    |   indirildi: no_cheater_present/66.parquet
+2026-12-17 13:37:42 | INFO    |   indirildi: no_cheater_present/66.json
+2026-12-17 13:37:46 | INFO    |   indirildi: no_cheater_present/67.parquet
+2026-12-17 13:37:47 | INFO    |   indirildi: no_cheater_present/67.json
+2026-12-17 13:37:50 | INFO    |   indirildi: no_cheater_present/68.parquet
+2026-12-17 13:37:52 | INFO    |   indirildi: no_cheater_present/68.json
+2026-12-17 13:37:53 | INFO    |   indirildi: no_cheater_present/69.parquet
+2026-12-17 13:37:54 | INFO    |   indirildi: no_cheater_present/69.json
+2026-12-17 13:37:59 | INFO    |   indirildi: no_cheater_present/70.parquet
+2026-12-17 13:38:00 | INFO    |   indirildi: no_cheater_present/70.json
+2026-12-17 13:38:04 | INFO    |   indirildi: no_cheater_present/71.parquet
+2026-12-17 13:38:05 | INFO    |   indirildi: no_cheater_present/71.json
+2026-12-17 13:38:09 | INFO    |   indirildi: no_cheater_present/72.parquet
+2026-12-17 13:38:11 | INFO    |   indirildi: no_cheater_present/72.json
+2026-12-17 13:38:14 | INFO    |   indirildi: no_cheater_present/73.parquet
+2026-12-17 13:38:15 | INFO    |   indirildi: no_cheater_present/73.json
+2026-12-17 13:38:18 | INFO    |   indirildi: no_cheater_present/74.parquet
+2026-12-17 13:38:19 | INFO    |   indirildi: no_cheater_present/74.json
+2026-12-17 13:38:22 | INFO    |   indirildi: no_cheater_present/75.parquet
+2026-12-17 13:38:26 | INFO    |   indirildi: no_cheater_present/75.json
+2026-12-17 13:38:29 | INFO    |   indirildi: no_cheater_present/76.parquet
+2026-12-17 13:38:30 | INFO    |   indirildi: no_cheater_present/76.json
+2026-12-17 13:38:33 | INFO    |   indirildi: no_cheater_present/77.parquet
+2026-12-17 13:38:34 | INFO    |   indirildi: no_cheater_present/77.json
+2026-12-17 13:38:37 | INFO    |   indirildi: no_cheater_present/78.parquet
+2026-12-17 13:38:38 | INFO    |   indirildi: no_cheater_present/78.json
+2026-12-17 13:38:41 | INFO    |   indirildi: no_cheater_present/79.parquet
+2026-12-17 13:38:42 | INFO    |   indirildi: no_cheater_present/79.json
+2026-12-17 13:38:45 | INFO    |   indirildi: no_cheater_present/80.parquet
+2026-12-17 13:38:46 | INFO    |   indirildi: no_cheater_present/80.json
+2026-12-17 13:38:48 | INFO    |   indirildi: no_cheater_present/81.parquet
+2026-12-17 13:38:48 | INFO    |   indirildi: no_cheater_present/81.json
+2026-12-17 13:38:50 | INFO    |   indirildi: no_cheater_present/82.parquet
+2026-12-17 13:38:51 | INFO    |   indirildi: no_cheater_present/82.json
+2026-12-17 13:38:51 | INFO    |   zaten var: no_cheater_present/83.parquet
+2026-12-17 13:38:51 | INFO    |   zaten var: no_cheater_present/83.json
+2026-12-17 13:38:54 | INFO    |   indirildi: no_cheater_present/85.parquet
+2026-12-17 13:38:55 | INFO    |   indirildi: no_cheater_present/85.json
+2026-12-17 13:38:59 | INFO    |   indirildi: no_cheater_present/86.parquet
+2026-12-17 13:39:01 | INFO    |   indirildi: no_cheater_present/86.json
+2026-12-17 13:39:06 | INFO    |   indirildi: no_cheater_present/88.parquet
+2026-12-17 13:39:07 | INFO    |   indirildi: no_cheater_present/88.json
+2026-12-17 13:39:11 | INFO    |   indirildi: no_cheater_present/89.parquet
+2026-12-17 13:39:12 | INFO    |   indirildi: no_cheater_present/89.json
+2026-12-17 13:39:15 | INFO    |   indirildi: no_cheater_present/90.parquet
+2026-12-17 13:39:16 | INFO    |   indirildi: no_cheater_present/90.json
+2026-12-17 13:39:21 | INFO    |   indirildi: no_cheater_present/93.parquet
+2026-12-17 13:39:23 | INFO    |   indirildi: no_cheater_present/93.json
+2026-12-17 13:39:23 | INFO    |   zaten var: no_cheater_present/96.parquet
+2026-12-17 13:39:23 | INFO    |   zaten var: no_cheater_present/96.json
+2026-12-17 13:39:27 | INFO    |   indirildi: no_cheater_present/97.parquet
+2026-12-17 13:39:28 | INFO    |   indirildi: no_cheater_present/97.json
+2026-12-17 13:39:28 | INFO    |   zaten var: no_cheater_present/98.parquet
+2026-12-17 13:39:28 | INFO    |   zaten var: no_cheater_present/98.json
+2026-12-17 13:39:32 | INFO    |   indirildi: no_cheater_present/100.parquet
+2026-12-17 13:39:33 | INFO    |   indirildi: no_cheater_present/100.json
+2026-12-17 13:39:36 | INFO    |   indirildi: no_cheater_present/101.parquet
+2026-12-17 13:39:37 | INFO    |   indirildi: no_cheater_present/101.json
+2026-12-17 13:39:42 | INFO    |   indirildi: no_cheater_present/103.parquet
+2026-12-17 13:39:43 | INFO    |   indirildi: no_cheater_present/103.json
+2026-12-17 13:39:48 | INFO    |   indirildi: no_cheater_present/104.parquet
+2026-12-17 13:39:49 | INFO    |   indirildi: no_cheater_present/104.json
+2026-12-17 13:39:49 | INFO    |   zaten var: no_cheater_present/105.parquet
+2026-12-17 13:39:49 | INFO    |   zaten var: no_cheater_present/105.json
+2026-12-17 13:39:49 | INFO    |   zaten var: no_cheater_present/131.parquet
+2026-12-17 13:39:49 | INFO    |   zaten var: no_cheater_present/131.json
+2026-12-17 13:39:53 | INFO    |   indirildi: no_cheater_present/143.parquet
+2026-12-17 13:39:55 | INFO    |   indirildi: no_cheater_present/143.json
+2026-12-17 13:39:57 | INFO    |   indirildi: no_cheater_present/154.parquet
+2026-12-17 13:39:58 | INFO    |   indirildi: no_cheater_present/154.json
+2026-12-17 13:39:58 | INFO    |   zaten var: no_cheater_present/166.parquet
+2026-12-17 13:39:58 | INFO    |   zaten var: no_cheater_present/166.json
+2026-12-17 13:40:01 | INFO    |   indirildi: no_cheater_present/167.parquet
+2026-12-17 13:40:01 | INFO    |   indirildi: no_cheater_present/167.json
+2026-12-17 13:40:04 | INFO    |   indirildi: no_cheater_present/184.parquet
+2026-12-17 13:40:05 | INFO    |   indirildi: no_cheater_present/184.json
+2026-12-17 13:40:07 | INFO    |   indirildi: no_cheater_present/200.parquet
+2026-12-17 13:40:12 | INFO    |   indirildi: no_cheater_present/200.json
+2026-12-17 13:40:15 | INFO    |   indirildi: no_cheater_present/212.parquet
+2026-12-17 13:40:16 | INFO    |   indirildi: no_cheater_present/212.json
+2026-12-17 13:40:20 | INFO    |   indirildi: no_cheater_present/233.parquet
+2026-12-17 13:40:21 | INFO    |   indirildi: no_cheater_present/233.json
+2026-12-17 13:40:26 | INFO    |   indirildi: no_cheater_present/234.parquet
+2026-12-17 13:40:27 | INFO    |   indirildi: no_cheater_present/234.json
+2026-12-17 13:40:31 | INFO    |   indirildi: no_cheater_present/237.parquet
+2026-12-17 13:40:32 | INFO    |   indirildi: no_cheater_present/237.json
+2026-12-17 13:40:32 | INFO    |   zaten var: no_cheater_present/241.parquet
+2026-12-17 13:40:32 | INFO    |   zaten var: no_cheater_present/241.json
+2026-12-17 13:40:37 | INFO    |   indirildi: no_cheater_present/242.parquet
+2026-12-17 13:40:38 | INFO    |   indirildi: no_cheater_present/242.json
+2026-12-17 13:40:43 | INFO    |   indirildi: no_cheater_present/245.parquet
+2026-12-17 13:40:44 | INFO    |   indirildi: no_cheater_present/245.json
+2026-12-17 13:40:49 | INFO    |   indirildi: no_cheater_present/247.parquet
+2026-12-17 13:40:50 | INFO    |   indirildi: no_cheater_present/247.json
+2026-12-17 13:40:53 | INFO    |   indirildi: no_cheater_present/248.parquet
+2026-12-17 13:40:54 | INFO    |   indirildi: no_cheater_present/248.json
+2026-12-17 13:40:54 | INFO    |   zaten var: no_cheater_present/249.parquet
+2026-12-17 13:40:54 | INFO    |   zaten var: no_cheater_present/249.json
+2026-12-17 13:40:54 | INFO    |   zaten var: no_cheater_present/250.parquet
+2026-12-17 13:40:54 | INFO    |   zaten var: no_cheater_present/250.json
+2026-12-17 13:40:59 | INFO    |   indirildi: no_cheater_present/251.parquet
+2026-12-17 13:41:00 | INFO    |   indirildi: no_cheater_present/251.json
+2026-12-17 13:41:05 | INFO    |   indirildi: no_cheater_present/252.parquet
+2026-12-17 13:41:06 | INFO    |   indirildi: no_cheater_present/252.json
+2026-12-17 13:41:11 | INFO    |   indirildi: no_cheater_present/253.parquet
+2026-12-17 13:41:12 | INFO    |   indirildi: no_cheater_present/253.json
+2026-12-17 13:41:14 | INFO    |   indirildi: no_cheater_present/257.parquet
+2026-12-17 13:41:15 | INFO    |   indirildi: no_cheater_present/257.json
+2026-12-17 13:41:20 | INFO    |   indirildi: no_cheater_present/279.parquet
+2026-12-17 13:41:21 | INFO    |   indirildi: no_cheater_present/279.json
+2026-12-17 13:41:25 | INFO    |   indirildi: no_cheater_present/290.parquet
+2026-12-17 13:41:26 | INFO    |   indirildi: no_cheater_present/290.json
+2026-12-17 13:41:29 | INFO    |   indirildi: no_cheater_present/298.parquet
+2026-12-17 13:41:30 | INFO    |   indirildi: no_cheater_present/298.json
+2026-12-17 13:41:34 | INFO    |   indirildi: no_cheater_present/328.parquet
+2026-12-17 13:41:36 | INFO    |   indirildi: no_cheater_present/328.json
+2026-12-17 13:41:39 | INFO    |   indirildi: no_cheater_present/329.parquet
+2026-12-17 13:41:40 | INFO    |   indirildi: no_cheater_present/329.json
+2026-12-17 13:41:44 | INFO    |   indirildi: no_cheater_present/345.parquet
+2026-12-17 13:41:46 | INFO    |   indirildi: no_cheater_present/345.json
+2026-12-17 13:41:50 | INFO    |   indirildi: no_cheater_present/347.parquet
+2026-12-17 13:41:52 | INFO    |   indirildi: no_cheater_present/347.json
+2026-12-17 13:41:52 | INFO    |   zaten var: no_cheater_present/352.parquet
+2026-12-17 13:41:52 | INFO    |   zaten var: no_cheater_present/352.json
+2026-12-17 13:41:56 | INFO    |   indirildi: no_cheater_present/365.parquet
+2026-12-17 13:41:57 | INFO    |   indirildi: no_cheater_present/365.json
+2026-12-17 13:42:01 | INFO    |   indirildi: no_cheater_present/367.parquet
+2026-12-17 13:42:02 | INFO    |   indirildi: no_cheater_present/367.json
+2026-12-17 13:42:08 | INFO    |   indirildi: no_cheater_present/368.parquet
+2026-12-17 13:42:09 | INFO    |   indirildi: no_cheater_present/368.json
+2026-12-17 13:42:13 | INFO    |   indirildi: no_cheater_present/390.parquet
+2026-12-17 13:42:14 | INFO    |   indirildi: no_cheater_present/390.json
+2026-12-17 13:42:20 | INFO    |   indirildi: no_cheater_present/391.parquet
+2026-12-17 13:42:21 | INFO    |   indirildi: no_cheater_present/391.json
+2026-12-17 13:42:21 | INFO    |   zaten var: no_cheater_present/394.parquet
+2026-12-17 13:42:21 | INFO    |   zaten var: no_cheater_present/394.json
+2026-12-17 13:42:21 | INFO    |   zaten var: no_cheater_present/411.parquet
+2026-12-17 13:42:21 | INFO    |   zaten var: no_cheater_present/411.json
+2026-12-17 13:42:26 | INFO    |   indirildi: no_cheater_present/418.parquet
+2026-12-17 13:42:27 | INFO    |   indirildi: no_cheater_present/418.json
+2026-12-17 13:42:32 | INFO    |   indirildi: no_cheater_present/424.parquet
+2026-12-17 13:42:34 | INFO    |   indirildi: no_cheater_present/424.json
+2026-12-17 13:42:39 | INFO    |   indirildi: no_cheater_present/425.parquet
+2026-12-17 13:42:40 | INFO    |   indirildi: no_cheater_present/425.json
+2026-12-17 13:42:43 | INFO    |   indirildi: no_cheater_present/426.parquet
+2026-12-17 13:42:44 | INFO    |   indirildi: no_cheater_present/426.json
+2026-12-17 13:42:48 | INFO    |   indirildi: no_cheater_present/441.parquet
+2026-12-17 13:42:49 | INFO    |   indirildi: no_cheater_present/441.json
+2026-12-17 13:42:49 | INFO    |   zaten var: no_cheater_present/455.parquet
+2026-12-17 13:42:49 | INFO    |   zaten var: no_cheater_present/455.json
+2026-12-17 13:42:54 | INFO    |   indirildi: no_cheater_present/468.parquet
+2026-12-17 13:42:55 | INFO    |   indirildi: no_cheater_present/468.json
+2026-12-17 13:42:55 | INFO    |   zaten var: no_cheater_present/469.parquet
+2026-12-17 13:42:55 | INFO    |   zaten var: no_cheater_present/469.json
+2026-12-17 13:42:55 | INFO    | no_cheater_present: ~2517 MB
+2026-12-17 13:42:55 | INFO    | ADIM BİTTİ: download (794.9 sn)
+2026-12-17 13:42:55 | INFO    | Orkestratör tamamlandı.

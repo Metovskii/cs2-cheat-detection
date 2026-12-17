@@ -1,0 +1,44 @@
+2026-12-17 15:53:43 | INFO    | Orkestratör başladı. Adımlar: ['strengthen']
+2026-12-17 15:53:43 | INFO    | ======================================================================
+2026-12-17 15:53:43 | INFO    | ADIM BAŞLADI: strengthen
+2026-12-17 15:53:47 | INFO    | T8 Kurallar 5x5 CV'de (aynı 25 dev fold'u), düzeltilmiş t-testi + Holm:
+          model         kural  model_auc  kural_auc    fark  fark_std  fold_model_ustun       t      p  p_holm  anlamli_0.05
+        XGBoost    Kural: K/D     0.8961     0.8249  0.0712    0.0289              1.00  4.5814 0.0001  0.0006          True
+        XGBoost Kural: isabet     0.8961     0.8172  0.0789    0.0234              1.00  6.2615 0.0000  0.0000          True
+   RandomForest    Kural: K/D     0.8905     0.8249  0.0657    0.0255              1.00  4.7818 0.0001  0.0004          True
+   RandomForest Kural: isabet     0.8905     0.8172  0.0733    0.0235              1.00  5.7873 0.0000  0.0000          True
+            KNN    Kural: K/D     0.8835     0.8249  0.0586    0.0323              1.00  3.3722 0.0025  0.0076          True
+            KNN Kural: isabet     0.8835     0.8172  0.0663    0.0270              1.00  4.5507 0.0001  0.0006          True
+IsolationForest    Kural: K/D     0.7470     0.8249 -0.0779    0.0481              0.08 -3.0063 0.0061  0.0079          True
+IsolationForest Kural: isabet     0.7470     0.8172 -0.0702    0.0409              0.04 -3.1879 0.0040  0.0079          True
+2026-12-17 15:53:50 | INFO    | T9 orijinal: XGB 0.870 RF 0.866 KNN 0.870 IF 0.793 K/D 0.845
+2026-12-17 15:53:53 | INFO    | T9 seed 1: XGB 0.914 RF 0.907 KNN 0.911 IF 0.704 K/D 0.849
+2026-12-17 15:53:56 | INFO    | T9 seed 2: XGB 0.872 RF 0.865 KNN 0.871 IF 0.773 K/D 0.830
+2026-12-17 15:53:59 | INFO    | T9 seed 3: XGB 0.943 RF 0.939 KNN 0.941 IF 0.738 K/D 0.860
+2026-12-17 15:54:02 | INFO    | T9 seed 4: XGB 0.908 RF 0.904 KNN 0.891 IF 0.678 K/D 0.834
+2026-12-17 15:54:05 | INFO    | T9 seed 5: XGB 0.905 RF 0.890 KNN 0.886 IF 0.733 K/D 0.807
+2026-12-17 15:54:05 | INFO    | T9 Tekrarlı dev/test bölmesi (dengeli AUC):
+   bolme  n_test_mac  n_test_hileci  orijinal_dev_ile_ortak_test_mac   KNN  RandomForest  XGBoost  IsolationForest  Kural: K/D  XGB_eksi_KD  denetimli_ort_eksi_KD
+orijinal        29.0         53.000                            0.000 0.870         0.866    0.870            0.793       0.845        0.026                  0.024
+  seed 1        29.0         67.000                           23.000 0.911         0.907    0.914            0.704       0.849        0.066                  0.062
+  seed 2        29.0         56.000                           22.000 0.871         0.865    0.872            0.773       0.830        0.042                  0.039
+  seed 3        29.0         59.000                           26.000 0.941         0.939    0.943            0.738       0.860        0.083                  0.081
+  seed 4        29.0         55.000                           23.000 0.891         0.904    0.908            0.678       0.834        0.074                  0.067
+  seed 5        29.0         63.000                           22.000 0.886         0.890    0.905            0.733       0.807        0.098                  0.086
+     ort        29.0         58.833                           19.333 0.895         0.895    0.902            0.736       0.837        0.065                  0.060
+     std         0.0          5.307                            9.585 0.027         0.028    0.028            0.043       0.018        0.027                  0.024
+     min        29.0         53.000                            0.000 0.870         0.865    0.870            0.678       0.807        0.026                  0.024
+     max        29.0         67.000                           26.000 0.941         0.939    0.943            0.793       0.860        0.098                  0.086
+2026-12-17 15:54:21 | INFO    | T10 Önceden seçilmiş çalışma noktası (dev'de temiz-maç FPR = %10):
+         yontem  dev_recall  dev_fpr_temiz  dev_precision_capraz  dev_isaretli_etiketsiz  dev_n_isaretli  test_recall  test_fpr_temiz  test_precision_capraz  test_isaretli_etiketsiz  test_n_isaretli
+            KNN       0.512          0.100                 0.684                   0.012             191        0.547           0.207                  0.483                    0.000               60
+   RandomForest       0.456          0.100                 0.659                   0.012             177        0.509           0.180                  0.500                    0.011               55
+        XGBoost       0.476          0.100                 0.669                   0.012             182        0.528           0.173                  0.519                    0.000               54
+IsolationForest       0.300          0.100                 0.560                   0.009             137        0.396           0.127                  0.525                    0.023               42
+     Kural: K/D       0.472          0.111                 0.645                   0.030             193        0.472           0.173                  0.490                    0.011               52
+2026-12-17 15:55:07 | INFO    | T11 Isolation Forest kendi k'sıyla (IF eğrisi: en iyi k=17, 1-SE → k=17):
+                           ayar  k  dev_5x5_dengeli  dev_5x5_std  test_dengeli  test_capraz  test_mac_ici
+                   k=10 (ortak) 10            0.747        0.029         0.793        0.740         0.847
+k=17 (IF'nin kendi 1-SE seçimi) 17            0.788        0.018         0.837        0.781         0.893
+2026-12-17 15:55:07 | INFO    | ADIM BİTTİ: strengthen (84.0 sn)
+2026-12-17 15:55:07 | INFO    | Orkestratör tamamlandı.

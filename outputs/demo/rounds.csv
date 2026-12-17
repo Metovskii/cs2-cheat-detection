@@ -1,0 +1,3394 @@
+match,player,round,round_score
+cs_office · no_101 · hilecisiz,Player_3,1,0.531
+cs_office · no_101 · hilecisiz,Player_3,2,0.815
+cs_office · no_101 · hilecisiz,Player_3,3,0.461
+cs_office · no_101 · hilecisiz,Player_3,4,0.31
+cs_office · no_101 · hilecisiz,Player_3,5,0.42
+cs_office · no_101 · hilecisiz,Player_3,6,0.441
+cs_office · no_101 · hilecisiz,Player_3,7,0.642
+cs_office · no_101 · hilecisiz,Player_3,8,0.571
+cs_office · no_101 · hilecisiz,Player_3,9,0.695
+cs_office · no_101 · hilecisiz,Player_3,10,0.45
+cs_office · no_101 · hilecisiz,Player_3,11,0.712
+cs_office · no_101 · hilecisiz,Player_3,12,0.44
+cs_office · no_101 · hilecisiz,Player_3,13,0.911
+cs_office · no_101 · hilecisiz,Player_1,1,0.239
+cs_office · no_101 · hilecisiz,Player_1,2,0.193
+cs_office · no_101 · hilecisiz,Player_1,3,0.528
+cs_office · no_101 · hilecisiz,Player_1,4,0.313
+cs_office · no_101 · hilecisiz,Player_1,5,0.456
+cs_office · no_101 · hilecisiz,Player_1,6,0.715
+cs_office · no_101 · hilecisiz,Player_1,7,0.494
+cs_office · no_101 · hilecisiz,Player_1,8,0.735
+cs_office · no_101 · hilecisiz,Player_1,9,0.73
+cs_office · no_101 · hilecisiz,Player_1,10,0.725
+cs_office · no_101 · hilecisiz,Player_1,11,0.341
+cs_office · no_101 · hilecisiz,Player_1,12,0.856
+cs_office · no_101 · hilecisiz,Player_1,13,0.632
+cs_office · no_101 · hilecisiz,Player_4,1,0.438
+cs_office · no_101 · hilecisiz,Player_4,2,0.679
+cs_office · no_101 · hilecisiz,Player_4,3,0.685
+cs_office · no_101 · hilecisiz,Player_4,4,0.381
+cs_office · no_101 · hilecisiz,Player_4,5,0.312
+cs_office · no_101 · hilecisiz,Player_4,6,0.286
+cs_office · no_101 · hilecisiz,Player_4,7,0.557
+cs_office · no_101 · hilecisiz,Player_4,8,0.597
+cs_office · no_101 · hilecisiz,Player_4,9,0.586
+cs_office · no_101 · hilecisiz,Player_4,10,0.188
+cs_office · no_101 · hilecisiz,Player_4,11,0.491
+cs_office · no_101 · hilecisiz,Player_4,12,0.321
+cs_office · no_101 · hilecisiz,Player_4,13,0.678
+cs_office · no_101 · hilecisiz,Player_2,1,0.396
+cs_office · no_101 · hilecisiz,Player_2,2,0.353
+cs_office · no_101 · hilecisiz,Player_2,3,0.706
+cs_office · no_101 · hilecisiz,Player_2,4,0.472
+cs_office · no_101 · hilecisiz,Player_2,5,0.411
+cs_office · no_101 · hilecisiz,Player_2,6,0.608
+cs_office · no_101 · hilecisiz,Player_2,7,0.414
+cs_office · no_101 · hilecisiz,Player_2,8,0.248
+cs_office · no_101 · hilecisiz,Player_2,9,0.672
+cs_office · no_101 · hilecisiz,Player_2,10,0.586
+cs_office · no_101 · hilecisiz,Player_2,11,0.511
+cs_office · no_101 · hilecisiz,Player_2,12,0.44
+cs_office · no_101 · hilecisiz,Player_2,13,0.281
+cs_office · no_101 · hilecisiz,Player_9,1,0.477
+cs_office · no_101 · hilecisiz,Player_9,2,0.176
+cs_office · no_101 · hilecisiz,Player_9,3,0.296
+cs_office · no_101 · hilecisiz,Player_9,4,0.707
+cs_office · no_101 · hilecisiz,Player_9,5,0.814
+cs_office · no_101 · hilecisiz,Player_9,6,0.624
+cs_office · no_101 · hilecisiz,Player_9,7,0.433
+cs_office · no_101 · hilecisiz,Player_9,8,0.325
+cs_office · no_101 · hilecisiz,Player_9,9,0.339
+cs_office · no_101 · hilecisiz,Player_9,10,0.392
+cs_office · no_101 · hilecisiz,Player_9,11,0.512
+cs_office · no_101 · hilecisiz,Player_9,12,0.469
+cs_office · no_101 · hilecisiz,Player_9,13,0.288
+cs_office · no_101 · hilecisiz,Player_5,1,0.253
+cs_office · no_101 · hilecisiz,Player_5,2,0.588
+cs_office · no_101 · hilecisiz,Player_5,3,0.708
+cs_office · no_101 · hilecisiz,Player_5,4,0.244
+cs_office · no_101 · hilecisiz,Player_5,5,0.763
+cs_office · no_101 · hilecisiz,Player_5,6,0.49
+cs_office · no_101 · hilecisiz,Player_5,7,0.411
+cs_office · no_101 · hilecisiz,Player_5,8,0.645
+cs_office · no_101 · hilecisiz,Player_5,9,0.506
+cs_office · no_101 · hilecisiz,Player_5,10,0.08
+cs_office · no_101 · hilecisiz,Player_5,11,0.141
+cs_office · no_101 · hilecisiz,Player_5,12,0.577
+cs_office · no_101 · hilecisiz,Player_5,13,0.384
+cs_office · no_101 · hilecisiz,Player_10,1,0.791
+cs_office · no_101 · hilecisiz,Player_10,2,0.289
+cs_office · no_101 · hilecisiz,Player_10,3,0.116
+cs_office · no_101 · hilecisiz,Player_10,4,0.493
+cs_office · no_101 · hilecisiz,Player_10,5,0.355
+cs_office · no_101 · hilecisiz,Player_10,6,0.428
+cs_office · no_101 · hilecisiz,Player_10,7,0.596
+cs_office · no_101 · hilecisiz,Player_10,8,0.365
+cs_office · no_101 · hilecisiz,Player_10,9,0.275
+cs_office · no_101 · hilecisiz,Player_10,10,0.392
+cs_office · no_101 · hilecisiz,Player_10,11,0.18
+cs_office · no_101 · hilecisiz,Player_10,12,0.382
+cs_office · no_101 · hilecisiz,Player_10,13,0.318
+cs_office · no_101 · hilecisiz,Player_8,1,0.182
+cs_office · no_101 · hilecisiz,Player_8,2,0.271
+cs_office · no_101 · hilecisiz,Player_8,3,0.334
+cs_office · no_101 · hilecisiz,Player_8,4,0.268
+cs_office · no_101 · hilecisiz,Player_8,5,0.695
+cs_office · no_101 · hilecisiz,Player_8,6,0.364
+cs_office · no_101 · hilecisiz,Player_8,7,0.279
+cs_office · no_101 · hilecisiz,Player_8,8,0.458
+cs_office · no_101 · hilecisiz,Player_8,9,0.206
+cs_office · no_101 · hilecisiz,Player_8,10,0.211
+cs_office · no_101 · hilecisiz,Player_8,11,0.2
+cs_office · no_101 · hilecisiz,Player_8,12,0.38
+cs_office · no_101 · hilecisiz,Player_8,13,0.604
+cs_office · no_101 · hilecisiz,Player_7,1,0.236
+cs_office · no_101 · hilecisiz,Player_7,2,0.398
+cs_office · no_101 · hilecisiz,Player_7,3,0.497
+cs_office · no_101 · hilecisiz,Player_7,4,0.268
+cs_office · no_101 · hilecisiz,Player_7,5,0.366
+cs_office · no_101 · hilecisiz,Player_7,6,0.359
+cs_office · no_101 · hilecisiz,Player_7,7,0.211
+cs_office · no_101 · hilecisiz,Player_7,8,0.205
+cs_office · no_101 · hilecisiz,Player_7,9,0.47
+cs_office · no_101 · hilecisiz,Player_7,10,0.385
+cs_office · no_101 · hilecisiz,Player_7,11,0.215
+cs_office · no_101 · hilecisiz,Player_7,12,0.358
+cs_office · no_101 · hilecisiz,Player_7,13,0.222
+cs_office · no_101 · hilecisiz,Player_6,1,0.231
+cs_office · no_101 · hilecisiz,Player_6,2,0.279
+cs_office · no_101 · hilecisiz,Player_6,3,0.459
+cs_office · no_101 · hilecisiz,Player_6,4,0.213
+cs_office · no_101 · hilecisiz,Player_6,5,0.368
+cs_office · no_101 · hilecisiz,Player_6,6,0.206
+cs_office · no_101 · hilecisiz,Player_6,7,0.264
+cs_office · no_101 · hilecisiz,Player_6,8,0.186
+cs_office · no_101 · hilecisiz,Player_6,9,0.249
+cs_office · no_101 · hilecisiz,Player_6,10,0.069
+cs_office · no_101 · hilecisiz,Player_6,11,0.11
+cs_office · no_101 · hilecisiz,Player_6,12,0.211
+de_anubis · no_105 · hilecisiz,Player_1,1,0.143
+de_anubis · no_105 · hilecisiz,Player_1,2,0.705
+de_anubis · no_105 · hilecisiz,Player_1,3,0.718
+de_anubis · no_105 · hilecisiz,Player_1,4,0.339
+de_anubis · no_105 · hilecisiz,Player_1,5,0.281
+de_anubis · no_105 · hilecisiz,Player_3,1,0.229
+de_anubis · no_105 · hilecisiz,Player_3,2,0.558
+de_anubis · no_105 · hilecisiz,Player_3,3,0.084
+de_anubis · no_105 · hilecisiz,Player_3,4,0.376
+de_anubis · no_105 · hilecisiz,Player_3,5,0.601
+de_anubis · no_105 · hilecisiz,Player_2,1,0.585
+de_anubis · no_105 · hilecisiz,Player_2,2,0.246
+de_anubis · no_105 · hilecisiz,Player_2,3,0.187
+de_anubis · no_105 · hilecisiz,Player_2,4,0.059
+de_anubis · no_105 · hilecisiz,Player_2,5,0.67
+de_anubis · no_105 · hilecisiz,Player_5,1,0.294
+de_anubis · no_105 · hilecisiz,Player_5,2,0.474
+de_anubis · no_105 · hilecisiz,Player_5,3,0.296
+de_anubis · no_105 · hilecisiz,Player_5,4,0.241
+de_anubis · no_105 · hilecisiz,Player_5,5,0.325
+de_anubis · no_105 · hilecisiz,Player_7,1,0.238
+de_anubis · no_105 · hilecisiz,Player_7,2,0.321
+de_anubis · no_105 · hilecisiz,Player_7,3,0.24
+de_anubis · no_105 · hilecisiz,Player_7,4,0.255
+de_anubis · no_105 · hilecisiz,Player_7,5,0.304
+de_anubis · no_105 · hilecisiz,Player_6,1,0.104
+de_anubis · no_105 · hilecisiz,Player_6,2,0.441
+de_anubis · no_105 · hilecisiz,Player_6,3,0.357
+de_anubis · no_105 · hilecisiz,Player_6,4,0.202
+de_anubis · no_105 · hilecisiz,Player_6,5,0.239
+de_anubis · no_105 · hilecisiz,Player_10,1,0.127
+de_anubis · no_105 · hilecisiz,Player_10,2,0.124
+de_anubis · no_105 · hilecisiz,Player_10,3,0.355
+de_anubis · no_105 · hilecisiz,Player_10,4,0.259
+de_anubis · no_105 · hilecisiz,Player_10,5,0.411
+de_anubis · no_105 · hilecisiz,Player_9,1,0.172
+de_anubis · no_105 · hilecisiz,Player_9,2,0.069
+de_anubis · no_105 · hilecisiz,Player_9,3,0.352
+de_anubis · no_105 · hilecisiz,Player_9,4,0.274
+de_anubis · no_105 · hilecisiz,Player_9,5,0.251
+de_anubis · no_105 · hilecisiz,Player_8,1,0.158
+de_anubis · no_105 · hilecisiz,Player_8,2,0.322
+de_anubis · no_105 · hilecisiz,Player_8,3,0.114
+de_anubis · no_105 · hilecisiz,Player_8,4,0.223
+de_anubis · no_105 · hilecisiz,Player_4,1,0.28
+de_anubis · no_105 · hilecisiz,Player_4,2,0.045
+de_anubis · no_105 · hilecisiz,Player_4,3,0.088
+de_anubis · no_105 · hilecisiz,Player_4,4,0.091
+de_anubis · no_105 · hilecisiz,Player_4,5,0.234
+de_train · no_143 · hilecisiz,Player_5,1,0.246
+de_train · no_143 · hilecisiz,Player_5,2,0.148
+de_train · no_143 · hilecisiz,Player_5,3,0.111
+de_train · no_143 · hilecisiz,Player_5,4,0.503
+de_train · no_143 · hilecisiz,Player_5,5,0.32
+de_train · no_143 · hilecisiz,Player_5,6,0.757
+de_train · no_143 · hilecisiz,Player_5,7,0.141
+de_train · no_143 · hilecisiz,Player_5,8,0.637
+de_train · no_143 · hilecisiz,Player_1,1,0.199
+de_train · no_143 · hilecisiz,Player_1,2,0.617
+de_train · no_143 · hilecisiz,Player_1,3,0.161
+de_train · no_143 · hilecisiz,Player_1,4,0.109
+de_train · no_143 · hilecisiz,Player_1,5,0.461
+de_train · no_143 · hilecisiz,Player_1,6,0.559
+de_train · no_143 · hilecisiz,Player_1,7,0.318
+de_train · no_143 · hilecisiz,Player_1,8,0.211
+de_train · no_143 · hilecisiz,Player_3,1,0.14
+de_train · no_143 · hilecisiz,Player_3,2,0.271
+de_train · no_143 · hilecisiz,Player_3,3,0.094
+de_train · no_143 · hilecisiz,Player_3,4,0.16
+de_train · no_143 · hilecisiz,Player_3,5,0.182
+de_train · no_143 · hilecisiz,Player_3,6,0.249
+de_train · no_143 · hilecisiz,Player_3,7,0.74
+de_train · no_143 · hilecisiz,Player_3,8,0.427
+de_train · no_143 · hilecisiz,Player_7,1,0.177
+de_train · no_143 · hilecisiz,Player_7,2,0.182
+de_train · no_143 · hilecisiz,Player_7,3,0.121
+de_train · no_143 · hilecisiz,Player_7,4,0.171
+de_train · no_143 · hilecisiz,Player_7,5,0.243
+de_train · no_143 · hilecisiz,Player_7,6,0.585
+de_train · no_143 · hilecisiz,Player_7,7,0.25
+de_train · no_143 · hilecisiz,Player_7,8,0.238
+de_train · no_143 · hilecisiz,Player_2,1,0.388
+de_train · no_143 · hilecisiz,Player_2,2,0.109
+de_train · no_143 · hilecisiz,Player_2,3,0.378
+de_train · no_143 · hilecisiz,Player_2,4,0.071
+de_train · no_143 · hilecisiz,Player_2,5,0.235
+de_train · no_143 · hilecisiz,Player_2,6,0.177
+de_train · no_143 · hilecisiz,Player_2,7,0.266
+de_train · no_143 · hilecisiz,Player_2,8,0.198
+de_train · no_143 · hilecisiz,Player_4,1,0.211
+de_train · no_143 · hilecisiz,Player_4,2,0.276
+de_train · no_143 · hilecisiz,Player_4,3,0.152
+de_train · no_143 · hilecisiz,Player_4,4,0.106
+de_train · no_143 · hilecisiz,Player_4,5,0.308
+de_train · no_143 · hilecisiz,Player_4,6,0.29
+de_train · no_143 · hilecisiz,Player_4,7,0.087
+de_train · no_143 · hilecisiz,Player_4,8,0.302
+de_train · no_143 · hilecisiz,Player_6,1,0.211
+de_train · no_143 · hilecisiz,Player_6,2,0.54
+de_train · no_143 · hilecisiz,Player_6,3,0.109
+de_train · no_143 · hilecisiz,Player_6,4,0.063
+de_train · no_143 · hilecisiz,Player_6,5,0.206
+de_train · no_143 · hilecisiz,Player_6,6,0.15
+de_train · no_143 · hilecisiz,Player_6,7,0.266
+de_train · no_143 · hilecisiz,Player_6,8,0.118
+de_train · no_143 · hilecisiz,Player_8,1,0.203
+de_train · no_143 · hilecisiz,Player_8,2,0.185
+de_train · no_143 · hilecisiz,Player_8,3,0.128
+de_train · no_143 · hilecisiz,Player_8,4,0.109
+de_train · no_143 · hilecisiz,Player_8,5,0.325
+de_train · no_143 · hilecisiz,Player_8,6,0.111
+de_train · no_143 · hilecisiz,Player_10,1,0.045
+de_train · no_143 · hilecisiz,Player_10,2,0.237
+de_train · no_143 · hilecisiz,Player_10,3,0.249
+de_train · no_143 · hilecisiz,Player_10,4,0.242
+de_train · no_143 · hilecisiz,Player_10,5,0.221
+de_train · no_143 · hilecisiz,Player_10,6,0.185
+de_train · no_143 · hilecisiz,Player_10,7,0.027
+de_train · no_143 · hilecisiz,Player_10,8,0.173
+de_train · no_143 · hilecisiz,Player_9,1,0.542
+de_train · no_143 · hilecisiz,Player_9,2,0.147
+de_train · no_143 · hilecisiz,Player_9,3,0.116
+de_train · no_143 · hilecisiz,Player_9,4,0.12
+de_train · no_143 · hilecisiz,Player_9,5,0.167
+de_train · no_143 · hilecisiz,Player_9,6,0.132
+de_train · no_143 · hilecisiz,Player_9,7,0.072
+de_train · no_143 · hilecisiz,Player_9,8,0.02
+de_dust2 · no_19 · hilecisiz,Player_10,1,0.194
+de_dust2 · no_19 · hilecisiz,Player_10,2,0.203
+de_dust2 · no_19 · hilecisiz,Player_10,3,0.369
+de_dust2 · no_19 · hilecisiz,Player_10,4,0.339
+de_dust2 · no_19 · hilecisiz,Player_10,5,0.561
+de_dust2 · no_19 · hilecisiz,Player_10,6,0.265
+de_dust2 · no_19 · hilecisiz,Player_10,7,0.587
+de_dust2 · no_19 · hilecisiz,Player_10,8,0.396
+de_dust2 · no_19 · hilecisiz,Player_10,9,0.17
+de_dust2 · no_19 · hilecisiz,Player_9,1,0.117
+de_dust2 · no_19 · hilecisiz,Player_9,2,0.251
+de_dust2 · no_19 · hilecisiz,Player_9,3,0.25
+de_dust2 · no_19 · hilecisiz,Player_9,4,0.38
+de_dust2 · no_19 · hilecisiz,Player_9,5,0.25
+de_dust2 · no_19 · hilecisiz,Player_9,6,0.473
+de_dust2 · no_19 · hilecisiz,Player_9,7,0.431
+de_dust2 · no_19 · hilecisiz,Player_9,8,0.49
+de_dust2 · no_19 · hilecisiz,Player_9,9,0.342
+de_dust2 · no_19 · hilecisiz,Player_8,1,0.142
+de_dust2 · no_19 · hilecisiz,Player_8,2,0.198
+de_dust2 · no_19 · hilecisiz,Player_8,3,0.468
+de_dust2 · no_19 · hilecisiz,Player_8,4,0.144
+de_dust2 · no_19 · hilecisiz,Player_8,5,0.18
+de_dust2 · no_19 · hilecisiz,Player_8,6,0.273
+de_dust2 · no_19 · hilecisiz,Player_8,7,0.374
+de_dust2 · no_19 · hilecisiz,Player_8,8,0.312
+de_dust2 · no_19 · hilecisiz,Player_8,9,0.209
+de_dust2 · no_19 · hilecisiz,Player_7,1,0.165
+de_dust2 · no_19 · hilecisiz,Player_7,2,0.129
+de_dust2 · no_19 · hilecisiz,Player_7,3,0.358
+de_dust2 · no_19 · hilecisiz,Player_7,4,0.492
+de_dust2 · no_19 · hilecisiz,Player_7,5,0.056
+de_dust2 · no_19 · hilecisiz,Player_7,6,0.042
+de_dust2 · no_19 · hilecisiz,Player_7,7,0.281
+de_dust2 · no_19 · hilecisiz,Player_7,8,0.342
+de_dust2 · no_19 · hilecisiz,Player_7,9,0.132
+de_dust2 · no_19 · hilecisiz,Player_6,1,0.527
+de_dust2 · no_19 · hilecisiz,Player_6,2,0.127
+de_dust2 · no_19 · hilecisiz,Player_6,3,0.118
+de_dust2 · no_19 · hilecisiz,Player_6,4,0.186
+de_dust2 · no_19 · hilecisiz,Player_6,5,0.119
+de_dust2 · no_19 · hilecisiz,Player_6,6,0.039
+de_dust2 · no_19 · hilecisiz,Player_6,7,0.206
+de_dust2 · no_19 · hilecisiz,Player_6,8,0.476
+de_dust2 · no_19 · hilecisiz,Player_6,9,0.153
+de_dust2 · no_19 · hilecisiz,Player_3,1,0.145
+de_dust2 · no_19 · hilecisiz,Player_3,2,0.163
+de_dust2 · no_19 · hilecisiz,Player_3,3,0.359
+de_dust2 · no_19 · hilecisiz,Player_3,4,0.214
+de_dust2 · no_19 · hilecisiz,Player_3,5,0.316
+de_dust2 · no_19 · hilecisiz,Player_3,6,0.289
+de_dust2 · no_19 · hilecisiz,Player_3,7,0.18
+de_dust2 · no_19 · hilecisiz,Player_3,8,0.236
+de_dust2 · no_19 · hilecisiz,Player_3,9,0.045
+de_dust2 · no_19 · hilecisiz,Player_5,1,0.34
+de_dust2 · no_19 · hilecisiz,Player_5,2,0.179
+de_dust2 · no_19 · hilecisiz,Player_5,3,0.136
+de_dust2 · no_19 · hilecisiz,Player_5,4,0.132
+de_dust2 · no_19 · hilecisiz,Player_5,5,0.081
+de_dust2 · no_19 · hilecisiz,Player_5,6,0.22
+de_dust2 · no_19 · hilecisiz,Player_5,7,0.399
+de_dust2 · no_19 · hilecisiz,Player_5,8,0.181
+de_dust2 · no_19 · hilecisiz,Player_5,9,0.24
+de_dust2 · no_19 · hilecisiz,Player_4,1,0.149
+de_dust2 · no_19 · hilecisiz,Player_4,2,0.2
+de_dust2 · no_19 · hilecisiz,Player_4,3,0.102
+de_dust2 · no_19 · hilecisiz,Player_4,4,0.175
+de_dust2 · no_19 · hilecisiz,Player_4,5,0.345
+de_dust2 · no_19 · hilecisiz,Player_4,6,0.128
+de_dust2 · no_19 · hilecisiz,Player_4,7,0.126
+de_dust2 · no_19 · hilecisiz,Player_4,8,0.512
+de_dust2 · no_19 · hilecisiz,Player_4,9,0.15
+de_dust2 · no_19 · hilecisiz,Player_2,1,0.072
+de_dust2 · no_19 · hilecisiz,Player_2,2,0.085
+de_dust2 · no_19 · hilecisiz,Player_2,3,0.315
+de_dust2 · no_19 · hilecisiz,Player_2,4,0.324
+de_dust2 · no_19 · hilecisiz,Player_2,5,0.079
+de_dust2 · no_19 · hilecisiz,Player_2,6,0.173
+de_dust2 · no_19 · hilecisiz,Player_2,7,0.305
+de_dust2 · no_19 · hilecisiz,Player_2,8,0.172
+de_dust2 · no_19 · hilecisiz,Player_2,9,0.101
+de_dust2 · no_19 · hilecisiz,Player_1,1,0.123
+de_dust2 · no_19 · hilecisiz,Player_1,2,0.176
+de_dust2 · no_19 · hilecisiz,Player_1,3,0.289
+de_dust2 · no_19 · hilecisiz,Player_1,4,0.101
+de_dust2 · no_19 · hilecisiz,Player_1,5,0.05
+de_dust2 · no_19 · hilecisiz,Player_1,6,0.222
+de_dust2 · no_19 · hilecisiz,Player_1,7,0.084
+de_dust2 · no_19 · hilecisiz,Player_1,8,0.147
+de_dust2 · no_19 · hilecisiz,Player_1,9,0.209
+de_vertigo · no_234 · hilecisiz,Player_2,1,0.304
+de_vertigo · no_234 · hilecisiz,Player_2,2,0.483
+de_vertigo · no_234 · hilecisiz,Player_2,3,0.901
+de_vertigo · no_234 · hilecisiz,Player_2,4,0.812
+de_vertigo · no_234 · hilecisiz,Player_2,5,0.829
+de_vertigo · no_234 · hilecisiz,Player_2,6,0.333
+de_vertigo · no_234 · hilecisiz,Player_2,7,0.812
+de_vertigo · no_234 · hilecisiz,Player_2,8,0.904
+de_vertigo · no_234 · hilecisiz,Player_2,9,0.935
+de_vertigo · no_234 · hilecisiz,Player_2,10,0.909
+de_vertigo · no_234 · hilecisiz,Player_2,11,0.749
+de_vertigo · no_234 · hilecisiz,Player_2,12,0.923
+de_vertigo · no_234 · hilecisiz,Player_2,13,0.502
+de_vertigo · no_234 · hilecisiz,Player_2,14,0.502
+de_vertigo · no_234 · hilecisiz,Player_2,15,0.165
+de_vertigo · no_234 · hilecisiz,Player_1,1,0.245
+de_vertigo · no_234 · hilecisiz,Player_1,2,0.446
+de_vertigo · no_234 · hilecisiz,Player_1,3,0.843
+de_vertigo · no_234 · hilecisiz,Player_1,4,0.558
+de_vertigo · no_234 · hilecisiz,Player_1,5,0.663
+de_vertigo · no_234 · hilecisiz,Player_1,6,0.763
+de_vertigo · no_234 · hilecisiz,Player_1,7,0.631
+de_vertigo · no_234 · hilecisiz,Player_1,8,0.507
+de_vertigo · no_234 · hilecisiz,Player_1,9,0.391
+de_vertigo · no_234 · hilecisiz,Player_1,10,0.457
+de_vertigo · no_234 · hilecisiz,Player_1,11,0.391
+de_vertigo · no_234 · hilecisiz,Player_1,12,0.775
+de_vertigo · no_234 · hilecisiz,Player_1,13,0.731
+de_vertigo · no_234 · hilecisiz,Player_1,14,0.759
+de_vertigo · no_234 · hilecisiz,Player_10,1,0.155
+de_vertigo · no_234 · hilecisiz,Player_10,2,0.859
+de_vertigo · no_234 · hilecisiz,Player_10,3,0.389
+de_vertigo · no_234 · hilecisiz,Player_10,4,0.493
+de_vertigo · no_234 · hilecisiz,Player_10,5,0.798
+de_vertigo · no_234 · hilecisiz,Player_10,6,0.118
+de_vertigo · no_234 · hilecisiz,Player_10,7,0.179
+de_vertigo · no_234 · hilecisiz,Player_10,8,0.265
+de_vertigo · no_234 · hilecisiz,Player_10,9,0.18
+de_vertigo · no_234 · hilecisiz,Player_10,10,0.409
+de_vertigo · no_234 · hilecisiz,Player_10,11,0.487
+de_vertigo · no_234 · hilecisiz,Player_10,12,0.613
+de_vertigo · no_234 · hilecisiz,Player_10,13,0.201
+de_vertigo · no_234 · hilecisiz,Player_10,14,0.3
+de_vertigo · no_234 · hilecisiz,Player_10,15,0.533
+de_vertigo · no_234 · hilecisiz,Player_7,1,0.134
+de_vertigo · no_234 · hilecisiz,Player_7,2,0.438
+de_vertigo · no_234 · hilecisiz,Player_7,3,0.262
+de_vertigo · no_234 · hilecisiz,Player_7,4,0.218
+de_vertigo · no_234 · hilecisiz,Player_7,5,0.301
+de_vertigo · no_234 · hilecisiz,Player_7,6,0.413
+de_vertigo · no_234 · hilecisiz,Player_7,7,0.217
+de_vertigo · no_234 · hilecisiz,Player_7,8,0.412
+de_vertigo · no_234 · hilecisiz,Player_7,9,0.389
+de_vertigo · no_234 · hilecisiz,Player_7,10,0.254
+de_vertigo · no_234 · hilecisiz,Player_7,11,0.64
+de_vertigo · no_234 · hilecisiz,Player_7,12,0.645
+de_vertigo · no_234 · hilecisiz,Player_7,13,0.662
+de_vertigo · no_234 · hilecisiz,Player_7,14,0.377
+de_vertigo · no_234 · hilecisiz,Player_7,15,0.357
+de_vertigo · no_234 · hilecisiz,Player_4,1,0.329
+de_vertigo · no_234 · hilecisiz,Player_4,2,0.524
+de_vertigo · no_234 · hilecisiz,Player_4,3,0.16
+de_vertigo · no_234 · hilecisiz,Player_4,4,0.414
+de_vertigo · no_234 · hilecisiz,Player_4,5,0.398
+de_vertigo · no_234 · hilecisiz,Player_4,6,0.179
+de_vertigo · no_234 · hilecisiz,Player_4,7,0.272
+de_vertigo · no_234 · hilecisiz,Player_4,8,0.154
+de_vertigo · no_234 · hilecisiz,Player_4,9,0.127
+de_vertigo · no_234 · hilecisiz,Player_4,10,0.452
+de_vertigo · no_234 · hilecisiz,Player_4,11,0.543
+de_vertigo · no_234 · hilecisiz,Player_4,12,0.281
+de_vertigo · no_234 · hilecisiz,Player_4,13,0.489
+de_vertigo · no_234 · hilecisiz,Player_4,14,0.51
+de_vertigo · no_234 · hilecisiz,Player_4,15,0.51
+de_vertigo · no_234 · hilecisiz,Player_6,1,0.125
+de_vertigo · no_234 · hilecisiz,Player_6,2,0.109
+de_vertigo · no_234 · hilecisiz,Player_6,3,0.154
+de_vertigo · no_234 · hilecisiz,Player_6,4,0.148
+de_vertigo · no_234 · hilecisiz,Player_6,5,0.241
+de_vertigo · no_234 · hilecisiz,Player_6,6,0.453
+de_vertigo · no_234 · hilecisiz,Player_6,7,0.431
+de_vertigo · no_234 · hilecisiz,Player_6,8,0.153
+de_vertigo · no_234 · hilecisiz,Player_6,9,0.434
+de_vertigo · no_234 · hilecisiz,Player_6,10,0.237
+de_vertigo · no_234 · hilecisiz,Player_6,11,0.473
+de_vertigo · no_234 · hilecisiz,Player_6,12,0.296
+de_vertigo · no_234 · hilecisiz,Player_6,13,0.559
+de_vertigo · no_234 · hilecisiz,Player_6,14,0.442
+de_vertigo · no_234 · hilecisiz,Player_6,15,0.279
+de_vertigo · no_234 · hilecisiz,Player_8,1,0.139
+de_vertigo · no_234 · hilecisiz,Player_8,2,0.514
+de_vertigo · no_234 · hilecisiz,Player_8,3,0.231
+de_vertigo · no_234 · hilecisiz,Player_8,4,0.105
+de_vertigo · no_234 · hilecisiz,Player_8,5,0.215
+de_vertigo · no_234 · hilecisiz,Player_8,6,0.221
+de_vertigo · no_234 · hilecisiz,Player_8,7,0.219
+de_vertigo · no_234 · hilecisiz,Player_8,8,0.158
+de_vertigo · no_234 · hilecisiz,Player_8,9,0.291
+de_vertigo · no_234 · hilecisiz,Player_8,10,0.635
+de_vertigo · no_234 · hilecisiz,Player_8,11,0.35
+de_vertigo · no_234 · hilecisiz,Player_8,12,0.541
+de_vertigo · no_234 · hilecisiz,Player_8,13,0.265
+de_vertigo · no_234 · hilecisiz,Player_8,14,0.219
+de_vertigo · no_234 · hilecisiz,Player_8,15,0.158
+de_vertigo · no_234 · hilecisiz,Player_3,1,0.073
+de_vertigo · no_234 · hilecisiz,Player_3,2,0.136
+de_vertigo · no_234 · hilecisiz,Player_3,3,0.102
+de_vertigo · no_234 · hilecisiz,Player_3,4,0.084
+de_vertigo · no_234 · hilecisiz,Player_3,5,0.433
+de_vertigo · no_234 · hilecisiz,Player_3,6,0.157
+de_vertigo · no_234 · hilecisiz,Player_3,7,0.096
+de_vertigo · no_234 · hilecisiz,Player_3,8,0.324
+de_vertigo · no_234 · hilecisiz,Player_3,9,0.447
+de_vertigo · no_234 · hilecisiz,Player_3,10,0.248
+de_vertigo · no_234 · hilecisiz,Player_3,11,0.701
+de_vertigo · no_234 · hilecisiz,Player_3,12,0.674
+de_vertigo · no_234 · hilecisiz,Player_3,13,0.366
+de_vertigo · no_234 · hilecisiz,Player_3,14,0.169
+de_vertigo · no_234 · hilecisiz,Player_3,15,0.136
+de_vertigo · no_234 · hilecisiz,Player_5,1,0.082
+de_vertigo · no_234 · hilecisiz,Player_5,2,0.164
+de_vertigo · no_234 · hilecisiz,Player_5,3,0.414
+de_vertigo · no_234 · hilecisiz,Player_5,4,0.333
+de_vertigo · no_234 · hilecisiz,Player_5,5,0.199
+de_vertigo · no_234 · hilecisiz,Player_5,6,0.183
+de_vertigo · no_234 · hilecisiz,Player_5,7,0.25
+de_vertigo · no_234 · hilecisiz,Player_5,8,0.165
+de_vertigo · no_234 · hilecisiz,Player_5,9,0.383
+de_vertigo · no_234 · hilecisiz,Player_5,10,0.243
+de_vertigo · no_234 · hilecisiz,Player_5,11,0.347
+de_vertigo · no_234 · hilecisiz,Player_5,12,0.554
+de_vertigo · no_234 · hilecisiz,Player_5,13,0.322
+de_vertigo · no_234 · hilecisiz,Player_5,14,0.219
+de_vertigo · no_234 · hilecisiz,Player_5,15,0.216
+de_vertigo · no_234 · hilecisiz,Player_9,1,0.196
+de_vertigo · no_234 · hilecisiz,Player_9,2,0.564
+de_vertigo · no_234 · hilecisiz,Player_9,3,0.157
+de_vertigo · no_234 · hilecisiz,Player_9,4,0.235
+de_vertigo · no_234 · hilecisiz,Player_9,5,0.2
+de_vertigo · no_234 · hilecisiz,Player_9,6,0.147
+de_vertigo · no_234 · hilecisiz,Player_9,7,0.282
+de_vertigo · no_234 · hilecisiz,Player_9,8,0.17
+de_vertigo · no_234 · hilecisiz,Player_9,9,0.127
+de_vertigo · no_234 · hilecisiz,Player_9,10,0.279
+de_vertigo · no_234 · hilecisiz,Player_9,11,0.252
+de_vertigo · no_234 · hilecisiz,Player_9,12,0.413
+de_vertigo · no_234 · hilecisiz,Player_9,13,0.422
+de_vertigo · no_234 · hilecisiz,Player_9,14,0.269
+de_vertigo · no_234 · hilecisiz,Player_9,15,0.124
+de_vertigo · no_237 · hilecisiz,Player_7,1,0.91
+de_vertigo · no_237 · hilecisiz,Player_7,2,0.842
+de_vertigo · no_237 · hilecisiz,Player_7,3,0.889
+de_vertigo · no_237 · hilecisiz,Player_7,4,0.826
+de_vertigo · no_237 · hilecisiz,Player_7,5,0.899
+de_vertigo · no_237 · hilecisiz,Player_7,6,0.77
+de_vertigo · no_237 · hilecisiz,Player_7,7,0.913
+de_vertigo · no_237 · hilecisiz,Player_7,8,0.845
+de_vertigo · no_237 · hilecisiz,Player_7,9,0.902
+de_vertigo · no_237 · hilecisiz,Player_7,10,0.572
+de_vertigo · no_237 · hilecisiz,Player_7,11,0.855
+de_vertigo · no_237 · hilecisiz,Player_7,12,0.859
+de_vertigo · no_237 · hilecisiz,Player_7,13,0.884
+de_vertigo · no_237 · hilecisiz,Player_7,14,0.887
+de_vertigo · no_237 · hilecisiz,Player_10,1,0.445
+de_vertigo · no_237 · hilecisiz,Player_10,2,0.481
+de_vertigo · no_237 · hilecisiz,Player_10,3,0.772
+de_vertigo · no_237 · hilecisiz,Player_10,4,0.395
+de_vertigo · no_237 · hilecisiz,Player_10,5,0.736
+de_vertigo · no_237 · hilecisiz,Player_10,6,0.468
+de_vertigo · no_237 · hilecisiz,Player_10,7,0.498
+de_vertigo · no_237 · hilecisiz,Player_10,8,0.684
+de_vertigo · no_237 · hilecisiz,Player_10,9,0.336
+de_vertigo · no_237 · hilecisiz,Player_10,10,0.629
+de_vertigo · no_237 · hilecisiz,Player_10,11,0.8
+de_vertigo · no_237 · hilecisiz,Player_10,12,0.761
+de_vertigo · no_237 · hilecisiz,Player_10,13,0.85
+de_vertigo · no_237 · hilecisiz,Player_10,14,0.871
+de_vertigo · no_237 · hilecisiz,Player_9,1,0.171
+de_vertigo · no_237 · hilecisiz,Player_9,2,0.279
+de_vertigo · no_237 · hilecisiz,Player_9,3,0.331
+de_vertigo · no_237 · hilecisiz,Player_9,4,0.246
+de_vertigo · no_237 · hilecisiz,Player_9,5,0.879
+de_vertigo · no_237 · hilecisiz,Player_9,6,0.896
+de_vertigo · no_237 · hilecisiz,Player_9,7,0.853
+de_vertigo · no_237 · hilecisiz,Player_9,8,0.887
+de_vertigo · no_237 · hilecisiz,Player_9,9,0.529
+de_vertigo · no_237 · hilecisiz,Player_9,10,0.366
+de_vertigo · no_237 · hilecisiz,Player_9,11,0.87
+de_vertigo · no_237 · hilecisiz,Player_9,12,0.886
+de_vertigo · no_237 · hilecisiz,Player_9,13,0.315
+de_vertigo · no_237 · hilecisiz,Player_9,14,0.842
+de_vertigo · no_237 · hilecisiz,Player_5,1,0.393
+de_vertigo · no_237 · hilecisiz,Player_5,2,0.334
+de_vertigo · no_237 · hilecisiz,Player_5,3,0.834
+de_vertigo · no_237 · hilecisiz,Player_5,4,0.263
+de_vertigo · no_237 · hilecisiz,Player_5,5,0.331
+de_vertigo · no_237 · hilecisiz,Player_5,6,0.303
+de_vertigo · no_237 · hilecisiz,Player_5,7,0.282
+de_vertigo · no_237 · hilecisiz,Player_5,8,0.417
+de_vertigo · no_237 · hilecisiz,Player_5,9,0.17
+de_vertigo · no_237 · hilecisiz,Player_5,10,0.68
+de_vertigo · no_237 · hilecisiz,Player_5,11,0.422
+de_vertigo · no_237 · hilecisiz,Player_5,12,0.295
+de_vertigo · no_237 · hilecisiz,Player_5,13,0.347
+de_vertigo · no_237 · hilecisiz,Player_5,14,0.651
+de_vertigo · no_237 · hilecisiz,Player_4,1,0.374
+de_vertigo · no_237 · hilecisiz,Player_4,2,0.428
+de_vertigo · no_237 · hilecisiz,Player_4,3,0.468
+de_vertigo · no_237 · hilecisiz,Player_4,4,0.408
+de_vertigo · no_237 · hilecisiz,Player_4,5,0.374
+de_vertigo · no_237 · hilecisiz,Player_4,6,0.436
+de_vertigo · no_237 · hilecisiz,Player_4,7,0.406
+de_vertigo · no_237 · hilecisiz,Player_4,8,0.638
+de_vertigo · no_237 · hilecisiz,Player_4,9,0.302
+de_vertigo · no_237 · hilecisiz,Player_4,10,0.314
+de_vertigo · no_237 · hilecisiz,Player_4,11,0.321
+de_vertigo · no_237 · hilecisiz,Player_4,12,0.287
+de_vertigo · no_237 · hilecisiz,Player_4,13,0.369
+de_vertigo · no_237 · hilecisiz,Player_4,14,0.223
+de_vertigo · no_237 · hilecisiz,Player_2,1,0.245
+de_vertigo · no_237 · hilecisiz,Player_2,2,0.461
+de_vertigo · no_237 · hilecisiz,Player_2,3,0.297
+de_vertigo · no_237 · hilecisiz,Player_2,4,0.504
+de_vertigo · no_237 · hilecisiz,Player_2,5,0.499
+de_vertigo · no_237 · hilecisiz,Player_2,6,0.414
+de_vertigo · no_237 · hilecisiz,Player_2,7,0.297
+de_vertigo · no_237 · hilecisiz,Player_2,8,0.267
+de_vertigo · no_237 · hilecisiz,Player_2,9,0.327
+de_vertigo · no_237 · hilecisiz,Player_2,10,0.468
+de_vertigo · no_237 · hilecisiz,Player_2,11,0.376
+de_vertigo · no_237 · hilecisiz,Player_2,12,0.235
+de_vertigo · no_237 · hilecisiz,Player_2,13,0.551
+de_vertigo · no_237 · hilecisiz,Player_2,14,0.348
+de_vertigo · no_237 · hilecisiz,Player_1,1,0.728
+de_vertigo · no_237 · hilecisiz,Player_1,2,0.462
+de_vertigo · no_237 · hilecisiz,Player_1,3,0.437
+de_vertigo · no_237 · hilecisiz,Player_1,4,0.258
+de_vertigo · no_237 · hilecisiz,Player_1,5,0.279
+de_vertigo · no_237 · hilecisiz,Player_1,6,0.186
+de_vertigo · no_237 · hilecisiz,Player_1,7,0.157
+de_vertigo · no_237 · hilecisiz,Player_1,8,0.124
+de_vertigo · no_237 · hilecisiz,Player_1,9,0.631
+de_vertigo · no_237 · hilecisiz,Player_1,10,0.384
+de_vertigo · no_237 · hilecisiz,Player_1,11,0.444
+de_vertigo · no_237 · hilecisiz,Player_1,12,0.181
+de_vertigo · no_237 · hilecisiz,Player_1,13,0.411
+de_vertigo · no_237 · hilecisiz,Player_1,14,0.38
+de_vertigo · no_237 · hilecisiz,Player_8,1,0.195
+de_vertigo · no_237 · hilecisiz,Player_8,2,0.477
+de_vertigo · no_237 · hilecisiz,Player_8,4,0.464
+de_vertigo · no_237 · hilecisiz,Player_8,5,0.512
+de_vertigo · no_237 · hilecisiz,Player_8,6,0.469
+de_vertigo · no_237 · hilecisiz,Player_8,7,0.324
+de_vertigo · no_237 · hilecisiz,Player_8,8,0.473
+de_vertigo · no_237 · hilecisiz,Player_8,9,0.269
+de_vertigo · no_237 · hilecisiz,Player_8,10,0.172
+de_vertigo · no_237 · hilecisiz,Player_8,11,0.263
+de_vertigo · no_237 · hilecisiz,Player_8,12,0.127
+de_vertigo · no_237 · hilecisiz,Player_8,13,0.325
+de_vertigo · no_237 · hilecisiz,Player_8,14,0.477
+de_vertigo · no_237 · hilecisiz,Player_6,1,0.462
+de_vertigo · no_237 · hilecisiz,Player_6,2,0.094
+de_vertigo · no_237 · hilecisiz,Player_6,3,0.114
+de_vertigo · no_237 · hilecisiz,Player_6,4,0.695
+de_vertigo · no_237 · hilecisiz,Player_6,5,0.337
+de_vertigo · no_237 · hilecisiz,Player_6,6,0.222
+de_vertigo · no_237 · hilecisiz,Player_6,7,0.571
+de_vertigo · no_237 · hilecisiz,Player_6,8,0.16
+de_vertigo · no_237 · hilecisiz,Player_6,9,0.324
+de_vertigo · no_237 · hilecisiz,Player_6,10,0.247
+de_vertigo · no_237 · hilecisiz,Player_6,11,0.217
+de_vertigo · no_237 · hilecisiz,Player_6,12,0.061
+de_vertigo · no_237 · hilecisiz,Player_6,13,0.473
+de_vertigo · no_237 · hilecisiz,Player_6,14,0.659
+de_vertigo · no_237 · hilecisiz,Player_3,1,0.168
+de_vertigo · no_237 · hilecisiz,Player_3,2,0.067
+de_vertigo · no_237 · hilecisiz,Player_3,3,0.168
+de_vertigo · no_237 · hilecisiz,Player_3,4,0.219
+de_vertigo · no_237 · hilecisiz,Player_3,5,0.281
+de_vertigo · no_237 · hilecisiz,Player_3,6,0.078
+de_vertigo · no_237 · hilecisiz,Player_3,7,0.124
+de_vertigo · no_237 · hilecisiz,Player_3,8,0.109
+de_vertigo · no_237 · hilecisiz,Player_3,9,0.15
+de_vertigo · no_237 · hilecisiz,Player_3,10,0.154
+de_vertigo · no_237 · hilecisiz,Player_3,11,0.363
+de_vertigo · no_237 · hilecisiz,Player_3,12,0.257
+de_vertigo · no_237 · hilecisiz,Player_3,13,0.346
+de_vertigo · no_237 · hilecisiz,Player_3,14,0.661
+cs_office · no_251 · hilecisiz,Player_7,1,0.857
+cs_office · no_251 · hilecisiz,Player_7,2,0.868
+cs_office · no_251 · hilecisiz,Player_7,3,0.876
+cs_office · no_251 · hilecisiz,Player_7,4,0.799
+cs_office · no_251 · hilecisiz,Player_7,5,0.876
+cs_office · no_251 · hilecisiz,Player_7,6,0.356
+cs_office · no_251 · hilecisiz,Player_7,7,0.772
+cs_office · no_251 · hilecisiz,Player_7,8,0.204
+cs_office · no_251 · hilecisiz,Player_7,9,0.849
+cs_office · no_251 · hilecisiz,Player_7,10,0.836
+cs_office · no_251 · hilecisiz,Player_7,11,0.718
+cs_office · no_251 · hilecisiz,Player_7,12,0.86
+cs_office · no_251 · hilecisiz,Player_7,13,0.249
+cs_office · no_251 · hilecisiz,Player_7,14,0.728
+cs_office · no_251 · hilecisiz,Player_5,1,0.564
+cs_office · no_251 · hilecisiz,Player_5,2,0.853
+cs_office · no_251 · hilecisiz,Player_5,3,0.849
+cs_office · no_251 · hilecisiz,Player_5,4,0.357
+cs_office · no_251 · hilecisiz,Player_5,5,0.361
+cs_office · no_251 · hilecisiz,Player_5,6,0.405
+cs_office · no_251 · hilecisiz,Player_5,7,0.815
+cs_office · no_251 · hilecisiz,Player_5,8,0.914
+cs_office · no_251 · hilecisiz,Player_5,9,0.77
+cs_office · no_251 · hilecisiz,Player_5,10,0.341
+cs_office · no_251 · hilecisiz,Player_5,11,0.803
+cs_office · no_251 · hilecisiz,Player_5,12,0.526
+cs_office · no_251 · hilecisiz,Player_5,13,0.717
+cs_office · no_251 · hilecisiz,Player_5,14,0.436
+cs_office · no_251 · hilecisiz,Player_10,1,0.201
+cs_office · no_251 · hilecisiz,Player_10,2,0.369
+cs_office · no_251 · hilecisiz,Player_10,3,0.72
+cs_office · no_251 · hilecisiz,Player_10,4,0.144
+cs_office · no_251 · hilecisiz,Player_10,5,0.345
+cs_office · no_251 · hilecisiz,Player_10,6,0.873
+cs_office · no_251 · hilecisiz,Player_10,7,0.502
+cs_office · no_251 · hilecisiz,Player_10,8,0.191
+cs_office · no_251 · hilecisiz,Player_10,9,0.698
+cs_office · no_251 · hilecisiz,Player_10,10,0.252
+cs_office · no_251 · hilecisiz,Player_10,11,0.779
+cs_office · no_251 · hilecisiz,Player_10,12,0.205
+cs_office · no_251 · hilecisiz,Player_10,13,0.79
+cs_office · no_251 · hilecisiz,Player_10,14,0.459
+cs_office · no_251 · hilecisiz,Player_3,1,0.149
+cs_office · no_251 · hilecisiz,Player_3,2,0.268
+cs_office · no_251 · hilecisiz,Player_3,3,0.276
+cs_office · no_251 · hilecisiz,Player_3,4,0.698
+cs_office · no_251 · hilecisiz,Player_3,5,0.459
+cs_office · no_251 · hilecisiz,Player_3,6,0.328
+cs_office · no_251 · hilecisiz,Player_3,7,0.23
+cs_office · no_251 · hilecisiz,Player_3,8,0.333
+cs_office · no_251 · hilecisiz,Player_3,9,0.247
+cs_office · no_251 · hilecisiz,Player_3,10,0.726
+cs_office · no_251 · hilecisiz,Player_3,11,0.583
+cs_office · no_251 · hilecisiz,Player_3,12,0.2
+cs_office · no_251 · hilecisiz,Player_3,13,0.388
+cs_office · no_251 · hilecisiz,Player_3,14,0.389
+cs_office · no_251 · hilecisiz,Player_2,1,0.217
+cs_office · no_251 · hilecisiz,Player_2,2,0.287
+cs_office · no_251 · hilecisiz,Player_2,3,0.235
+cs_office · no_251 · hilecisiz,Player_2,4,0.189
+cs_office · no_251 · hilecisiz,Player_2,5,0.266
+cs_office · no_251 · hilecisiz,Player_2,6,0.234
+cs_office · no_251 · hilecisiz,Player_2,7,0.234
+cs_office · no_251 · hilecisiz,Player_2,8,0.684
+cs_office · no_251 · hilecisiz,Player_2,9,0.458
+cs_office · no_251 · hilecisiz,Player_2,10,0.632
+cs_office · no_251 · hilecisiz,Player_2,11,0.316
+cs_office · no_251 · hilecisiz,Player_2,12,0.253
+cs_office · no_251 · hilecisiz,Player_2,13,0.115
+cs_office · no_251 · hilecisiz,Player_2,14,0.54
+cs_office · no_251 · hilecisiz,Player_6,1,0.688
+cs_office · no_251 · hilecisiz,Player_6,2,0.419
+cs_office · no_251 · hilecisiz,Player_6,3,0.281
+cs_office · no_251 · hilecisiz,Player_6,4,0.159
+cs_office · no_251 · hilecisiz,Player_6,5,0.426
+cs_office · no_251 · hilecisiz,Player_6,6,0.13
+cs_office · no_251 · hilecisiz,Player_6,7,0.056
+cs_office · no_251 · hilecisiz,Player_6,8,0.165
+cs_office · no_251 · hilecisiz,Player_6,9,0.34
+cs_office · no_251 · hilecisiz,Player_6,10,0.135
+cs_office · no_251 · hilecisiz,Player_6,11,0.701
+cs_office · no_251 · hilecisiz,Player_6,12,0.245
+cs_office · no_251 · hilecisiz,Player_6,13,0.163
+cs_office · no_251 · hilecisiz,Player_6,14,0.445
+cs_office · no_251 · hilecisiz,Player_1,1,0.193
+cs_office · no_251 · hilecisiz,Player_1,2,0.189
+cs_office · no_251 · hilecisiz,Player_1,3,0.362
+cs_office · no_251 · hilecisiz,Player_1,4,0.22
+cs_office · no_251 · hilecisiz,Player_1,5,0.237
+cs_office · no_251 · hilecisiz,Player_1,6,0.336
+cs_office · no_251 · hilecisiz,Player_1,7,0.367
+cs_office · no_251 · hilecisiz,Player_1,8,0.501
+cs_office · no_251 · hilecisiz,Player_1,9,0.145
+cs_office · no_251 · hilecisiz,Player_1,10,0.062
+cs_office · no_251 · hilecisiz,Player_1,11,0.539
+cs_office · no_251 · hilecisiz,Player_1,12,0.658
+cs_office · no_251 · hilecisiz,Player_1,13,0.124
+cs_office · no_251 · hilecisiz,Player_1,14,0.243
+cs_office · no_251 · hilecisiz,Player_9,1,0.195
+cs_office · no_251 · hilecisiz,Player_9,2,0.115
+cs_office · no_251 · hilecisiz,Player_9,3,0.54
+cs_office · no_251 · hilecisiz,Player_9,4,0.184
+cs_office · no_251 · hilecisiz,Player_9,5,0.291
+cs_office · no_251 · hilecisiz,Player_9,6,0.217
+cs_office · no_251 · hilecisiz,Player_9,7,0.057
+cs_office · no_251 · hilecisiz,Player_9,8,0.491
+cs_office · no_251 · hilecisiz,Player_9,9,0.34
+cs_office · no_251 · hilecisiz,Player_9,10,0.07
+cs_office · no_251 · hilecisiz,Player_9,11,0.213
+cs_office · no_251 · hilecisiz,Player_9,12,0.14
+cs_office · no_251 · hilecisiz,Player_9,13,0.553
+cs_office · no_251 · hilecisiz,Player_9,14,0.395
+cs_office · no_251 · hilecisiz,Player_8,1,0.145
+cs_office · no_251 · hilecisiz,Player_8,2,0.188
+cs_office · no_251 · hilecisiz,Player_8,3,0.131
+cs_office · no_251 · hilecisiz,Player_8,4,0.085
+cs_office · no_251 · hilecisiz,Player_8,5,0.396
+cs_office · no_251 · hilecisiz,Player_8,6,0.283
+cs_office · no_251 · hilecisiz,Player_8,7,0.209
+cs_office · no_251 · hilecisiz,Player_8,8,0.137
+cs_office · no_251 · hilecisiz,Player_8,9,0.227
+cs_office · no_251 · hilecisiz,Player_8,10,0.299
+cs_office · no_251 · hilecisiz,Player_8,11,0.173
+cs_office · no_251 · hilecisiz,Player_8,12,0.635
+cs_office · no_251 · hilecisiz,Player_8,13,0.36
+cs_office · no_251 · hilecisiz,Player_8,14,0.42
+cs_office · no_251 · hilecisiz,Player_4,1,0.333
+cs_office · no_251 · hilecisiz,Player_4,2,0.3
+cs_office · no_251 · hilecisiz,Player_4,3,0.384
+cs_office · no_251 · hilecisiz,Player_4,4,0.059
+cs_office · no_251 · hilecisiz,Player_4,5,0.145
+cs_office · no_251 · hilecisiz,Player_4,6,0.13
+cs_office · no_251 · hilecisiz,Player_4,7,0.021
+cs_office · no_251 · hilecisiz,Player_4,8,0.416
+cs_office · no_251 · hilecisiz,Player_4,9,0.272
+cs_office · no_251 · hilecisiz,Player_4,10,0.042
+cs_office · no_251 · hilecisiz,Player_4,11,0.179
+cs_office · no_251 · hilecisiz,Player_4,12,0.146
+cs_office · no_251 · hilecisiz,Player_4,13,0.749
+cs_office · no_251 · hilecisiz,Player_4,14,0.14
+cs_office · no_290 · hilecisiz,Player_4,1,0.855
+cs_office · no_290 · hilecisiz,Player_4,2,0.927
+cs_office · no_290 · hilecisiz,Player_4,3,0.807
+cs_office · no_290 · hilecisiz,Player_4,4,0.8
+cs_office · no_290 · hilecisiz,Player_4,5,0.889
+cs_office · no_290 · hilecisiz,Player_4,6,0.791
+cs_office · no_290 · hilecisiz,Player_4,7,0.61
+cs_office · no_290 · hilecisiz,Player_4,8,0.86
+cs_office · no_290 · hilecisiz,Player_4,9,0.913
+cs_office · no_290 · hilecisiz,Player_4,10,0.905
+cs_office · no_290 · hilecisiz,Player_4,11,0.597
+cs_office · no_290 · hilecisiz,Player_4,12,0.726
+cs_office · no_290 · hilecisiz,Player_4,13,0.779
+cs_office · no_290 · hilecisiz,Player_5,1,0.755
+cs_office · no_290 · hilecisiz,Player_5,2,0.517
+cs_office · no_290 · hilecisiz,Player_5,3,0.471
+cs_office · no_290 · hilecisiz,Player_5,4,0.851
+cs_office · no_290 · hilecisiz,Player_5,5,0.807
+cs_office · no_290 · hilecisiz,Player_5,6,0.74
+cs_office · no_290 · hilecisiz,Player_5,7,0.444
+cs_office · no_290 · hilecisiz,Player_5,8,0.87
+cs_office · no_290 · hilecisiz,Player_5,9,0.828
+cs_office · no_290 · hilecisiz,Player_5,10,0.619
+cs_office · no_290 · hilecisiz,Player_5,11,0.471
+cs_office · no_290 · hilecisiz,Player_5,12,0.32
+cs_office · no_290 · hilecisiz,Player_5,13,0.473
+cs_office · no_290 · hilecisiz,Player_2,1,0.489
+cs_office · no_290 · hilecisiz,Player_2,2,0.308
+cs_office · no_290 · hilecisiz,Player_2,3,0.667
+cs_office · no_290 · hilecisiz,Player_2,4,0.416
+cs_office · no_290 · hilecisiz,Player_2,5,0.7
+cs_office · no_290 · hilecisiz,Player_2,6,0.745
+cs_office · no_290 · hilecisiz,Player_2,7,0.35
+cs_office · no_290 · hilecisiz,Player_2,8,0.581
+cs_office · no_290 · hilecisiz,Player_2,9,0.274
+cs_office · no_290 · hilecisiz,Player_2,10,0.389
+cs_office · no_290 · hilecisiz,Player_2,11,0.412
+cs_office · no_290 · hilecisiz,Player_2,12,0.848
+cs_office · no_290 · hilecisiz,Player_2,13,0.43
+cs_office · no_290 · hilecisiz,Player_1,1,0.703
+cs_office · no_290 · hilecisiz,Player_1,2,0.098
+cs_office · no_290 · hilecisiz,Player_1,3,0.566
+cs_office · no_290 · hilecisiz,Player_1,4,0.209
+cs_office · no_290 · hilecisiz,Player_1,5,0.352
+cs_office · no_290 · hilecisiz,Player_1,6,0.71
+cs_office · no_290 · hilecisiz,Player_1,7,0.496
+cs_office · no_290 · hilecisiz,Player_1,8,0.61
+cs_office · no_290 · hilecisiz,Player_1,9,0.714
+cs_office · no_290 · hilecisiz,Player_1,10,0.831
+cs_office · no_290 · hilecisiz,Player_1,11,0.523
+cs_office · no_290 · hilecisiz,Player_1,12,0.596
+cs_office · no_290 · hilecisiz,Player_1,13,0.102
+cs_office · no_290 · hilecisiz,Player_7,1,0.236
+cs_office · no_290 · hilecisiz,Player_7,2,0.734
+cs_office · no_290 · hilecisiz,Player_7,3,0.497
+cs_office · no_290 · hilecisiz,Player_7,4,0.744
+cs_office · no_290 · hilecisiz,Player_7,5,0.513
+cs_office · no_290 · hilecisiz,Player_7,6,0.391
+cs_office · no_290 · hilecisiz,Player_7,7,0.199
+cs_office · no_290 · hilecisiz,Player_7,8,0.365
+cs_office · no_290 · hilecisiz,Player_7,9,0.197
+cs_office · no_290 · hilecisiz,Player_7,10,0.165
+cs_office · no_290 · hilecisiz,Player_7,11,0.439
+cs_office · no_290 · hilecisiz,Player_7,12,0.413
+cs_office · no_290 · hilecisiz,Player_7,13,0.466
+cs_office · no_290 · hilecisiz,Player_3,1,0.673
+cs_office · no_290 · hilecisiz,Player_3,2,0.695
+cs_office · no_290 · hilecisiz,Player_3,3,0.695
+cs_office · no_290 · hilecisiz,Player_3,4,0.123
+cs_office · no_290 · hilecisiz,Player_3,5,0.106
+cs_office · no_290 · hilecisiz,Player_3,6,0.473
+cs_office · no_290 · hilecisiz,Player_3,7,0.147
+cs_office · no_290 · hilecisiz,Player_3,8,0.245
+cs_office · no_290 · hilecisiz,Player_3,9,0.276
+cs_office · no_290 · hilecisiz,Player_3,10,0.222
+cs_office · no_290 · hilecisiz,Player_3,11,0.641
+cs_office · no_290 · hilecisiz,Player_3,12,0.328
+cs_office · no_290 · hilecisiz,Player_3,13,0.134
+cs_office · no_290 · hilecisiz,Player_6,1,0.464
+cs_office · no_290 · hilecisiz,Player_6,2,0.444
+cs_office · no_290 · hilecisiz,Player_6,3,0.311
+cs_office · no_290 · hilecisiz,Player_6,4,0.144
+cs_office · no_290 · hilecisiz,Player_6,5,0.19
+cs_office · no_290 · hilecisiz,Player_6,6,0.233
+cs_office · no_290 · hilecisiz,Player_6,7,0.453
+cs_office · no_290 · hilecisiz,Player_6,8,0.289
+cs_office · no_290 · hilecisiz,Player_6,9,0.511
+cs_office · no_290 · hilecisiz,Player_6,10,0.201
+cs_office · no_290 · hilecisiz,Player_6,11,0.392
+cs_office · no_290 · hilecisiz,Player_6,12,0.293
+cs_office · no_290 · hilecisiz,Player_6,13,0.441
+cs_office · no_290 · hilecisiz,Player_10,1,0.235
+cs_office · no_290 · hilecisiz,Player_10,2,0.263
+cs_office · no_290 · hilecisiz,Player_10,3,0.359
+cs_office · no_290 · hilecisiz,Player_10,4,0.362
+cs_office · no_290 · hilecisiz,Player_10,5,0.199
+cs_office · no_290 · hilecisiz,Player_10,6,0.495
+cs_office · no_290 · hilecisiz,Player_10,7,0.432
+cs_office · no_290 · hilecisiz,Player_10,8,0.348
+cs_office · no_290 · hilecisiz,Player_10,9,0.181
+cs_office · no_290 · hilecisiz,Player_10,10,0.076
+cs_office · no_290 · hilecisiz,Player_10,11,0.33
+cs_office · no_290 · hilecisiz,Player_10,12,0.121
+cs_office · no_290 · hilecisiz,Player_10,13,0.211
+cs_office · no_290 · hilecisiz,Player_9,1,0.209
+cs_office · no_290 · hilecisiz,Player_9,2,0.231
+cs_office · no_290 · hilecisiz,Player_9,3,0.204
+cs_office · no_290 · hilecisiz,Player_9,4,0.147
+cs_office · no_290 · hilecisiz,Player_9,5,0.287
+cs_office · no_290 · hilecisiz,Player_9,6,0.204
+cs_office · no_290 · hilecisiz,Player_9,7,0.475
+cs_office · no_290 · hilecisiz,Player_9,8,0.141
+cs_office · no_290 · hilecisiz,Player_9,9,0.463
+cs_office · no_290 · hilecisiz,Player_9,10,0.024
+cs_office · no_290 · hilecisiz,Player_9,11,0.072
+cs_office · no_290 · hilecisiz,Player_9,12,0.497
+cs_office · no_290 · hilecisiz,Player_9,13,0.135
+cs_office · no_290 · hilecisiz,Player_8,1,0.247
+cs_office · no_290 · hilecisiz,Player_8,2,0.131
+cs_office · no_290 · hilecisiz,Player_8,3,0.316
+cs_office · no_290 · hilecisiz,Player_8,4,0.289
+cs_office · no_290 · hilecisiz,Player_8,5,0.164
+cs_office · no_290 · hilecisiz,Player_8,6,0.319
+cs_office · no_290 · hilecisiz,Player_8,7,0.192
+cs_office · no_290 · hilecisiz,Player_8,8,0.066
+cs_office · no_290 · hilecisiz,Player_8,9,0.146
+cs_office · no_290 · hilecisiz,Player_8,10,0.19
+cs_office · no_290 · hilecisiz,Player_8,11,0.049
+cs_office · no_290 · hilecisiz,Player_8,12,0.124
+cs_office · no_290 · hilecisiz,Player_8,13,0.263
+de_ancient · no_329 · hilecisiz,Player_3,1,0.446
+de_ancient · no_329 · hilecisiz,Player_3,2,0.824
+de_ancient · no_329 · hilecisiz,Player_3,3,0.876
+de_ancient · no_329 · hilecisiz,Player_3,4,0.675
+de_ancient · no_329 · hilecisiz,Player_3,5,0.47
+de_ancient · no_329 · hilecisiz,Player_3,6,0.734
+de_ancient · no_329 · hilecisiz,Player_3,7,0.637
+de_ancient · no_329 · hilecisiz,Player_3,8,0.753
+de_ancient · no_329 · hilecisiz,Player_3,9,0.691
+de_ancient · no_329 · hilecisiz,Player_3,10,0.324
+de_ancient · no_329 · hilecisiz,Player_3,11,0.774
+de_ancient · no_329 · hilecisiz,Player_3,12,0.31
+de_ancient · no_329 · hilecisiz,Player_3,13,0.723
+de_ancient · no_329 · hilecisiz,Player_2,1,0.5
+de_ancient · no_329 · hilecisiz,Player_2,2,0.257
+de_ancient · no_329 · hilecisiz,Player_2,3,0.746
+de_ancient · no_329 · hilecisiz,Player_2,4,0.718
+de_ancient · no_329 · hilecisiz,Player_2,5,0.634
+de_ancient · no_329 · hilecisiz,Player_2,6,0.524
+de_ancient · no_329 · hilecisiz,Player_2,7,0.558
+de_ancient · no_329 · hilecisiz,Player_2,8,0.794
+de_ancient · no_329 · hilecisiz,Player_2,9,0.614
+de_ancient · no_329 · hilecisiz,Player_2,10,0.767
+de_ancient · no_329 · hilecisiz,Player_2,11,0.806
+de_ancient · no_329 · hilecisiz,Player_2,12,0.796
+de_ancient · no_329 · hilecisiz,Player_2,13,0.408
+de_ancient · no_329 · hilecisiz,Player_4,1,0.611
+de_ancient · no_329 · hilecisiz,Player_4,2,0.169
+de_ancient · no_329 · hilecisiz,Player_4,3,0.711
+de_ancient · no_329 · hilecisiz,Player_4,4,0.658
+de_ancient · no_329 · hilecisiz,Player_4,5,0.727
+de_ancient · no_329 · hilecisiz,Player_4,6,0.646
+de_ancient · no_329 · hilecisiz,Player_4,7,0.54
+de_ancient · no_329 · hilecisiz,Player_4,8,0.616
+de_ancient · no_329 · hilecisiz,Player_4,9,0.668
+de_ancient · no_329 · hilecisiz,Player_4,10,0.687
+de_ancient · no_329 · hilecisiz,Player_4,11,0.649
+de_ancient · no_329 · hilecisiz,Player_4,12,0.706
+de_ancient · no_329 · hilecisiz,Player_4,13,0.611
+de_ancient · no_329 · hilecisiz,Player_1,1,0.695
+de_ancient · no_329 · hilecisiz,Player_1,2,0.677
+de_ancient · no_329 · hilecisiz,Player_1,3,0.352
+de_ancient · no_329 · hilecisiz,Player_1,4,0.517
+de_ancient · no_329 · hilecisiz,Player_1,5,0.668
+de_ancient · no_329 · hilecisiz,Player_1,6,0.684
+de_ancient · no_329 · hilecisiz,Player_1,7,0.61
+de_ancient · no_329 · hilecisiz,Player_1,8,0.476
+de_ancient · no_329 · hilecisiz,Player_1,9,0.403
+de_ancient · no_329 · hilecisiz,Player_1,10,0.768
+de_ancient · no_329 · hilecisiz,Player_1,11,0.534
+de_ancient · no_329 · hilecisiz,Player_1,12,0.386
+de_ancient · no_329 · hilecisiz,Player_5,1,0.466
+de_ancient · no_329 · hilecisiz,Player_5,2,0.44
+de_ancient · no_329 · hilecisiz,Player_5,3,0.418
+de_ancient · no_329 · hilecisiz,Player_5,4,0.511
+de_ancient · no_329 · hilecisiz,Player_5,5,0.613
+de_ancient · no_329 · hilecisiz,Player_5,6,0.725
+de_ancient · no_329 · hilecisiz,Player_5,7,0.701
+de_ancient · no_329 · hilecisiz,Player_5,8,0.619
+de_ancient · no_329 · hilecisiz,Player_5,9,0.552
+de_ancient · no_329 · hilecisiz,Player_5,10,0.649
+de_ancient · no_329 · hilecisiz,Player_5,11,0.256
+de_ancient · no_329 · hilecisiz,Player_5,12,0.65
+de_ancient · no_329 · hilecisiz,Player_10,1,0.185
+de_ancient · no_329 · hilecisiz,Player_10,2,0.509
+de_ancient · no_329 · hilecisiz,Player_10,3,0.197
+de_ancient · no_329 · hilecisiz,Player_10,4,0.4
+de_ancient · no_329 · hilecisiz,Player_10,5,0.451
+de_ancient · no_329 · hilecisiz,Player_10,6,0.545
+de_ancient · no_329 · hilecisiz,Player_10,7,0.357
+de_ancient · no_329 · hilecisiz,Player_10,8,0.631
+de_ancient · no_329 · hilecisiz,Player_10,9,0.699
+de_ancient · no_329 · hilecisiz,Player_10,10,0.462
+de_ancient · no_329 · hilecisiz,Player_10,11,0.411
+de_ancient · no_329 · hilecisiz,Player_10,12,0.695
+de_ancient · no_329 · hilecisiz,Player_10,13,0.779
+de_ancient · no_329 · hilecisiz,Player_9,1,0.429
+de_ancient · no_329 · hilecisiz,Player_7,1,0.189
+de_ancient · no_329 · hilecisiz,Player_7,2,0.413
+de_ancient · no_329 · hilecisiz,Player_6,1,0.254
+de_ancient · no_329 · hilecisiz,Player_8,1,0.215
+de_ancient · no_329 · hilecisiz,Player_8,2,0.239
+de_train · no_68 · hilecisiz,Player_4,1,0.838
+de_train · no_68 · hilecisiz,Player_4,2,0.868
+de_train · no_68 · hilecisiz,Player_4,3,0.914
+de_train · no_68 · hilecisiz,Player_4,4,0.905
+de_train · no_68 · hilecisiz,Player_4,5,0.893
+de_train · no_68 · hilecisiz,Player_4,6,0.917
+de_train · no_68 · hilecisiz,Player_4,7,0.906
+de_train · no_68 · hilecisiz,Player_4,8,0.934
+de_train · no_68 · hilecisiz,Player_4,9,0.96
+de_train · no_68 · hilecisiz,Player_4,10,0.905
+de_train · no_68 · hilecisiz,Player_4,11,0.923
+de_train · no_68 · hilecisiz,Player_4,12,0.914
+de_train · no_68 · hilecisiz,Player_4,13,0.768
+de_train · no_68 · hilecisiz,Player_3,1,0.847
+de_train · no_68 · hilecisiz,Player_3,2,0.834
+de_train · no_68 · hilecisiz,Player_3,3,0.871
+de_train · no_68 · hilecisiz,Player_3,4,0.893
+de_train · no_68 · hilecisiz,Player_3,5,0.696
+de_train · no_68 · hilecisiz,Player_3,6,0.748
+de_train · no_68 · hilecisiz,Player_3,7,0.946
+de_train · no_68 · hilecisiz,Player_3,8,0.841
+de_train · no_68 · hilecisiz,Player_3,9,0.904
+de_train · no_68 · hilecisiz,Player_3,10,0.908
+de_train · no_68 · hilecisiz,Player_3,11,0.888
+de_train · no_68 · hilecisiz,Player_3,12,0.724
+de_train · no_68 · hilecisiz,Player_3,13,0.893
+de_train · no_68 · hilecisiz,Player_1,1,0.827
+de_train · no_68 · hilecisiz,Player_1,2,0.865
+de_train · no_68 · hilecisiz,Player_1,3,0.833
+de_train · no_68 · hilecisiz,Player_1,4,0.8
+de_train · no_68 · hilecisiz,Player_1,5,0.767
+de_train · no_68 · hilecisiz,Player_1,6,0.787
+de_train · no_68 · hilecisiz,Player_1,7,0.805
+de_train · no_68 · hilecisiz,Player_1,8,0.695
+de_train · no_68 · hilecisiz,Player_1,9,0.758
+de_train · no_68 · hilecisiz,Player_1,10,0.84
+de_train · no_68 · hilecisiz,Player_1,11,0.695
+de_train · no_68 · hilecisiz,Player_1,12,0.907
+de_train · no_68 · hilecisiz,Player_1,13,0.897
+de_train · no_68 · hilecisiz,Player_2,1,0.6
+de_train · no_68 · hilecisiz,Player_2,2,0.461
+de_train · no_68 · hilecisiz,Player_2,3,0.742
+de_train · no_68 · hilecisiz,Player_2,4,0.56
+de_train · no_68 · hilecisiz,Player_2,5,0.757
+de_train · no_68 · hilecisiz,Player_2,6,0.799
+de_train · no_68 · hilecisiz,Player_2,7,0.603
+de_train · no_68 · hilecisiz,Player_2,8,0.71
+de_train · no_68 · hilecisiz,Player_2,9,0.482
+de_train · no_68 · hilecisiz,Player_2,10,0.572
+de_train · no_68 · hilecisiz,Player_2,11,0.796
+de_train · no_68 · hilecisiz,Player_2,12,0.695
+de_train · no_68 · hilecisiz,Player_2,13,0.88
+de_train · no_68 · hilecisiz,Player_5,1,0.821
+de_train · no_68 · hilecisiz,Player_5,2,0.415
+de_train · no_68 · hilecisiz,Player_5,3,0.703
+de_train · no_68 · hilecisiz,Player_5,4,0.706
+de_train · no_68 · hilecisiz,Player_5,5,0.649
+de_train · no_68 · hilecisiz,Player_5,6,0.628
+de_train · no_68 · hilecisiz,Player_5,7,0.649
+de_train · no_68 · hilecisiz,Player_5,8,0.555
+de_train · no_68 · hilecisiz,Player_5,9,0.69
+de_train · no_68 · hilecisiz,Player_5,10,0.428
+de_train · no_68 · hilecisiz,Player_5,11,0.695
+de_train · no_68 · hilecisiz,Player_5,12,0.695
+de_train · no_68 · hilecisiz,Player_5,13,0.59
+de_train · no_68 · hilecisiz,Player_8,1,0.178
+de_train · no_68 · hilecisiz,Player_8,2,0.304
+de_train · no_68 · hilecisiz,Player_8,3,0.513
+de_train · no_68 · hilecisiz,Player_8,4,0.272
+de_train · no_68 · hilecisiz,Player_8,5,0.38
+de_train · no_68 · hilecisiz,Player_8,6,0.487
+de_train · no_68 · hilecisiz,Player_8,7,0.693
+de_train · no_68 · hilecisiz,Player_8,8,0.329
+de_train · no_68 · hilecisiz,Player_8,9,0.314
+de_train · no_68 · hilecisiz,Player_8,10,0.277
+de_train · no_68 · hilecisiz,Player_8,11,0.429
+de_train · no_68 · hilecisiz,Player_8,12,0.412
+de_train · no_68 · hilecisiz,Player_8,13,0.788
+de_train · no_68 · hilecisiz,Player_10,1,0.424
+de_train · no_68 · hilecisiz,Player_10,2,0.243
+de_train · no_68 · hilecisiz,Player_10,3,0.186
+de_train · no_68 · hilecisiz,Player_10,4,0.245
+de_train · no_68 · hilecisiz,Player_10,5,0.401
+de_train · no_68 · hilecisiz,Player_10,6,0.368
+de_train · no_68 · hilecisiz,Player_10,7,0.378
+de_train · no_68 · hilecisiz,Player_10,8,0.679
+de_train · no_68 · hilecisiz,Player_10,9,0.252
+de_train · no_68 · hilecisiz,Player_10,10,0.271
+de_train · no_68 · hilecisiz,Player_10,11,0.201
+de_train · no_68 · hilecisiz,Player_10,12,0.202
+de_train · no_68 · hilecisiz,Player_10,13,0.384
+de_train · no_68 · hilecisiz,Player_6,1,0.283
+de_train · no_68 · hilecisiz,Player_6,2,0.299
+de_train · no_68 · hilecisiz,Player_6,3,0.305
+de_train · no_68 · hilecisiz,Player_6,4,0.304
+de_train · no_68 · hilecisiz,Player_6,5,0.342
+de_train · no_68 · hilecisiz,Player_6,6,0.215
+de_train · no_68 · hilecisiz,Player_6,7,0.347
+de_train · no_68 · hilecisiz,Player_6,8,0.438
+de_train · no_68 · hilecisiz,Player_6,9,0.297
+de_train · no_68 · hilecisiz,Player_6,10,0.229
+de_train · no_68 · hilecisiz,Player_6,11,0.384
+de_train · no_68 · hilecisiz,Player_6,12,0.193
+de_train · no_68 · hilecisiz,Player_6,13,0.462
+de_train · no_68 · hilecisiz,Player_9,1,0.304
+de_train · no_68 · hilecisiz,Player_9,2,0.265
+de_train · no_68 · hilecisiz,Player_9,3,0.197
+de_train · no_68 · hilecisiz,Player_9,4,0.345
+de_train · no_68 · hilecisiz,Player_9,5,0.209
+de_train · no_68 · hilecisiz,Player_9,6,0.286
+de_train · no_68 · hilecisiz,Player_9,7,0.321
+de_train · no_68 · hilecisiz,Player_9,8,0.219
+de_train · no_68 · hilecisiz,Player_9,9,0.352
+de_train · no_68 · hilecisiz,Player_9,10,0.359
+de_train · no_68 · hilecisiz,Player_9,11,0.661
+de_train · no_68 · hilecisiz,Player_9,12,0.193
+de_train · no_68 · hilecisiz,Player_9,13,0.315
+de_train · no_68 · hilecisiz,Player_7,1,0.564
+de_train · no_68 · hilecisiz,Player_7,2,0.233
+de_train · no_68 · hilecisiz,Player_7,3,0.183
+de_train · no_68 · hilecisiz,Player_7,4,0.183
+de_train · no_68 · hilecisiz,Player_7,5,0.25
+de_train · no_68 · hilecisiz,Player_7,6,0.293
+de_train · no_68 · hilecisiz,Player_7,7,0.244
+de_train · no_68 · hilecisiz,Player_7,8,0.237
+de_train · no_68 · hilecisiz,Player_7,9,0.385
+de_train · no_68 · hilecisiz,Player_7,10,0.187
+de_train · no_68 · hilecisiz,Player_7,11,0.233
+de_train · no_68 · hilecisiz,Player_7,12,0.251
+de_train · no_68 · hilecisiz,Player_7,13,0.387
+de_anubis · no_70 · hilecisiz,Player_2,1,0.576
+de_anubis · no_70 · hilecisiz,Player_2,2,0.235
+de_anubis · no_70 · hilecisiz,Player_2,3,0.125
+de_anubis · no_70 · hilecisiz,Player_2,4,0.372
+de_anubis · no_70 · hilecisiz,Player_2,5,0.477
+de_anubis · no_70 · hilecisiz,Player_2,6,0.274
+de_anubis · no_70 · hilecisiz,Player_2,7,0.412
+de_anubis · no_70 · hilecisiz,Player_2,8,0.853
+de_anubis · no_70 · hilecisiz,Player_2,9,0.905
+de_anubis · no_70 · hilecisiz,Player_2,10,0.896
+de_anubis · no_70 · hilecisiz,Player_2,11,0.312
+de_anubis · no_70 · hilecisiz,Player_2,12,0.87
+de_anubis · no_70 · hilecisiz,Player_2,13,0.859
+de_anubis · no_70 · hilecisiz,Player_2,14,0.879
+de_anubis · no_70 · hilecisiz,Player_2,15,0.945
+de_anubis · no_70 · hilecisiz,Player_4,1,0.493
+de_anubis · no_70 · hilecisiz,Player_4,2,0.268
+de_anubis · no_70 · hilecisiz,Player_4,3,0.325
+de_anubis · no_70 · hilecisiz,Player_4,4,0.906
+de_anubis · no_70 · hilecisiz,Player_4,5,0.491
+de_anubis · no_70 · hilecisiz,Player_4,6,0.316
+de_anubis · no_70 · hilecisiz,Player_4,7,0.26
+de_anubis · no_70 · hilecisiz,Player_4,8,0.46
+de_anubis · no_70 · hilecisiz,Player_4,9,0.612
+de_anubis · no_70 · hilecisiz,Player_4,10,0.652
+de_anubis · no_70 · hilecisiz,Player_4,11,0.898
+de_anubis · no_70 · hilecisiz,Player_4,12,0.788
+de_anubis · no_70 · hilecisiz,Player_4,13,0.852
+de_anubis · no_70 · hilecisiz,Player_4,14,0.58
+de_anubis · no_70 · hilecisiz,Player_4,15,0.623
+de_anubis · no_70 · hilecisiz,Player_9,1,0.287
+de_anubis · no_70 · hilecisiz,Player_9,2,0.87
+de_anubis · no_70 · hilecisiz,Player_9,3,0.225
+de_anubis · no_70 · hilecisiz,Player_9,4,0.198
+de_anubis · no_70 · hilecisiz,Player_9,5,0.827
+de_anubis · no_70 · hilecisiz,Player_9,6,0.476
+de_anubis · no_70 · hilecisiz,Player_9,7,0.733
+de_anubis · no_70 · hilecisiz,Player_9,8,0.492
+de_anubis · no_70 · hilecisiz,Player_9,9,0.357
+de_anubis · no_70 · hilecisiz,Player_9,10,0.59
+de_anubis · no_70 · hilecisiz,Player_9,11,0.344
+de_anubis · no_70 · hilecisiz,Player_9,12,0.625
+de_anubis · no_70 · hilecisiz,Player_9,13,0.725
+de_anubis · no_70 · hilecisiz,Player_9,14,0.637
+de_anubis · no_70 · hilecisiz,Player_9,15,0.766
+de_anubis · no_70 · hilecisiz,Player_1,1,0.553
+de_anubis · no_70 · hilecisiz,Player_1,2,0.482
+de_anubis · no_70 · hilecisiz,Player_1,3,0.051
+de_anubis · no_70 · hilecisiz,Player_1,4,0.534
+de_anubis · no_70 · hilecisiz,Player_1,5,0.417
+de_anubis · no_70 · hilecisiz,Player_1,6,0.055
+de_anubis · no_70 · hilecisiz,Player_1,7,0.694
+de_anubis · no_70 · hilecisiz,Player_1,8,0.563
+de_anubis · no_70 · hilecisiz,Player_1,9,0.735
+de_anubis · no_70 · hilecisiz,Player_1,10,0.742
+de_anubis · no_70 · hilecisiz,Player_1,11,0.536
+de_anubis · no_70 · hilecisiz,Player_1,12,0.478
+de_anubis · no_70 · hilecisiz,Player_1,13,0.317
+de_anubis · no_70 · hilecisiz,Player_1,14,0.53
+de_anubis · no_70 · hilecisiz,Player_1,15,0.172
+de_anubis · no_70 · hilecisiz,Player_3,1,0.857
+de_anubis · no_70 · hilecisiz,Player_3,2,0.298
+de_anubis · no_70 · hilecisiz,Player_3,3,0.332
+de_anubis · no_70 · hilecisiz,Player_3,4,0.494
+de_anubis · no_70 · hilecisiz,Player_3,5,0.296
+de_anubis · no_70 · hilecisiz,Player_3,6,0.627
+de_anubis · no_70 · hilecisiz,Player_3,7,0.22
+de_anubis · no_70 · hilecisiz,Player_3,8,0.694
+de_anubis · no_70 · hilecisiz,Player_3,9,0.381
+de_anubis · no_70 · hilecisiz,Player_3,10,0.648
+de_anubis · no_70 · hilecisiz,Player_3,11,0.281
+de_anubis · no_70 · hilecisiz,Player_3,12,0.462
+de_anubis · no_70 · hilecisiz,Player_3,13,0.409
+de_anubis · no_70 · hilecisiz,Player_3,14,0.459
+de_anubis · no_70 · hilecisiz,Player_3,15,0.362
+de_anubis · no_70 · hilecisiz,Player_10,1,0.243
+de_anubis · no_70 · hilecisiz,Player_10,2,0.344
+de_anubis · no_70 · hilecisiz,Player_10,3,0.126
+de_anubis · no_70 · hilecisiz,Player_10,4,0.325
+de_anubis · no_70 · hilecisiz,Player_10,5,0.243
+de_anubis · no_70 · hilecisiz,Player_10,6,0.146
+de_anubis · no_70 · hilecisiz,Player_10,7,0.356
+de_anubis · no_70 · hilecisiz,Player_10,8,0.294
+de_anubis · no_70 · hilecisiz,Player_10,9,0.721
+de_anubis · no_70 · hilecisiz,Player_10,10,0.375
+de_anubis · no_70 · hilecisiz,Player_10,11,0.165
+de_anubis · no_70 · hilecisiz,Player_10,12,0.217
+de_anubis · no_70 · hilecisiz,Player_10,13,0.257
+de_anubis · no_70 · hilecisiz,Player_10,14,0.792
+de_anubis · no_70 · hilecisiz,Player_10,15,0.697
+de_anubis · no_70 · hilecisiz,Player_5,1,0.576
+de_anubis · no_70 · hilecisiz,Player_5,2,0.31
+de_anubis · no_70 · hilecisiz,Player_5,3,0.166
+de_anubis · no_70 · hilecisiz,Player_5,4,0.443
+de_anubis · no_70 · hilecisiz,Player_5,5,0.261
+de_anubis · no_70 · hilecisiz,Player_5,6,0.096
+de_anubis · no_70 · hilecisiz,Player_5,7,0.215
+de_anubis · no_70 · hilecisiz,Player_5,8,0.264
+de_anubis · no_70 · hilecisiz,Player_5,9,0.362
+de_anubis · no_70 · hilecisiz,Player_5,10,0.313
+de_anubis · no_70 · hilecisiz,Player_5,11,0.217
+de_anubis · no_70 · hilecisiz,Player_5,12,0.332
+de_anubis · no_70 · hilecisiz,Player_5,13,0.736
+de_anubis · no_70 · hilecisiz,Player_5,14,0.388
+de_anubis · no_70 · hilecisiz,Player_5,15,0.258
+de_anubis · no_70 · hilecisiz,Player_7,1,0.219
+de_anubis · no_70 · hilecisiz,Player_7,2,0.238
+de_anubis · no_70 · hilecisiz,Player_7,3,0.068
+de_anubis · no_70 · hilecisiz,Player_7,4,0.223
+de_anubis · no_70 · hilecisiz,Player_7,5,0.25
+de_anubis · no_70 · hilecisiz,Player_7,6,0.105
+de_anubis · no_70 · hilecisiz,Player_7,7,0.432
+de_anubis · no_70 · hilecisiz,Player_7,8,0.22
+de_anubis · no_70 · hilecisiz,Player_7,9,0.262
+de_anubis · no_70 · hilecisiz,Player_7,10,0.256
+de_anubis · no_70 · hilecisiz,Player_7,11,0.455
+de_anubis · no_70 · hilecisiz,Player_7,12,0.544
+de_anubis · no_70 · hilecisiz,Player_7,13,0.445
+de_anubis · no_70 · hilecisiz,Player_7,14,0.413
+de_anubis · no_70 · hilecisiz,Player_7,15,0.248
+de_anubis · no_70 · hilecisiz,Player_6,1,0.243
+de_anubis · no_70 · hilecisiz,Player_6,2,0.228
+de_anubis · no_70 · hilecisiz,Player_6,3,0.138
+de_anubis · no_70 · hilecisiz,Player_6,4,0.16
+de_anubis · no_70 · hilecisiz,Player_6,5,0.156
+de_anubis · no_70 · hilecisiz,Player_6,6,0.143
+de_anubis · no_70 · hilecisiz,Player_6,7,0.279
+de_anubis · no_70 · hilecisiz,Player_6,8,0.284
+de_anubis · no_70 · hilecisiz,Player_6,9,0.385
+de_anubis · no_70 · hilecisiz,Player_6,10,0.327
+de_anubis · no_70 · hilecisiz,Player_6,11,0.33
+de_anubis · no_70 · hilecisiz,Player_6,12,0.546
+de_anubis · no_70 · hilecisiz,Player_6,13,0.324
+de_anubis · no_70 · hilecisiz,Player_6,14,0.243
+de_anubis · no_70 · hilecisiz,Player_6,15,0.261
+de_anubis · no_70 · hilecisiz,Player_8,1,0.251
+de_anubis · no_70 · hilecisiz,Player_8,2,0.103
+de_anubis · no_70 · hilecisiz,Player_8,3,0.263
+de_anubis · no_70 · hilecisiz,Player_8,4,0.32
+de_anubis · no_70 · hilecisiz,Player_8,5,0.199
+de_anubis · no_70 · hilecisiz,Player_8,6,0.074
+de_anubis · no_70 · hilecisiz,Player_8,7,0.364
+de_anubis · no_70 · hilecisiz,Player_8,8,0.187
+de_anubis · no_70 · hilecisiz,Player_8,9,0.251
+de_anubis · no_70 · hilecisiz,Player_8,10,0.137
+de_anubis · no_70 · hilecisiz,Player_8,11,0.183
+de_anubis · no_70 · hilecisiz,Player_8,12,0.217
+de_anubis · no_70 · hilecisiz,Player_8,13,0.261
+de_anubis · no_70 · hilecisiz,Player_8,14,0.137
+de_anubis · no_70 · hilecisiz,Player_8,15,0.146
+cs_office · no_77 · hilecisiz,Player_4,1,0.863
+cs_office · no_77 · hilecisiz,Player_4,2,0.889
+cs_office · no_77 · hilecisiz,Player_4,3,0.888
+cs_office · no_77 · hilecisiz,Player_4,4,0.89
+cs_office · no_77 · hilecisiz,Player_4,5,0.873
+cs_office · no_77 · hilecisiz,Player_4,6,0.814
+cs_office · no_77 · hilecisiz,Player_4,7,0.766
+cs_office · no_77 · hilecisiz,Player_4,8,0.89
+cs_office · no_77 · hilecisiz,Player_4,9,0.89
+cs_office · no_77 · hilecisiz,Player_4,10,0.881
+cs_office · no_77 · hilecisiz,Player_4,11,0.868
+cs_office · no_77 · hilecisiz,Player_4,12,0.876
+cs_office · no_77 · hilecisiz,Player_4,13,0.935
+cs_office · no_77 · hilecisiz,Player_1,1,0.83
+cs_office · no_77 · hilecisiz,Player_1,2,0.782
+cs_office · no_77 · hilecisiz,Player_1,3,0.795
+cs_office · no_77 · hilecisiz,Player_1,4,0.643
+cs_office · no_77 · hilecisiz,Player_1,5,0.773
+cs_office · no_77 · hilecisiz,Player_1,6,0.864
+cs_office · no_77 · hilecisiz,Player_1,7,0.829
+cs_office · no_77 · hilecisiz,Player_1,8,0.842
+cs_office · no_77 · hilecisiz,Player_1,9,0.823
+cs_office · no_77 · hilecisiz,Player_1,10,0.785
+cs_office · no_77 · hilecisiz,Player_1,11,0.674
+cs_office · no_77 · hilecisiz,Player_1,12,0.786
+cs_office · no_77 · hilecisiz,Player_1,13,0.907
+cs_office · no_77 · hilecisiz,Player_2,1,0.693
+cs_office · no_77 · hilecisiz,Player_2,2,0.699
+cs_office · no_77 · hilecisiz,Player_2,3,0.639
+cs_office · no_77 · hilecisiz,Player_2,4,0.501
+cs_office · no_77 · hilecisiz,Player_2,5,0.709
+cs_office · no_77 · hilecisiz,Player_2,6,0.63
+cs_office · no_77 · hilecisiz,Player_2,7,0.487
+cs_office · no_77 · hilecisiz,Player_2,8,0.764
+cs_office · no_77 · hilecisiz,Player_2,9,0.97
+cs_office · no_77 · hilecisiz,Player_2,10,0.862
+cs_office · no_77 · hilecisiz,Player_2,11,0.86
+cs_office · no_77 · hilecisiz,Player_2,12,0.917
+cs_office · no_77 · hilecisiz,Player_2,13,0.739
+cs_office · no_77 · hilecisiz,Player_3,1,0.915
+cs_office · no_77 · hilecisiz,Player_3,2,0.918
+cs_office · no_77 · hilecisiz,Player_3,3,0.89
+cs_office · no_77 · hilecisiz,Player_3,4,0.607
+cs_office · no_77 · hilecisiz,Player_3,5,0.433
+cs_office · no_77 · hilecisiz,Player_3,6,0.721
+cs_office · no_77 · hilecisiz,Player_3,7,0.793
+cs_office · no_77 · hilecisiz,Player_3,8,0.613
+cs_office · no_77 · hilecisiz,Player_3,9,0.704
+cs_office · no_77 · hilecisiz,Player_3,10,0.835
+cs_office · no_77 · hilecisiz,Player_3,11,0.695
+cs_office · no_77 · hilecisiz,Player_3,12,0.704
+cs_office · no_77 · hilecisiz,Player_3,13,0.371
+cs_office · no_77 · hilecisiz,Player_5,1,0.794
+cs_office · no_77 · hilecisiz,Player_5,2,0.691
+cs_office · no_77 · hilecisiz,Player_5,3,0.59
+cs_office · no_77 · hilecisiz,Player_5,4,0.695
+cs_office · no_77 · hilecisiz,Player_5,5,0.695
+cs_office · no_77 · hilecisiz,Player_5,6,0.695
+cs_office · no_77 · hilecisiz,Player_5,7,0.695
+cs_office · no_77 · hilecisiz,Player_5,8,0.695
+cs_office · no_77 · hilecisiz,Player_5,9,0.695
+cs_office · no_77 · hilecisiz,Player_5,10,0.695
+cs_office · no_77 · hilecisiz,Player_5,11,0.695
+cs_office · no_77 · hilecisiz,Player_5,12,0.695
+cs_office · no_77 · hilecisiz,Player_5,13,0.695
+cs_office · no_77 · hilecisiz,Player_7,1,0.351
+cs_office · no_77 · hilecisiz,Player_7,2,0.789
+cs_office · no_77 · hilecisiz,Player_7,3,0.24
+cs_office · no_77 · hilecisiz,Player_7,4,0.281
+cs_office · no_77 · hilecisiz,Player_7,5,0.367
+cs_office · no_77 · hilecisiz,Player_7,6,0.378
+cs_office · no_77 · hilecisiz,Player_9,1,0.172
+cs_office · no_77 · hilecisiz,Player_9,2,0.45
+cs_office · no_77 · hilecisiz,Player_9,3,0.507
+cs_office · no_77 · hilecisiz,Player_9,4,0.112
+cs_office · no_77 · hilecisiz,Player_9,5,0.389
+cs_office · no_77 · hilecisiz,Player_9,6,0.23
+cs_office · no_77 · hilecisiz,Player_9,7,0.286
+cs_office · no_77 · hilecisiz,Player_9,8,0.302
+cs_office · no_77 · hilecisiz,Player_9,9,0.696
+cs_office · no_77 · hilecisiz,Player_9,10,0.381
+cs_office · no_77 · hilecisiz,Player_9,11,0.234
+cs_office · no_77 · hilecisiz,Player_9,12,0.719
+cs_office · no_77 · hilecisiz,Player_9,13,0.294
+cs_office · no_77 · hilecisiz,Player_10,1,0.339
+cs_office · no_77 · hilecisiz,Player_10,2,0.264
+cs_office · no_77 · hilecisiz,Player_10,3,0.237
+cs_office · no_77 · hilecisiz,Player_10,4,0.305
+cs_office · no_77 · hilecisiz,Player_10,5,0.256
+cs_office · no_77 · hilecisiz,Player_10,6,0.311
+cs_office · no_77 · hilecisiz,Player_10,7,0.266
+cs_office · no_77 · hilecisiz,Player_10,8,0.293
+cs_office · no_77 · hilecisiz,Player_10,9,0.483
+cs_office · no_77 · hilecisiz,Player_10,10,0.644
+cs_office · no_77 · hilecisiz,Player_10,11,0.278
+cs_office · no_77 · hilecisiz,Player_10,12,0.34
+cs_office · no_77 · hilecisiz,Player_10,13,0.51
+cs_office · no_77 · hilecisiz,Player_8,1,0.249
+cs_office · no_77 · hilecisiz,Player_8,2,0.241
+cs_office · no_77 · hilecisiz,Player_8,3,0.415
+cs_office · no_77 · hilecisiz,Player_8,4,0.274
+cs_office · no_77 · hilecisiz,Player_8,5,0.502
+cs_office · no_77 · hilecisiz,Player_8,6,0.195
+cs_office · no_77 · hilecisiz,Player_6,1,0.527
+cs_office · no_77 · hilecisiz,Player_6,2,0.254
+cs_office · no_77 · hilecisiz,Player_6,3,0.288
+cs_office · no_77 · hilecisiz,Player_6,4,0.135
+cs_office · no_77 · hilecisiz,Player_6,5,0.312
+cs_office · no_77 · hilecisiz,Player_6,6,0.373
+cs_office · no_77 · hilecisiz,Player_6,7,0.237
+cs_office · no_78 · hilecisiz,Player_8,1,0.757
+cs_office · no_78 · hilecisiz,Player_8,2,0.743
+cs_office · no_78 · hilecisiz,Player_8,3,0.859
+cs_office · no_78 · hilecisiz,Player_8,4,0.894
+cs_office · no_78 · hilecisiz,Player_8,5,0.862
+cs_office · no_78 · hilecisiz,Player_8,6,0.824
+cs_office · no_78 · hilecisiz,Player_8,7,0.923
+cs_office · no_78 · hilecisiz,Player_8,8,0.916
+cs_office · no_78 · hilecisiz,Player_8,9,0.805
+cs_office · no_78 · hilecisiz,Player_8,10,0.886
+cs_office · no_78 · hilecisiz,Player_8,11,0.908
+cs_office · no_78 · hilecisiz,Player_8,12,0.675
+cs_office · no_78 · hilecisiz,Player_8,13,0.904
+cs_office · no_78 · hilecisiz,Player_6,1,0.862
+cs_office · no_78 · hilecisiz,Player_6,2,0.511
+cs_office · no_78 · hilecisiz,Player_6,3,0.897
+cs_office · no_78 · hilecisiz,Player_6,4,0.839
+cs_office · no_78 · hilecisiz,Player_6,5,0.911
+cs_office · no_78 · hilecisiz,Player_6,6,0.876
+cs_office · no_78 · hilecisiz,Player_6,7,0.856
+cs_office · no_78 · hilecisiz,Player_6,8,0.869
+cs_office · no_78 · hilecisiz,Player_6,9,0.902
+cs_office · no_78 · hilecisiz,Player_6,10,0.84
+cs_office · no_78 · hilecisiz,Player_6,11,0.461
+cs_office · no_78 · hilecisiz,Player_6,12,0.62
+cs_office · no_78 · hilecisiz,Player_6,13,0.813
+cs_office · no_78 · hilecisiz,Player_9,1,0.775
+cs_office · no_78 · hilecisiz,Player_9,2,0.914
+cs_office · no_78 · hilecisiz,Player_9,3,0.919
+cs_office · no_78 · hilecisiz,Player_9,4,0.866
+cs_office · no_78 · hilecisiz,Player_9,5,0.772
+cs_office · no_78 · hilecisiz,Player_9,6,0.89
+cs_office · no_78 · hilecisiz,Player_9,7,0.771
+cs_office · no_78 · hilecisiz,Player_9,8,0.895
+cs_office · no_78 · hilecisiz,Player_9,9,0.455
+cs_office · no_78 · hilecisiz,Player_9,10,0.706
+cs_office · no_78 · hilecisiz,Player_9,11,0.5
+cs_office · no_78 · hilecisiz,Player_9,12,0.682
+cs_office · no_78 · hilecisiz,Player_9,13,0.81
+cs_office · no_78 · hilecisiz,Player_7,1,0.72
+cs_office · no_78 · hilecisiz,Player_7,2,0.855
+cs_office · no_78 · hilecisiz,Player_7,3,0.695
+cs_office · no_78 · hilecisiz,Player_7,4,0.707
+cs_office · no_78 · hilecisiz,Player_7,5,0.811
+cs_office · no_78 · hilecisiz,Player_7,6,0.814
+cs_office · no_78 · hilecisiz,Player_7,7,0.853
+cs_office · no_78 · hilecisiz,Player_7,8,0.514
+cs_office · no_78 · hilecisiz,Player_7,9,0.625
+cs_office · no_78 · hilecisiz,Player_7,10,0.881
+cs_office · no_78 · hilecisiz,Player_7,11,0.738
+cs_office · no_78 · hilecisiz,Player_7,12,0.833
+cs_office · no_78 · hilecisiz,Player_7,13,0.525
+cs_office · no_78 · hilecisiz,Player_10,1,0.423
+cs_office · no_78 · hilecisiz,Player_10,2,0.485
+cs_office · no_78 · hilecisiz,Player_10,3,0.536
+cs_office · no_78 · hilecisiz,Player_10,4,0.37
+cs_office · no_78 · hilecisiz,Player_10,5,0.826
+cs_office · no_78 · hilecisiz,Player_10,6,0.659
+cs_office · no_78 · hilecisiz,Player_10,7,0.695
+cs_office · no_78 · hilecisiz,Player_10,8,0.695
+cs_office · no_78 · hilecisiz,Player_10,9,0.695
+cs_office · no_78 · hilecisiz,Player_10,10,0.695
+cs_office · no_78 · hilecisiz,Player_10,11,0.695
+cs_office · no_78 · hilecisiz,Player_10,12,0.695
+cs_office · no_78 · hilecisiz,Player_10,13,0.695
+cs_office · no_78 · hilecisiz,Player_4,1,0.751
+cs_office · no_78 · hilecisiz,Player_4,2,0.848
+cs_office · no_78 · hilecisiz,Player_4,3,0.434
+cs_office · no_78 · hilecisiz,Player_4,4,0.311
+cs_office · no_78 · hilecisiz,Player_4,5,0.701
+cs_office · no_78 · hilecisiz,Player_4,6,0.357
+cs_office · no_78 · hilecisiz,Player_4,7,0.279
+cs_office · no_78 · hilecisiz,Player_4,8,0.216
+cs_office · no_78 · hilecisiz,Player_4,9,0.247
+cs_office · no_78 · hilecisiz,Player_4,10,0.184
+cs_office · no_78 · hilecisiz,Player_4,11,0.297
+cs_office · no_78 · hilecisiz,Player_4,12,0.41
+cs_office · no_78 · hilecisiz,Player_4,13,0.088
+cs_office · no_78 · hilecisiz,Player_2,1,0.172
+cs_office · no_78 · hilecisiz,Player_2,2,0.335
+cs_office · no_78 · hilecisiz,Player_2,3,0.297
+cs_office · no_78 · hilecisiz,Player_2,4,0.38
+cs_office · no_78 · hilecisiz,Player_2,5,0.115
+cs_office · no_78 · hilecisiz,Player_2,6,0.357
+cs_office · no_78 · hilecisiz,Player_2,7,0.264
+cs_office · no_78 · hilecisiz,Player_2,8,0.425
+cs_office · no_78 · hilecisiz,Player_2,9,0.324
+cs_office · no_78 · hilecisiz,Player_2,10,0.347
+cs_office · no_78 · hilecisiz,Player_2,11,0.23
+cs_office · no_78 · hilecisiz,Player_2,12,0.811
+cs_office · no_78 · hilecisiz,Player_2,13,0.342
+cs_office · no_78 · hilecisiz,Player_1,1,0.17
+cs_office · no_78 · hilecisiz,Player_1,2,0.299
+cs_office · no_78 · hilecisiz,Player_1,3,0.484
+cs_office · no_78 · hilecisiz,Player_1,4,0.204
+cs_office · no_78 · hilecisiz,Player_1,5,0.231
+cs_office · no_78 · hilecisiz,Player_1,6,0.255
+cs_office · no_78 · hilecisiz,Player_1,7,0.256
+cs_office · no_78 · hilecisiz,Player_1,8,0.313
+cs_office · no_78 · hilecisiz,Player_1,9,0.422
+cs_office · no_78 · hilecisiz,Player_1,10,0.548
+cs_office · no_78 · hilecisiz,Player_1,11,0.251
+cs_office · no_78 · hilecisiz,Player_1,12,0.263
+cs_office · no_78 · hilecisiz,Player_1,13,0.247
+cs_office · no_78 · hilecisiz,Player_3,1,0.219
+cs_office · no_78 · hilecisiz,Player_3,2,0.626
+cs_office · no_78 · hilecisiz,Player_3,3,0.317
+cs_office · no_78 · hilecisiz,Player_3,4,0.393
+cs_office · no_78 · hilecisiz,Player_3,5,0.237
+cs_office · no_78 · hilecisiz,Player_3,6,0.614
+cs_office · no_78 · hilecisiz,Player_3,7,0.183
+cs_office · no_78 · hilecisiz,Player_3,8,0.26
+cs_office · no_78 · hilecisiz,Player_3,9,0.154
+cs_office · no_78 · hilecisiz,Player_3,10,0.181
+cs_office · no_78 · hilecisiz,Player_3,11,0.227
+cs_office · no_78 · hilecisiz,Player_3,12,0.116
+cs_office · no_78 · hilecisiz,Player_3,13,0.292
+cs_office · no_78 · hilecisiz,Player_5,1,0.177
+cs_office · no_78 · hilecisiz,Player_5,2,0.476
+cs_office · no_78 · hilecisiz,Player_5,3,0.367
+cs_office · no_78 · hilecisiz,Player_5,4,0.276
+cs_office · no_78 · hilecisiz,Player_5,5,0.267
+cs_office · no_78 · hilecisiz,Player_5,6,0.215
+cs_office · no_78 · hilecisiz,Player_5,7,0.291
+cs_office · no_78 · hilecisiz,Player_5,8,0.433
+cs_office · no_78 · hilecisiz,Player_5,9,0.3
+cs_office · no_78 · hilecisiz,Player_5,10,0.143
+cs_office · no_78 · hilecisiz,Player_5,11,0.212
+cs_office · no_78 · hilecisiz,Player_5,12,0.301
+cs_office · no_78 · hilecisiz,Player_5,13,0.251
+cs_office · no_80 · hilecisiz,Player_8,1,0.887
+cs_office · no_80 · hilecisiz,Player_8,2,0.909
+cs_office · no_80 · hilecisiz,Player_8,3,0.892
+cs_office · no_80 · hilecisiz,Player_8,4,0.742
+cs_office · no_80 · hilecisiz,Player_8,5,0.929
+cs_office · no_80 · hilecisiz,Player_8,6,0.909
+cs_office · no_80 · hilecisiz,Player_6,1,0.783
+cs_office · no_80 · hilecisiz,Player_6,2,0.881
+cs_office · no_80 · hilecisiz,Player_6,3,0.885
+cs_office · no_80 · hilecisiz,Player_6,4,0.897
+cs_office · no_80 · hilecisiz,Player_6,5,0.761
+cs_office · no_80 · hilecisiz,Player_6,6,0.826
+cs_office · no_80 · hilecisiz,Player_7,1,0.853
+cs_office · no_80 · hilecisiz,Player_7,2,0.695
+cs_office · no_80 · hilecisiz,Player_7,3,0.695
+cs_office · no_80 · hilecisiz,Player_7,4,0.695
+cs_office · no_80 · hilecisiz,Player_7,5,0.695
+cs_office · no_80 · hilecisiz,Player_7,6,0.8
+cs_office · no_80 · hilecisiz,Player_10,1,0.815
+cs_office · no_80 · hilecisiz,Player_10,2,0.685
+cs_office · no_80 · hilecisiz,Player_10,3,0.744
+cs_office · no_80 · hilecisiz,Player_10,4,0.695
+cs_office · no_80 · hilecisiz,Player_10,5,0.602
+cs_office · no_80 · hilecisiz,Player_10,6,0.695
+cs_office · no_80 · hilecisiz,Player_9,1,0.555
+cs_office · no_80 · hilecisiz,Player_9,2,0.617
+cs_office · no_80 · hilecisiz,Player_9,3,0.769
+cs_office · no_80 · hilecisiz,Player_9,4,0.697
+cs_office · no_80 · hilecisiz,Player_9,5,0.701
+cs_office · no_80 · hilecisiz,Player_9,6,0.583
+cs_office · no_80 · hilecisiz,Player_5,1,0.528
+cs_office · no_80 · hilecisiz,Player_5,2,0.274
+cs_office · no_80 · hilecisiz,Player_5,3,0.522
+cs_office · no_80 · hilecisiz,Player_5,4,0.529
+cs_office · no_80 · hilecisiz,Player_5,5,0.303
+cs_office · no_80 · hilecisiz,Player_5,6,0.222
+cs_office · no_80 · hilecisiz,Player_3,1,0.331
+cs_office · no_80 · hilecisiz,Player_3,2,0.547
+cs_office · no_80 · hilecisiz,Player_3,3,0.279
+cs_office · no_80 · hilecisiz,Player_3,4,0.225
+cs_office · no_80 · hilecisiz,Player_3,5,0.321
+cs_office · no_80 · hilecisiz,Player_4,1,0.227
+cs_office · no_80 · hilecisiz,Player_4,2,0.112
+cs_office · no_80 · hilecisiz,Player_4,3,0.566
+cs_office · no_80 · hilecisiz,Player_4,4,0.307
+cs_office · no_80 · hilecisiz,Player_4,5,0.126
+cs_office · no_80 · hilecisiz,Player_4,6,0.363
+cs_office · no_80 · hilecisiz,Player_2,1,0.198
+cs_office · no_80 · hilecisiz,Player_2,2,0.229
+cs_office · no_80 · hilecisiz,Player_2,3,0.342
+cs_office · no_80 · hilecisiz,Player_2,4,0.302
+cs_office · no_80 · hilecisiz,Player_2,5,0.28
+cs_office · no_80 · hilecisiz,Player_1,1,0.358
+cs_office · no_80 · hilecisiz,Player_1,2,0.121
+cs_office · no_80 · hilecisiz,Player_1,3,0.252
+cs_office · no_80 · hilecisiz,Player_1,4,0.093
+cs_office · no_80 · hilecisiz,Player_1,5,0.28
+cs_office · no_80 · hilecisiz,Player_1,6,0.278
+de_vertigo · no_97 · hilecisiz,Player_9,1,0.364
+de_vertigo · no_97 · hilecisiz,Player_9,2,0.329
+de_vertigo · no_97 · hilecisiz,Player_9,3,0.794
+de_vertigo · no_97 · hilecisiz,Player_9,4,0.348
+de_vertigo · no_97 · hilecisiz,Player_9,5,0.482
+de_vertigo · no_97 · hilecisiz,Player_9,6,0.893
+de_vertigo · no_97 · hilecisiz,Player_9,7,0.859
+de_vertigo · no_97 · hilecisiz,Player_9,8,0.824
+de_vertigo · no_97 · hilecisiz,Player_9,9,0.835
+de_vertigo · no_97 · hilecisiz,Player_9,10,0.735
+de_vertigo · no_97 · hilecisiz,Player_9,11,0.919
+de_vertigo · no_97 · hilecisiz,Player_9,12,0.841
+de_vertigo · no_97 · hilecisiz,Player_9,13,0.895
+de_vertigo · no_97 · hilecisiz,Player_9,14,0.881
+de_vertigo · no_97 · hilecisiz,Player_6,1,0.226
+de_vertigo · no_97 · hilecisiz,Player_6,2,0.578
+de_vertigo · no_97 · hilecisiz,Player_6,3,0.074
+de_vertigo · no_97 · hilecisiz,Player_6,4,0.186
+de_vertigo · no_97 · hilecisiz,Player_6,5,0.916
+de_vertigo · no_97 · hilecisiz,Player_6,6,0.396
+de_vertigo · no_97 · hilecisiz,Player_6,7,0.89
+de_vertigo · no_97 · hilecisiz,Player_6,8,0.897
+de_vertigo · no_97 · hilecisiz,Player_6,9,0.828
+de_vertigo · no_97 · hilecisiz,Player_6,10,0.867
+de_vertigo · no_97 · hilecisiz,Player_6,11,0.825
+de_vertigo · no_97 · hilecisiz,Player_6,12,0.915
+de_vertigo · no_97 · hilecisiz,Player_6,13,0.839
+de_vertigo · no_97 · hilecisiz,Player_6,14,0.643
+de_vertigo · no_97 · hilecisiz,Player_1,1,0.714
+de_vertigo · no_97 · hilecisiz,Player_1,2,0.749
+de_vertigo · no_97 · hilecisiz,Player_1,3,0.343
+de_vertigo · no_97 · hilecisiz,Player_1,4,0.741
+de_vertigo · no_97 · hilecisiz,Player_1,5,0.854
+de_vertigo · no_97 · hilecisiz,Player_1,6,0.646
+de_vertigo · no_97 · hilecisiz,Player_1,7,0.358
+de_vertigo · no_97 · hilecisiz,Player_1,8,0.882
+de_vertigo · no_97 · hilecisiz,Player_1,9,0.263
+de_vertigo · no_97 · hilecisiz,Player_1,10,0.748
+de_vertigo · no_97 · hilecisiz,Player_1,11,0.182
+de_vertigo · no_97 · hilecisiz,Player_1,12,0.81
+de_vertigo · no_97 · hilecisiz,Player_1,13,0.341
+de_vertigo · no_97 · hilecisiz,Player_1,14,0.846
+de_vertigo · no_97 · hilecisiz,Player_7,1,0.233
+de_vertigo · no_97 · hilecisiz,Player_7,2,0.15
+de_vertigo · no_97 · hilecisiz,Player_7,3,0.448
+de_vertigo · no_97 · hilecisiz,Player_7,4,0.344
+de_vertigo · no_97 · hilecisiz,Player_7,5,0.401
+de_vertigo · no_97 · hilecisiz,Player_7,6,0.887
+de_vertigo · no_97 · hilecisiz,Player_7,7,0.369
+de_vertigo · no_97 · hilecisiz,Player_7,8,0.293
+de_vertigo · no_97 · hilecisiz,Player_7,9,0.805
+de_vertigo · no_97 · hilecisiz,Player_7,10,0.721
+de_vertigo · no_97 · hilecisiz,Player_7,11,0.422
+de_vertigo · no_97 · hilecisiz,Player_7,12,0.564
+de_vertigo · no_97 · hilecisiz,Player_7,13,0.487
+de_vertigo · no_97 · hilecisiz,Player_7,14,0.695
+de_vertigo · no_97 · hilecisiz,Player_10,1,0.544
+de_vertigo · no_97 · hilecisiz,Player_10,2,0.588
+de_vertigo · no_97 · hilecisiz,Player_10,3,0.277
+de_vertigo · no_97 · hilecisiz,Player_10,4,0.453
+de_vertigo · no_97 · hilecisiz,Player_10,5,0.385
+de_vertigo · no_97 · hilecisiz,Player_10,6,0.763
+de_vertigo · no_97 · hilecisiz,Player_10,7,0.175
+de_vertigo · no_97 · hilecisiz,Player_10,8,0.251
+de_vertigo · no_97 · hilecisiz,Player_10,9,0.496
+de_vertigo · no_97 · hilecisiz,Player_10,10,0.259
+de_vertigo · no_97 · hilecisiz,Player_10,11,0.343
+de_vertigo · no_97 · hilecisiz,Player_10,12,0.644
+de_vertigo · no_97 · hilecisiz,Player_10,13,0.644
+de_vertigo · no_97 · hilecisiz,Player_10,14,0.695
+de_vertigo · no_97 · hilecisiz,Player_8,1,0.111
+de_vertigo · no_97 · hilecisiz,Player_8,2,0.257
+de_vertigo · no_97 · hilecisiz,Player_8,3,0.376
+de_vertigo · no_97 · hilecisiz,Player_8,4,0.069
+de_vertigo · no_97 · hilecisiz,Player_8,5,0.4
+de_vertigo · no_97 · hilecisiz,Player_8,6,0.615
+de_vertigo · no_97 · hilecisiz,Player_8,7,0.562
+de_vertigo · no_97 · hilecisiz,Player_8,8,0.152
+de_vertigo · no_97 · hilecisiz,Player_8,9,0.455
+de_vertigo · no_97 · hilecisiz,Player_8,10,0.1
+de_vertigo · no_97 · hilecisiz,Player_8,11,0.491
+de_vertigo · no_97 · hilecisiz,Player_8,12,0.36
+de_vertigo · no_97 · hilecisiz,Player_8,13,0.314
+de_vertigo · no_97 · hilecisiz,Player_8,14,0.778
+de_vertigo · no_97 · hilecisiz,Player_3,1,0.272
+de_vertigo · no_97 · hilecisiz,Player_3,2,0.237
+de_vertigo · no_97 · hilecisiz,Player_3,3,0.182
+de_vertigo · no_97 · hilecisiz,Player_3,4,0.248
+de_vertigo · no_97 · hilecisiz,Player_3,5,0.166
+de_vertigo · no_97 · hilecisiz,Player_3,6,0.172
+de_vertigo · no_97 · hilecisiz,Player_3,7,0.67
+de_vertigo · no_97 · hilecisiz,Player_3,8,0.131
+de_vertigo · no_97 · hilecisiz,Player_3,9,0.217
+de_vertigo · no_97 · hilecisiz,Player_3,10,0.697
+de_vertigo · no_97 · hilecisiz,Player_3,11,0.516
+de_vertigo · no_97 · hilecisiz,Player_3,12,0.276
+de_vertigo · no_97 · hilecisiz,Player_3,13,0.377
+de_vertigo · no_97 · hilecisiz,Player_3,14,0.689
+de_vertigo · no_97 · hilecisiz,Player_5,1,0.496
+de_vertigo · no_97 · hilecisiz,Player_5,2,0.377
+de_vertigo · no_97 · hilecisiz,Player_5,3,0.481
+de_vertigo · no_97 · hilecisiz,Player_5,4,0.271
+de_vertigo · no_97 · hilecisiz,Player_5,5,0.127
+de_vertigo · no_97 · hilecisiz,Player_5,6,0.6
+de_vertigo · no_97 · hilecisiz,Player_5,7,0.19
+de_vertigo · no_97 · hilecisiz,Player_5,8,0.306
+de_vertigo · no_97 · hilecisiz,Player_5,9,0.272
+de_vertigo · no_97 · hilecisiz,Player_5,10,0.351
+de_vertigo · no_97 · hilecisiz,Player_5,11,0.171
+de_vertigo · no_97 · hilecisiz,Player_5,12,0.374
+de_vertigo · no_97 · hilecisiz,Player_5,13,0.167
+de_vertigo · no_97 · hilecisiz,Player_5,14,0.659
+de_vertigo · no_97 · hilecisiz,Player_4,1,0.13
+de_vertigo · no_97 · hilecisiz,Player_4,2,0.158
+de_vertigo · no_97 · hilecisiz,Player_4,3,0.574
+de_vertigo · no_97 · hilecisiz,Player_4,4,0.285
+de_vertigo · no_97 · hilecisiz,Player_4,5,0.292
+de_vertigo · no_97 · hilecisiz,Player_4,6,0.228
+de_vertigo · no_97 · hilecisiz,Player_4,7,0.209
+de_vertigo · no_97 · hilecisiz,Player_4,8,0.199
+de_vertigo · no_97 · hilecisiz,Player_4,9,0.487
+de_vertigo · no_97 · hilecisiz,Player_4,10,0.333
+de_vertigo · no_97 · hilecisiz,Player_4,11,0.269
+de_vertigo · no_97 · hilecisiz,Player_4,12,0.268
+de_vertigo · no_97 · hilecisiz,Player_4,13,0.344
+de_vertigo · no_97 · hilecisiz,Player_4,14,0.693
+de_vertigo · no_97 · hilecisiz,Player_2,1,0.184
+de_vertigo · no_97 · hilecisiz,Player_2,2,0.406
+de_vertigo · no_97 · hilecisiz,Player_2,3,0.263
+de_vertigo · no_97 · hilecisiz,Player_2,4,0.114
+de_vertigo · no_97 · hilecisiz,Player_2,5,0.081
+de_vertigo · no_97 · hilecisiz,Player_2,6,0.155
+de_vertigo · no_97 · hilecisiz,Player_2,7,0.281
+de_vertigo · no_97 · hilecisiz,Player_2,8,0.45
+de_vertigo · no_97 · hilecisiz,Player_2,9,0.172
+de_vertigo · no_97 · hilecisiz,Player_2,10,0.271
+de_vertigo · no_97 · hilecisiz,Player_2,11,0.223
+de_vertigo · no_97 · hilecisiz,Player_2,12,0.335
+de_vertigo · no_97 · hilecisiz,Player_2,13,0.3
+de_vertigo · no_97 · hilecisiz,Player_2,14,0.669
+de_vertigo · wi_100 · hileci var,Player_9,1,0.284
+de_vertigo · wi_100 · hileci var,Player_9,2,0.894
+de_vertigo · wi_100 · hileci var,Player_9,3,0.89
+de_vertigo · wi_100 · hileci var,Player_9,5,0.827
+de_vertigo · wi_100 · hileci var,Player_9,6,0.693
+de_vertigo · wi_100 · hileci var,Player_9,7,0.699
+de_vertigo · wi_100 · hileci var,Player_9,8,0.912
+de_vertigo · wi_100 · hileci var,Player_9,9,0.872
+de_vertigo · wi_100 · hileci var,Player_6,1,0.599
+de_vertigo · wi_100 · hileci var,Player_6,2,0.469
+de_vertigo · wi_100 · hileci var,Player_6,3,0.656
+de_vertigo · wi_100 · hileci var,Player_6,5,0.708
+de_vertigo · wi_100 · hileci var,Player_6,6,0.807
+de_vertigo · wi_100 · hileci var,Player_6,7,0.775
+de_vertigo · wi_100 · hileci var,Player_6,8,0.419
+de_vertigo · wi_100 · hileci var,Player_6,9,0.542
+de_vertigo · wi_100 · hileci var,Player_5,1,0.409
+de_vertigo · wi_100 · hileci var,Player_5,2,0.42
+de_vertigo · wi_100 · hileci var,Player_5,3,0.334
+de_vertigo · wi_100 · hileci var,Player_5,5,0.62
+de_vertigo · wi_100 · hileci var,Player_5,6,0.696
+de_vertigo · wi_100 · hileci var,Player_5,7,0.538
+de_vertigo · wi_100 · hileci var,Player_5,8,0.793
+de_vertigo · wi_100 · hileci var,Player_5,9,0.393
+de_vertigo · wi_100 · hileci var,Player_7,1,0.221
+de_vertigo · wi_100 · hileci var,Player_7,2,0.287
+de_vertigo · wi_100 · hileci var,Player_7,3,0.691
+de_vertigo · wi_100 · hileci var,Player_7,5,0.746
+de_vertigo · wi_100 · hileci var,Player_7,6,0.706
+de_vertigo · wi_100 · hileci var,Player_7,7,0.69
+de_vertigo · wi_100 · hileci var,Player_7,8,0.419
+de_vertigo · wi_100 · hileci var,Player_7,9,0.378
+de_vertigo · wi_100 · hileci var,Player_10,1,0.151
+de_vertigo · wi_100 · hileci var,Player_10,2,0.506
+de_vertigo · wi_100 · hileci var,Player_10,3,0.472
+de_vertigo · wi_100 · hileci var,Player_10,5,0.721
+de_vertigo · wi_100 · hileci var,Player_10,6,0.693
+de_vertigo · wi_100 · hileci var,Player_10,7,0.731
+de_vertigo · wi_100 · hileci var,Player_10,8,0.25
+de_vertigo · wi_100 · hileci var,Player_10,9,0.385
+de_vertigo · wi_100 · hileci var,Player_8,1,0.094
+de_vertigo · wi_100 · hileci var,Player_8,2,0.12
+de_vertigo · wi_100 · hileci var,Player_8,3,0.713
+de_vertigo · wi_100 · hileci var,Player_8,5,0.761
+de_vertigo · wi_100 · hileci var,Player_8,6,0.387
+de_vertigo · wi_100 · hileci var,Player_8,7,0.737
+de_vertigo · wi_100 · hileci var,Player_8,8,0.607
+de_vertigo · wi_100 · hileci var,Player_8,9,0.49
+de_vertigo · wi_100 · hileci var,Player_2,1,0.148
+de_vertigo · wi_100 · hileci var,Player_2,2,0.593
+de_vertigo · wi_100 · hileci var,Player_2,3,0.388
+de_vertigo · wi_100 · hileci var,Player_2,5,0.661
+de_vertigo · wi_100 · hileci var,Player_2,6,0.559
+de_vertigo · wi_100 · hileci var,Player_2,7,0.597
+de_vertigo · wi_100 · hileci var,Player_2,8,0.672
+de_vertigo · wi_100 · hileci var,Player_2,9,0.222
+de_vertigo · wi_100 · hileci var,Player_1,1,0.374
+de_vertigo · wi_100 · hileci var,Player_1,2,0.154
+de_vertigo · wi_100 · hileci var,Player_1,3,0.31
+de_vertigo · wi_100 · hileci var,Player_1,5,0.651
+de_vertigo · wi_100 · hileci var,Player_1,6,0.67
+de_vertigo · wi_100 · hileci var,Player_1,7,0.634
+de_vertigo · wi_100 · hileci var,Player_1,8,0.232
+de_vertigo · wi_100 · hileci var,Player_1,9,0.665
+de_vertigo · wi_100 · hileci var,Player_4,1,0.221
+de_vertigo · wi_100 · hileci var,Player_4,2,0.255
+de_vertigo · wi_100 · hileci var,Player_4,3,0.445
+de_vertigo · wi_100 · hileci var,Player_4,5,0.835
+de_vertigo · wi_100 · hileci var,Player_4,6,0.658
+de_vertigo · wi_100 · hileci var,Player_4,7,0.6
+de_vertigo · wi_100 · hileci var,Player_4,8,0.395
+de_vertigo · wi_100 · hileci var,Player_4,9,0.186
+de_vertigo · wi_100 · hileci var,Player_3,1,0.258
+de_vertigo · wi_100 · hileci var,Player_3,2,0.234
+de_vertigo · wi_100 · hileci var,Player_3,3,0.3
+de_vertigo · wi_100 · hileci var,Player_3,5,0.634
+de_vertigo · wi_100 · hileci var,Player_3,6,0.481
+de_vertigo · wi_100 · hileci var,Player_3,7,0.654
+de_vertigo · wi_100 · hileci var,Player_3,8,0.377
+de_vertigo · wi_100 · hileci var,Player_3,9,0.365
+de_mirage · wi_114 · hileci var,Player_3,1,0.893
+de_mirage · wi_114 · hileci var,Player_3,2,0.873
+de_mirage · wi_114 · hileci var,Player_3,3,0.838
+de_mirage · wi_114 · hileci var,Player_3,4,0.544
+de_mirage · wi_114 · hileci var,Player_3,5,0.595
+de_mirage · wi_114 · hileci var,Player_3,6,0.908
+de_mirage · wi_114 · hileci var,Player_3,7,0.813
+de_mirage · wi_114 · hileci var,Player_3,8,0.605
+de_mirage · wi_114 · hileci var,Player_3,9,0.818
+de_mirage · wi_114 · hileci var,Player_3,10,0.495
+de_mirage · wi_114 · hileci var,Player_3,11,0.464
+de_mirage · wi_114 · hileci var,Player_2,1,0.687
+de_mirage · wi_114 · hileci var,Player_2,2,0.484
+de_mirage · wi_114 · hileci var,Player_2,3,0.865
+de_mirage · wi_114 · hileci var,Player_2,4,0.663
+de_mirage · wi_114 · hileci var,Player_2,5,0.618
+de_mirage · wi_114 · hileci var,Player_2,6,0.447
+de_mirage · wi_114 · hileci var,Player_2,7,0.519
+de_mirage · wi_114 · hileci var,Player_2,8,0.793
+de_mirage · wi_114 · hileci var,Player_2,9,0.892
+de_mirage · wi_114 · hileci var,Player_2,10,0.513
+de_mirage · wi_114 · hileci var,Player_2,11,0.061
+de_mirage · wi_114 · hileci var,Player_1,1,0.854
+de_mirage · wi_114 · hileci var,Player_1,2,0.798
+de_mirage · wi_114 · hileci var,Player_1,3,0.72
+de_mirage · wi_114 · hileci var,Player_1,4,0.174
+de_mirage · wi_114 · hileci var,Player_1,5,0.31
+de_mirage · wi_114 · hileci var,Player_1,6,0.481
+de_mirage · wi_114 · hileci var,Player_1,7,0.814
+de_mirage · wi_114 · hileci var,Player_1,8,0.707
+de_mirage · wi_114 · hileci var,Player_1,9,0.066
+de_mirage · wi_114 · hileci var,Player_1,10,0.099
+de_mirage · wi_114 · hileci var,Player_1,11,0.02
+de_mirage · wi_114 · hileci var,Player_8,1,0.358
+de_mirage · wi_114 · hileci var,Player_8,2,0.329
+de_mirage · wi_114 · hileci var,Player_8,3,0.696
+de_mirage · wi_114 · hileci var,Player_8,4,0.361
+de_mirage · wi_114 · hileci var,Player_8,5,0.192
+de_mirage · wi_114 · hileci var,Player_8,6,0.648
+de_mirage · wi_114 · hileci var,Player_8,7,0.278
+de_mirage · wi_114 · hileci var,Player_8,8,0.203
+de_mirage · wi_114 · hileci var,Player_8,9,0.656
+de_mirage · wi_114 · hileci var,Player_8,10,0.696
+de_mirage · wi_114 · hileci var,Player_8,11,0.353
+de_mirage · wi_114 · hileci var,Player_5,1,0.23
+de_mirage · wi_114 · hileci var,Player_5,2,0.292
+de_mirage · wi_114 · hileci var,Player_5,3,0.554
+de_mirage · wi_114 · hileci var,Player_5,4,0.213
+de_mirage · wi_114 · hileci var,Player_5,5,0.339
+de_mirage · wi_114 · hileci var,Player_5,6,0.346
+de_mirage · wi_114 · hileci var,Player_5,7,0.567
+de_mirage · wi_114 · hileci var,Player_5,8,0.587
+de_mirage · wi_114 · hileci var,Player_5,9,0.606
+de_mirage · wi_114 · hileci var,Player_5,10,0.412
+de_mirage · wi_114 · hileci var,Player_5,11,0.317
+de_mirage · wi_114 · hileci var,Player_10,1,0.559
+de_mirage · wi_114 · hileci var,Player_10,2,0.572
+de_mirage · wi_114 · hileci var,Player_10,3,0.272
+de_mirage · wi_114 · hileci var,Player_10,4,0.395
+de_mirage · wi_114 · hileci var,Player_10,5,0.473
+de_mirage · wi_114 · hileci var,Player_10,6,0.327
+de_mirage · wi_114 · hileci var,Player_10,7,0.336
+de_mirage · wi_114 · hileci var,Player_10,8,0.122
+de_mirage · wi_114 · hileci var,Player_10,9,0.174
+de_mirage · wi_114 · hileci var,Player_10,10,0.51
+de_mirage · wi_114 · hileci var,Player_10,11,0.426
+de_mirage · wi_114 · hileci var,Player_4,1,0.616
+de_mirage · wi_114 · hileci var,Player_4,2,0.378
+de_mirage · wi_114 · hileci var,Player_4,3,0.362
+de_mirage · wi_114 · hileci var,Player_4,4,0.259
+de_mirage · wi_114 · hileci var,Player_4,5,0.283
+de_mirage · wi_114 · hileci var,Player_4,6,0.143
+de_mirage · wi_114 · hileci var,Player_4,7,0.756
+de_mirage · wi_114 · hileci var,Player_4,8,0.213
+de_mirage · wi_114 · hileci var,Player_4,9,0.323
+de_mirage · wi_114 · hileci var,Player_4,10,0.142
+de_mirage · wi_114 · hileci var,Player_4,11,0.384
+de_mirage · wi_114 · hileci var,Player_7,1,0.478
+de_mirage · wi_114 · hileci var,Player_7,2,0.207
+de_mirage · wi_114 · hileci var,Player_7,3,0.366
+de_mirage · wi_114 · hileci var,Player_7,4,0.189
+de_mirage · wi_114 · hileci var,Player_7,5,0.282
+de_mirage · wi_114 · hileci var,Player_7,6,0.273
+de_mirage · wi_114 · hileci var,Player_7,7,0.371
+de_mirage · wi_114 · hileci var,Player_7,8,0.499
+de_mirage · wi_114 · hileci var,Player_7,9,0.267
+de_mirage · wi_114 · hileci var,Player_7,10,0.296
+de_mirage · wi_114 · hileci var,Player_7,11,0.37
+de_mirage · wi_114 · hileci var,Player_9,1,0.159
+de_mirage · wi_114 · hileci var,Player_9,2,0.119
+de_mirage · wi_114 · hileci var,Player_9,3,0.341
+de_mirage · wi_114 · hileci var,Player_9,4,0.51
+de_mirage · wi_114 · hileci var,Player_9,5,0.28
+de_mirage · wi_114 · hileci var,Player_9,6,0.218
+de_mirage · wi_114 · hileci var,Player_9,7,0.296
+de_mirage · wi_114 · hileci var,Player_9,8,0.127
+de_mirage · wi_114 · hileci var,Player_9,9,0.274
+de_mirage · wi_114 · hileci var,Player_9,10,0.3
+de_mirage · wi_114 · hileci var,Player_9,11,0.427
+de_mirage · wi_114 · hileci var,Player_6,1,0.171
+de_mirage · wi_114 · hileci var,Player_6,2,0.267
+de_mirage · wi_114 · hileci var,Player_6,3,0.21
+de_mirage · wi_114 · hileci var,Player_6,4,0.249
+de_mirage · wi_114 · hileci var,Player_6,5,0.25
+de_mirage · wi_114 · hileci var,Player_6,6,0.239
+de_mirage · wi_114 · hileci var,Player_6,7,0.403
+de_mirage · wi_114 · hileci var,Player_6,8,0.164
+de_mirage · wi_114 · hileci var,Player_6,9,0.27
+de_mirage · wi_114 · hileci var,Player_6,10,0.203
+de_mirage · wi_114 · hileci var,Player_6,11,0.199
+de_mirage · wi_115 · hileci var,Player_1,1,0.826
+de_mirage · wi_115 · hileci var,Player_1,2,0.912
+de_mirage · wi_115 · hileci var,Player_1,3,0.666
+de_mirage · wi_115 · hileci var,Player_1,4,0.825
+de_mirage · wi_115 · hileci var,Player_1,5,0.46
+de_mirage · wi_115 · hileci var,Player_1,6,0.738
+de_mirage · wi_115 · hileci var,Player_1,7,0.697
+de_mirage · wi_115 · hileci var,Player_1,8,0.828
+de_mirage · wi_115 · hileci var,Player_1,9,0.919
+de_mirage · wi_115 · hileci var,Player_1,10,0.927
+de_mirage · wi_115 · hileci var,Player_1,11,0.872
+de_mirage · wi_115 · hileci var,Player_1,12,0.903
+de_mirage · wi_115 · hileci var,Player_1,13,0.775
+de_mirage · wi_115 · hileci var,Player_1,14,0.722
+de_mirage · wi_115 · hileci var,Player_1,15,0.87
+de_mirage · wi_115 · hileci var,Player_1,16,0.848
+de_mirage · wi_115 · hileci var,Player_8,1,0.892
+de_mirage · wi_115 · hileci var,Player_8,2,0.448
+de_mirage · wi_115 · hileci var,Player_8,3,0.873
+de_mirage · wi_115 · hileci var,Player_8,4,0.375
+de_mirage · wi_115 · hileci var,Player_8,5,0.869
+de_mirage · wi_115 · hileci var,Player_8,6,0.375
+de_mirage · wi_115 · hileci var,Player_8,7,0.848
+de_mirage · wi_115 · hileci var,Player_8,8,0.889
+de_mirage · wi_115 · hileci var,Player_8,9,0.916
+de_mirage · wi_115 · hileci var,Player_8,10,0.862
+de_mirage · wi_115 · hileci var,Player_8,11,0.791
+de_mirage · wi_115 · hileci var,Player_8,12,0.859
+de_mirage · wi_115 · hileci var,Player_8,13,0.896
+de_mirage · wi_115 · hileci var,Player_8,14,0.902
+de_mirage · wi_115 · hileci var,Player_8,15,0.815
+de_mirage · wi_115 · hileci var,Player_8,16,0.754
+de_mirage · wi_115 · hileci var,Player_10,1,0.811
+de_mirage · wi_115 · hileci var,Player_10,2,0.518
+de_mirage · wi_115 · hileci var,Player_10,3,0.854
+de_mirage · wi_115 · hileci var,Player_10,4,0.861
+de_mirage · wi_115 · hileci var,Player_10,5,0.846
+de_mirage · wi_115 · hileci var,Player_10,6,0.873
+de_mirage · wi_115 · hileci var,Player_10,7,0.882
+de_mirage · wi_115 · hileci var,Player_10,8,0.907
+de_mirage · wi_115 · hileci var,Player_10,9,0.624
+de_mirage · wi_115 · hileci var,Player_10,10,0.714
+de_mirage · wi_115 · hileci var,Player_10,11,0.6
+de_mirage · wi_115 · hileci var,Player_10,12,0.808
+de_mirage · wi_115 · hileci var,Player_10,13,0.884
+de_mirage · wi_115 · hileci var,Player_10,14,0.773
+de_mirage · wi_115 · hileci var,Player_10,15,0.524
+de_mirage · wi_115 · hileci var,Player_10,16,0.723
+de_mirage · wi_115 · hileci var,Player_7,1,0.883
+de_mirage · wi_115 · hileci var,Player_7,2,0.748
+de_mirage · wi_115 · hileci var,Player_7,3,0.864
+de_mirage · wi_115 · hileci var,Player_7,4,0.725
+de_mirage · wi_115 · hileci var,Player_7,5,0.892
+de_mirage · wi_115 · hileci var,Player_7,6,0.349
+de_mirage · wi_115 · hileci var,Player_7,7,0.757
+de_mirage · wi_115 · hileci var,Player_7,8,0.691
+de_mirage · wi_115 · hileci var,Player_7,9,0.539
+de_mirage · wi_115 · hileci var,Player_7,10,0.76
+de_mirage · wi_115 · hileci var,Player_7,11,0.619
+de_mirage · wi_115 · hileci var,Player_7,12,0.639
+de_mirage · wi_115 · hileci var,Player_7,13,0.806
+de_mirage · wi_115 · hileci var,Player_7,14,0.591
+de_mirage · wi_115 · hileci var,Player_7,15,0.222
+de_mirage · wi_115 · hileci var,Player_7,16,0.749
+de_mirage · wi_115 · hileci var,Player_6,1,0.705
+de_mirage · wi_115 · hileci var,Player_6,2,0.718
+de_mirage · wi_115 · hileci var,Player_6,3,0.862
+de_mirage · wi_115 · hileci var,Player_6,4,0.733
+de_mirage · wi_115 · hileci var,Player_6,5,0.912
+de_mirage · wi_115 · hileci var,Player_6,6,0.372
+de_mirage · wi_115 · hileci var,Player_6,7,0.396
+de_mirage · wi_115 · hileci var,Player_6,8,0.211
+de_mirage · wi_115 · hileci var,Player_6,9,0.283
+de_mirage · wi_115 · hileci var,Player_6,10,0.269
+de_mirage · wi_115 · hileci var,Player_6,11,0.851
+de_mirage · wi_115 · hileci var,Player_6,12,0.319
+de_mirage · wi_115 · hileci var,Player_6,13,0.645
+de_mirage · wi_115 · hileci var,Player_6,14,0.731
+de_mirage · wi_115 · hileci var,Player_6,15,0.87
+de_mirage · wi_115 · hileci var,Player_6,16,0.601
+de_mirage · wi_115 · hileci var,Player_3,1,0.609
+de_mirage · wi_115 · hileci var,Player_3,2,0.552
+de_mirage · wi_115 · hileci var,Player_3,3,0.239
+de_mirage · wi_115 · hileci var,Player_3,4,0.166
+de_mirage · wi_115 · hileci var,Player_3,5,0.512
+de_mirage · wi_115 · hileci var,Player_3,6,0.56
+de_mirage · wi_115 · hileci var,Player_3,7,0.563
+de_mirage · wi_115 · hileci var,Player_3,8,0.566
+de_mirage · wi_115 · hileci var,Player_3,9,0.732
+de_mirage · wi_115 · hileci var,Player_3,10,0.624
+de_mirage · wi_115 · hileci var,Player_3,11,0.606
+de_mirage · wi_115 · hileci var,Player_3,12,0.454
+de_mirage · wi_115 · hileci var,Player_3,13,0.236
+de_mirage · wi_115 · hileci var,Player_3,14,0.216
+de_mirage · wi_115 · hileci var,Player_3,15,0.374
+de_mirage · wi_115 · hileci var,Player_3,16,0.253
+de_mirage · wi_115 · hileci var,Player_4,1,0.32
+de_mirage · wi_115 · hileci var,Player_4,2,0.441
+de_mirage · wi_115 · hileci var,Player_4,3,0.296
+de_mirage · wi_115 · hileci var,Player_4,4,0.447
+de_mirage · wi_115 · hileci var,Player_4,5,0.249
+de_mirage · wi_115 · hileci var,Player_4,6,0.747
+de_mirage · wi_115 · hileci var,Player_4,7,0.282
+de_mirage · wi_115 · hileci var,Player_4,8,0.123
+de_mirage · wi_115 · hileci var,Player_4,9,0.383
+de_mirage · wi_115 · hileci var,Player_4,10,0.564
+de_mirage · wi_115 · hileci var,Player_4,11,0.687
+de_mirage · wi_115 · hileci var,Player_4,12,0.315
+de_mirage · wi_115 · hileci var,Player_4,13,0.384
+de_mirage · wi_115 · hileci var,Player_4,14,0.571
+de_mirage · wi_115 · hileci var,Player_4,15,0.615
+de_mirage · wi_115 · hileci var,Player_4,16,0.459
+de_mirage · wi_115 · hileci var,Player_5,1,0.58
+de_mirage · wi_115 · hileci var,Player_5,2,0.695
+de_mirage · wi_115 · hileci var,Player_5,3,0.275
+de_mirage · wi_115 · hileci var,Player_5,4,0.226
+de_mirage · wi_115 · hileci var,Player_5,5,0.196
+de_mirage · wi_115 · hileci var,Player_5,6,0.406
+de_mirage · wi_115 · hileci var,Player_5,7,0.552
+de_mirage · wi_115 · hileci var,Player_5,8,0.213
+de_mirage · wi_115 · hileci var,Player_5,9,0.286
+de_mirage · wi_115 · hileci var,Player_5,10,0.271
+de_mirage · wi_115 · hileci var,Player_5,11,0.221
+de_mirage · wi_115 · hileci var,Player_5,12,0.475
+de_mirage · wi_115 · hileci var,Player_5,13,0.326
+de_mirage · wi_115 · hileci var,Player_5,14,0.231
+de_mirage · wi_115 · hileci var,Player_5,15,0.175
+de_mirage · wi_115 · hileci var,Player_5,16,0.357
+de_mirage · wi_115 · hileci var,Player_9,1,0.229
+de_mirage · wi_115 · hileci var,Player_9,2,0.339
+de_mirage · wi_115 · hileci var,Player_9,3,0.386
+de_mirage · wi_115 · hileci var,Player_9,4,0.177
+de_mirage · wi_115 · hileci var,Player_9,5,0.381
+de_mirage · wi_115 · hileci var,Player_9,6,0.146
+de_mirage · wi_115 · hileci var,Player_9,7,0.71
+de_mirage · wi_115 · hileci var,Player_9,8,0.325
+de_mirage · wi_115 · hileci var,Player_9,9,0.217
+de_mirage · wi_115 · hileci var,Player_9,10,0.503
+de_mirage · wi_115 · hileci var,Player_9,11,0.267
+de_mirage · wi_115 · hileci var,Player_9,12,0.17
+de_mirage · wi_115 · hileci var,Player_9,13,0.434
+de_mirage · wi_115 · hileci var,Player_9,14,0.324
+de_mirage · wi_115 · hileci var,Player_9,15,0.173
+de_mirage · wi_115 · hileci var,Player_9,16,0.137
+de_mirage · wi_115 · hileci var,Player_2,1,0.244
+de_mirage · wi_115 · hileci var,Player_2,2,0.164
+de_mirage · wi_115 · hileci var,Player_2,3,0.19
+de_mirage · wi_115 · hileci var,Player_2,4,0.191
+de_mirage · wi_115 · hileci var,Player_2,5,0.211
+de_mirage · wi_115 · hileci var,Player_2,6,0.233
+de_mirage · wi_115 · hileci var,Player_2,7,0.262
+de_mirage · wi_115 · hileci var,Player_2,8,0.366
+de_mirage · wi_115 · hileci var,Player_2,9,0.346
+de_mirage · wi_115 · hileci var,Player_2,10,0.117
+de_mirage · wi_115 · hileci var,Player_2,11,0.235
+de_mirage · wi_115 · hileci var,Player_2,12,0.306
+de_mirage · wi_115 · hileci var,Player_2,13,0.233
+de_mirage · wi_115 · hileci var,Player_2,14,0.218
+de_mirage · wi_115 · hileci var,Player_2,15,0.225
+de_mirage · wi_115 · hileci var,Player_2,16,0.504
+de_vertigo · wi_121 · hileci var,Player_10,1,0.305
+de_vertigo · wi_121 · hileci var,Player_10,2,0.854
+de_vertigo · wi_121 · hileci var,Player_10,3,0.89
+de_vertigo · wi_121 · hileci var,Player_10,4,0.86
+de_vertigo · wi_121 · hileci var,Player_10,5,0.846
+de_vertigo · wi_121 · hileci var,Player_10,6,0.906
+de_vertigo · wi_121 · hileci var,Player_10,7,0.846
+de_vertigo · wi_121 · hileci var,Player_10,8,0.789
+de_vertigo · wi_121 · hileci var,Player_10,9,0.879
+de_vertigo · wi_121 · hileci var,Player_10,10,0.757
+de_vertigo · wi_121 · hileci var,Player_10,11,0.903
+de_vertigo · wi_121 · hileci var,Player_10,12,0.917
+de_vertigo · wi_121 · hileci var,Player_10,13,0.787
+de_vertigo · wi_121 · hileci var,Player_9,1,0.846
+de_vertigo · wi_121 · hileci var,Player_9,2,0.851
+de_vertigo · wi_121 · hileci var,Player_9,3,0.819
+de_vertigo · wi_121 · hileci var,Player_9,4,0.853
+de_vertigo · wi_121 · hileci var,Player_9,5,0.674
+de_vertigo · wi_121 · hileci var,Player_9,6,0.77
+de_vertigo · wi_121 · hileci var,Player_9,7,0.868
+de_vertigo · wi_121 · hileci var,Player_9,8,0.702
+de_vertigo · wi_121 · hileci var,Player_9,9,0.615
+de_vertigo · wi_121 · hileci var,Player_9,10,0.758
+de_vertigo · wi_121 · hileci var,Player_9,11,0.676
+de_vertigo · wi_121 · hileci var,Player_9,12,0.869
+de_vertigo · wi_121 · hileci var,Player_9,13,0.681
+de_vertigo · wi_121 · hileci var,Player_7,1,0.667
+de_vertigo · wi_121 · hileci var,Player_7,2,0.373
+de_vertigo · wi_121 · hileci var,Player_7,3,0.765
+de_vertigo · wi_121 · hileci var,Player_7,4,0.31
+de_vertigo · wi_121 · hileci var,Player_7,5,0.51
+de_vertigo · wi_121 · hileci var,Player_7,6,0.503
+de_vertigo · wi_121 · hileci var,Player_7,7,0.588
+de_vertigo · wi_121 · hileci var,Player_7,8,0.804
+de_vertigo · wi_121 · hileci var,Player_7,9,0.864
+de_vertigo · wi_121 · hileci var,Player_7,10,0.919
+de_vertigo · wi_121 · hileci var,Player_7,11,0.893
+de_vertigo · wi_121 · hileci var,Player_7,12,0.624
+de_vertigo · wi_121 · hileci var,Player_7,13,0.905
+de_vertigo · wi_121 · hileci var,Player_8,1,0.675
+de_vertigo · wi_121 · hileci var,Player_8,2,0.554
+de_vertigo · wi_121 · hileci var,Player_8,3,0.665
+de_vertigo · wi_121 · hileci var,Player_8,4,0.347
+de_vertigo · wi_121 · hileci var,Player_8,5,0.284
+de_vertigo · wi_121 · hileci var,Player_8,6,0.516
+de_vertigo · wi_121 · hileci var,Player_8,7,0.851
+de_vertigo · wi_121 · hileci var,Player_8,8,0.232
+de_vertigo · wi_121 · hileci var,Player_8,9,0.685
+de_vertigo · wi_121 · hileci var,Player_8,10,0.329
+de_vertigo · wi_121 · hileci var,Player_8,11,0.695
+de_vertigo · wi_121 · hileci var,Player_8,12,0.572
+de_vertigo · wi_121 · hileci var,Player_8,13,0.765
+de_vertigo · wi_121 · hileci var,Player_3,1,0.129
+de_vertigo · wi_121 · hileci var,Player_3,2,0.758
+de_vertigo · wi_121 · hileci var,Player_3,3,0.334
+de_vertigo · wi_121 · hileci var,Player_3,4,0.771
+de_vertigo · wi_121 · hileci var,Player_3,5,0.267
+de_vertigo · wi_121 · hileci var,Player_3,6,0.245
+de_vertigo · wi_121 · hileci var,Player_3,7,0.605
+de_vertigo · wi_121 · hileci var,Player_3,8,0.707
+de_vertigo · wi_121 · hileci var,Player_3,9,0.65
+de_vertigo · wi_121 · hileci var,Player_3,10,0.302
+de_vertigo · wi_121 · hileci var,Player_3,11,0.402
+de_vertigo · wi_121 · hileci var,Player_3,12,0.926
+de_vertigo · wi_121 · hileci var,Player_3,13,0.35
+de_vertigo · wi_121 · hileci var,Player_6,1,0.342
+de_vertigo · wi_121 · hileci var,Player_6,2,0.302
+de_vertigo · wi_121 · hileci var,Player_6,3,0.695
+de_vertigo · wi_121 · hileci var,Player_6,4,0.112
+de_vertigo · wi_121 · hileci var,Player_6,5,0.111
+de_vertigo · wi_121 · hileci var,Player_6,6,0.442
+de_vertigo · wi_121 · hileci var,Player_6,7,0.568
+de_vertigo · wi_121 · hileci var,Player_6,8,0.248
+de_vertigo · wi_121 · hileci var,Player_6,9,0.596
+de_vertigo · wi_121 · hileci var,Player_6,10,0.473
+de_vertigo · wi_121 · hileci var,Player_6,11,0.405
+de_vertigo · wi_121 · hileci var,Player_6,12,0.386
+de_vertigo · wi_121 · hileci var,Player_6,13,0.566
+de_vertigo · wi_121 · hileci var,Player_4,1,0.434
+de_vertigo · wi_121 · hileci var,Player_4,2,0.644
+de_vertigo · wi_121 · hileci var,Player_4,3,0.181
+de_vertigo · wi_121 · hileci var,Player_4,4,0.333
+de_vertigo · wi_121 · hileci var,Player_4,5,0.2
+de_vertigo · wi_121 · hileci var,Player_4,6,0.313
+de_vertigo · wi_121 · hileci var,Player_4,7,0.227
+de_vertigo · wi_121 · hileci var,Player_4,8,0.637
+de_vertigo · wi_121 · hileci var,Player_4,9,0.258
+de_vertigo · wi_121 · hileci var,Player_4,10,0.689
+de_vertigo · wi_121 · hileci var,Player_4,11,0.328
+de_vertigo · wi_121 · hileci var,Player_4,12,0.196
+de_vertigo · wi_121 · hileci var,Player_4,13,0.207
+de_vertigo · wi_121 · hileci var,Player_5,1,0.286
+de_vertigo · wi_121 · hileci var,Player_5,2,0.3
+de_vertigo · wi_121 · hileci var,Player_5,3,0.51
+de_vertigo · wi_121 · hileci var,Player_5,4,0.21
+de_vertigo · wi_121 · hileci var,Player_5,5,0.161
+de_vertigo · wi_121 · hileci var,Player_5,6,0.331
+de_vertigo · wi_121 · hileci var,Player_5,7,0.296
+de_vertigo · wi_121 · hileci var,Player_5,8,0.39
+de_vertigo · wi_121 · hileci var,Player_5,9,0.229
+de_vertigo · wi_121 · hileci var,Player_5,10,0.454
+de_vertigo · wi_121 · hileci var,Player_5,11,0.247
+de_vertigo · wi_121 · hileci var,Player_5,12,0.242
+de_vertigo · wi_121 · hileci var,Player_5,13,0.663
+de_vertigo · wi_121 · hileci var,Player_1,1,0.237
+de_vertigo · wi_121 · hileci var,Player_1,2,0.228
+de_vertigo · wi_121 · hileci var,Player_1,3,0.186
+de_vertigo · wi_121 · hileci var,Player_1,4,0.216
+de_vertigo · wi_121 · hileci var,Player_1,5,0.438
+de_vertigo · wi_121 · hileci var,Player_1,6,0.598
+de_vertigo · wi_121 · hileci var,Player_1,7,0.248
+de_vertigo · wi_121 · hileci var,Player_1,8,0.069
+de_vertigo · wi_121 · hileci var,Player_1,9,0.423
+de_vertigo · wi_121 · hileci var,Player_1,10,0.229
+de_vertigo · wi_121 · hileci var,Player_1,11,0.249
+de_vertigo · wi_121 · hileci var,Player_1,12,0.123
+de_vertigo · wi_121 · hileci var,Player_1,13,0.212
+de_vertigo · wi_121 · hileci var,Player_2,1,0.116
+de_vertigo · wi_121 · hileci var,Player_2,2,0.156
+de_vertigo · wi_121 · hileci var,Player_2,3,0.174
+de_vertigo · wi_121 · hileci var,Player_2,4,0.324
+de_vertigo · wi_121 · hileci var,Player_2,5,0.03
+de_vertigo · wi_121 · hileci var,Player_2,6,0.14
+de_vertigo · wi_121 · hileci var,Player_2,7,0.308
+de_vertigo · wi_121 · hileci var,Player_2,8,0.246
+de_vertigo · wi_121 · hileci var,Player_2,9,0.386
+de_vertigo · wi_121 · hileci var,Player_2,10,0.299
+de_vertigo · wi_121 · hileci var,Player_2,11,0.403
+de_vertigo · wi_121 · hileci var,Player_2,12,0.293
+de_vertigo · wi_121 · hileci var,Player_2,13,0.4
+de_ancient · wi_133 · hileci var,Player_9,1,0.5
+de_ancient · wi_133 · hileci var,Player_9,2,0.65
+de_ancient · wi_133 · hileci var,Player_9,3,0.745
+de_ancient · wi_133 · hileci var,Player_9,4,0.245
+de_ancient · wi_133 · hileci var,Player_9,5,0.216
+de_ancient · wi_133 · hileci var,Player_9,6,0.726
+de_ancient · wi_133 · hileci var,Player_9,7,0.708
+de_ancient · wi_133 · hileci var,Player_9,8,0.4
+de_ancient · wi_133 · hileci var,Player_9,9,0.705
+de_ancient · wi_133 · hileci var,Player_9,10,0.475
+de_ancient · wi_133 · hileci var,Player_9,11,0.775
+de_ancient · wi_133 · hileci var,Player_9,12,0.694
+de_ancient · wi_133 · hileci var,Player_9,13,0.695
+de_ancient · wi_133 · hileci var,Player_8,1,0.59
+de_ancient · wi_133 · hileci var,Player_8,2,0.37
+de_ancient · wi_133 · hileci var,Player_8,3,0.757
+de_ancient · wi_133 · hileci var,Player_8,4,0.737
+de_ancient · wi_133 · hileci var,Player_8,5,0.147
+de_ancient · wi_133 · hileci var,Player_8,6,0.443
+de_ancient · wi_133 · hileci var,Player_8,7,0.335
+de_ancient · wi_133 · hileci var,Player_8,8,0.622
+de_ancient · wi_133 · hileci var,Player_8,9,0.705
+de_ancient · wi_133 · hileci var,Player_8,10,0.818
+de_ancient · wi_133 · hileci var,Player_8,11,0.425
+de_ancient · wi_133 · hileci var,Player_8,12,0.654
+de_ancient · wi_133 · hileci var,Player_8,13,0.604
+de_ancient · wi_133 · hileci var,Player_10,1,0.408
+de_ancient · wi_133 · hileci var,Player_10,2,0.234
+de_ancient · wi_133 · hileci var,Player_10,3,0.368
+de_ancient · wi_133 · hileci var,Player_10,4,0.317
+de_ancient · wi_133 · hileci var,Player_10,5,0.327
+de_ancient · wi_133 · hileci var,Player_10,6,0.698
+de_ancient · wi_133 · hileci var,Player_10,7,0.474
+de_ancient · wi_133 · hileci var,Player_10,8,0.556
+de_ancient · wi_133 · hileci var,Player_10,9,0.512
+de_ancient · wi_133 · hileci var,Player_10,10,0.352
+de_ancient · wi_133 · hileci var,Player_10,11,0.476
+de_ancient · wi_133 · hileci var,Player_10,12,0.291
+de_ancient · wi_133 · hileci var,Player_10,13,0.785
+de_ancient · wi_133 · hileci var,Player_6,1,0.155
+de_ancient · wi_133 · hileci var,Player_6,2,0.127
+de_ancient · wi_133 · hileci var,Player_6,3,0.701
+de_ancient · wi_133 · hileci var,Player_6,4,0.261
+de_ancient · wi_133 · hileci var,Player_6,5,0.629
+de_ancient · wi_133 · hileci var,Player_6,6,0.37
+de_ancient · wi_133 · hileci var,Player_6,7,0.505
+de_ancient · wi_133 · hileci var,Player_6,8,0.584
+de_ancient · wi_133 · hileci var,Player_6,9,0.695
+de_ancient · wi_133 · hileci var,Player_6,10,0.115
+de_ancient · wi_133 · hileci var,Player_6,11,0.104
+de_ancient · wi_133 · hileci var,Player_6,12,0.305
+de_ancient · wi_133 · hileci var,Player_6,13,0.726
+de_ancient · wi_133 · hileci var,Player_1,1,0.188
+de_ancient · wi_133 · hileci var,Player_1,2,0.348
+de_ancient · wi_133 · hileci var,Player_1,3,0.66
+de_ancient · wi_133 · hileci var,Player_1,4,0.463
+de_ancient · wi_133 · hileci var,Player_1,5,0.094
+de_ancient · wi_133 · hileci var,Player_1,6,0.214
+de_ancient · wi_133 · hileci var,Player_1,7,0.137
+de_ancient · wi_133 · hileci var,Player_1,8,0.167
+de_ancient · wi_133 · hileci var,Player_1,9,0.235
+de_ancient · wi_133 · hileci var,Player_1,10,0.259
+de_ancient · wi_133 · hileci var,Player_1,11,0.332
+de_ancient · wi_133 · hileci var,Player_1,12,0.4
+de_ancient · wi_133 · hileci var,Player_1,13,0.417
+de_ancient · wi_133 · hileci var,Player_3,1,0.4
+de_ancient · wi_133 · hileci var,Player_3,2,0.316
+de_ancient · wi_133 · hileci var,Player_3,3,0.434
+de_ancient · wi_133 · hileci var,Player_3,4,0.294
+de_ancient · wi_133 · hileci var,Player_3,5,0.19
+de_ancient · wi_133 · hileci var,Player_3,6,0.07
+de_ancient · wi_133 · hileci var,Player_3,7,0.204
+de_ancient · wi_133 · hileci var,Player_3,8,0.321
+de_ancient · wi_133 · hileci var,Player_3,9,0.182
+de_ancient · wi_133 · hileci var,Player_3,10,0.097
+de_ancient · wi_133 · hileci var,Player_3,11,0.328
+de_ancient · wi_133 · hileci var,Player_3,12,0.396
+de_ancient · wi_133 · hileci var,Player_3,13,0.287
+de_ancient · wi_133 · hileci var,Player_5,1,0.141
+de_ancient · wi_133 · hileci var,Player_5,2,0.232
+de_ancient · wi_133 · hileci var,Player_5,3,0.133
+de_ancient · wi_133 · hileci var,Player_5,4,0.453
+de_ancient · wi_133 · hileci var,Player_5,5,0.12
+de_ancient · wi_133 · hileci var,Player_5,6,0.193
+de_ancient · wi_133 · hileci var,Player_5,7,0.316
+de_ancient · wi_133 · hileci var,Player_5,8,0.07
+de_ancient · wi_133 · hileci var,Player_5,9,0.623
+de_ancient · wi_133 · hileci var,Player_5,10,0.207
+de_ancient · wi_133 · hileci var,Player_5,11,0.06
+de_ancient · wi_133 · hileci var,Player_5,12,0.485
+de_ancient · wi_133 · hileci var,Player_5,13,0.389
+de_ancient · wi_133 · hileci var,Player_7,1,0.143
+de_ancient · wi_133 · hileci var,Player_7,2,0.175
+de_ancient · wi_133 · hileci var,Player_7,3,0.319
+de_ancient · wi_133 · hileci var,Player_7,4,0.077
+de_ancient · wi_133 · hileci var,Player_7,5,0.37
+de_ancient · wi_133 · hileci var,Player_7,6,0.281
+de_ancient · wi_133 · hileci var,Player_7,7,0.274
+de_ancient · wi_133 · hileci var,Player_7,8,0.098
+de_ancient · wi_133 · hileci var,Player_7,9,0.442
+de_ancient · wi_133 · hileci var,Player_7,10,0.148
+de_ancient · wi_133 · hileci var,Player_7,11,0.215
+de_ancient · wi_133 · hileci var,Player_7,12,0.492
+de_ancient · wi_133 · hileci var,Player_7,13,0.279
+de_ancient · wi_133 · hileci var,Player_4,1,0.203
+de_ancient · wi_133 · hileci var,Player_4,2,0.282
+de_ancient · wi_133 · hileci var,Player_4,3,0.333
+de_ancient · wi_133 · hileci var,Player_4,4,0.248
+de_ancient · wi_133 · hileci var,Player_4,5,0.14
+de_ancient · wi_133 · hileci var,Player_4,6,0.076
+de_ancient · wi_133 · hileci var,Player_4,7,0.042
+de_ancient · wi_133 · hileci var,Player_4,8,0.17
+de_ancient · wi_133 · hileci var,Player_4,9,0.197
+de_ancient · wi_133 · hileci var,Player_4,10,0.156
+de_ancient · wi_133 · hileci var,Player_4,11,0.32
+de_ancient · wi_133 · hileci var,Player_4,12,0.204
+de_ancient · wi_133 · hileci var,Player_4,13,0.203
+de_ancient · wi_133 · hileci var,Player_2,1,0.213
+de_ancient · wi_133 · hileci var,Player_2,2,0.219
+de_ancient · wi_133 · hileci var,Player_2,3,0.257
+de_ancient · wi_133 · hileci var,Player_2,4,0.221
+de_ancient · wi_133 · hileci var,Player_2,5,0.075
+de_ancient · wi_133 · hileci var,Player_2,6,0.041
+de_ancient · wi_133 · hileci var,Player_2,7,0.052
+de_ancient · wi_133 · hileci var,Player_2,8,0.067
+de_ancient · wi_133 · hileci var,Player_2,9,0.252
+de_ancient · wi_133 · hileci var,Player_2,10,0.135
+de_ancient · wi_133 · hileci var,Player_2,11,0.257
+de_ancient · wi_133 · hileci var,Player_2,12,0.03
+de_ancient · wi_133 · hileci var,Player_2,13,0.315
+de_dust2 · wi_139 · hileci var,Player_1,1,0.773
+de_dust2 · wi_139 · hileci var,Player_1,2,0.887
+de_dust2 · wi_139 · hileci var,Player_1,3,0.917
+de_dust2 · wi_139 · hileci var,Player_1,4,0.546
+de_dust2 · wi_139 · hileci var,Player_1,5,0.629
+de_dust2 · wi_139 · hileci var,Player_1,6,0.546
+de_dust2 · wi_139 · hileci var,Player_1,7,0.786
+de_dust2 · wi_139 · hileci var,Player_3,1,0.91
+de_dust2 · wi_139 · hileci var,Player_3,2,0.422
+de_dust2 · wi_139 · hileci var,Player_3,3,0.695
+de_dust2 · wi_139 · hileci var,Player_3,4,0.695
+de_dust2 · wi_139 · hileci var,Player_3,5,0.695
+de_dust2 · wi_139 · hileci var,Player_3,6,0.695
+de_dust2 · wi_139 · hileci var,Player_3,7,0.695
+de_dust2 · wi_139 · hileci var,Player_2,1,0.797
+de_dust2 · wi_139 · hileci var,Player_2,2,0.568
+de_dust2 · wi_139 · hileci var,Player_2,3,0.517
+de_dust2 · wi_139 · hileci var,Player_2,4,0.695
+de_dust2 · wi_139 · hileci var,Player_2,5,0.695
+de_dust2 · wi_139 · hileci var,Player_2,6,0.695
+de_dust2 · wi_139 · hileci var,Player_2,7,0.511
+de_dust2 · wi_139 · hileci var,Player_4,1,0.67
+de_dust2 · wi_139 · hileci var,Player_4,2,0.564
+de_dust2 · wi_139 · hileci var,Player_4,3,0.459
+de_dust2 · wi_139 · hileci var,Player_4,4,0.416
+de_dust2 · wi_139 · hileci var,Player_4,5,0.699
+de_dust2 · wi_139 · hileci var,Player_4,6,0.815
+de_dust2 · wi_139 · hileci var,Player_4,7,0.427
+de_dust2 · wi_139 · hileci var,Player_8,1,0.509
+de_dust2 · wi_139 · hileci var,Player_8,2,0.607
+de_dust2 · wi_139 · hileci var,Player_8,3,0.293
+de_dust2 · wi_139 · hileci var,Player_8,4,0.398
+de_dust2 · wi_139 · hileci var,Player_8,5,0.194
+de_dust2 · wi_139 · hileci var,Player_8,6,0.374
+de_dust2 · wi_139 · hileci var,Player_8,7,0.473
+de_dust2 · wi_139 · hileci var,Player_6,1,0.151
+de_dust2 · wi_139 · hileci var,Player_6,2,0.453
+de_dust2 · wi_139 · hileci var,Player_6,3,0.554
+de_dust2 · wi_139 · hileci var,Player_6,4,0.428
+de_dust2 · wi_139 · hileci var,Player_6,5,0.576
+de_dust2 · wi_139 · hileci var,Player_6,6,0.21
+de_dust2 · wi_139 · hileci var,Player_6,7,0.284
+de_dust2 · wi_139 · hileci var,Player_5,1,0.118
+de_dust2 · wi_139 · hileci var,Player_5,2,0.235
+de_dust2 · wi_139 · hileci var,Player_5,3,0.163
+de_dust2 · wi_139 · hileci var,Player_5,4,0.607
+de_dust2 · wi_139 · hileci var,Player_5,5,0.4
+de_dust2 · wi_139 · hileci var,Player_5,6,0.784
+de_dust2 · wi_139 · hileci var,Player_5,7,0.284
+de_dust2 · wi_139 · hileci var,Player_7,1,0.422
+de_dust2 · wi_139 · hileci var,Player_7,2,0.453
+de_dust2 · wi_139 · hileci var,Player_7,3,0.261
+de_dust2 · wi_139 · hileci var,Player_7,4,0.36
+de_dust2 · wi_139 · hileci var,Player_7,5,0.318
+de_dust2 · wi_139 · hileci var,Player_7,6,0.353
+de_dust2 · wi_139 · hileci var,Player_7,7,0.144
+de_dust2 · wi_139 · hileci var,Player_10,1,0.12
+de_dust2 · wi_139 · hileci var,Player_10,2,0.435
+de_dust2 · wi_139 · hileci var,Player_10,3,0.264
+de_dust2 · wi_139 · hileci var,Player_10,4,0.471
+de_dust2 · wi_139 · hileci var,Player_10,5,0.238
+de_dust2 · wi_139 · hileci var,Player_10,6,0.487
+de_dust2 · wi_139 · hileci var,Player_10,7,0.211
+de_dust2 · wi_139 · hileci var,Player_9,1,0.081
+de_dust2 · wi_139 · hileci var,Player_9,2,0.38
+de_dust2 · wi_139 · hileci var,Player_9,3,0.321
+de_dust2 · wi_139 · hileci var,Player_9,4,0.413
+de_dust2 · wi_139 · hileci var,Player_9,5,0.297
+de_dust2 · wi_139 · hileci var,Player_9,6,0.306
+de_dust2 · wi_139 · hileci var,Player_9,7,0.299
+de_dust2 · wi_15 · hileci var,Player_3,1,0.855
+de_dust2 · wi_15 · hileci var,Player_3,2,0.898
+de_dust2 · wi_15 · hileci var,Player_3,3,0.795
+de_dust2 · wi_15 · hileci var,Player_3,4,0.821
+de_dust2 · wi_15 · hileci var,Player_3,5,0.913
+de_dust2 · wi_15 · hileci var,Player_3,6,0.812
+de_dust2 · wi_15 · hileci var,Player_3,7,0.92
+de_dust2 · wi_15 · hileci var,Player_3,8,0.788
+de_dust2 · wi_15 · hileci var,Player_3,9,0.86
+de_dust2 · wi_15 · hileci var,Player_3,10,0.849
+de_dust2 · wi_15 · hileci var,Player_3,11,0.923
+de_dust2 · wi_15 · hileci var,Player_3,12,0.893
+de_dust2 · wi_15 · hileci var,Player_3,13,0.529
+de_dust2 · wi_15 · hileci var,Player_3,14,0.906
+de_dust2 · wi_15 · hileci var,Player_5,1,0.86
+de_dust2 · wi_15 · hileci var,Player_5,2,0.867
+de_dust2 · wi_15 · hileci var,Player_5,3,0.873
+de_dust2 · wi_15 · hileci var,Player_5,4,0.884
+de_dust2 · wi_15 · hileci var,Player_5,5,0.547
+de_dust2 · wi_15 · hileci var,Player_5,6,0.881
+de_dust2 · wi_15 · hileci var,Player_5,7,0.869
+de_dust2 · wi_15 · hileci var,Player_5,8,0.871
+de_dust2 · wi_15 · hileci var,Player_5,9,0.861
+de_dust2 · wi_15 · hileci var,Player_5,10,0.887
+de_dust2 · wi_15 · hileci var,Player_5,11,0.595
+de_dust2 · wi_15 · hileci var,Player_5,12,0.895
+de_dust2 · wi_15 · hileci var,Player_5,13,0.843
+de_dust2 · wi_15 · hileci var,Player_5,14,0.929
+de_dust2 · wi_15 · hileci var,Player_2,1,0.918
+de_dust2 · wi_15 · hileci var,Player_2,2,0.759
+de_dust2 · wi_15 · hileci var,Player_2,3,0.878
+de_dust2 · wi_15 · hileci var,Player_2,4,0.831
+de_dust2 · wi_15 · hileci var,Player_2,5,0.854
+de_dust2 · wi_15 · hileci var,Player_2,6,0.888
+de_dust2 · wi_15 · hileci var,Player_2,7,0.666
+de_dust2 · wi_15 · hileci var,Player_2,8,0.82
+de_dust2 · wi_15 · hileci var,Player_2,9,0.852
+de_dust2 · wi_15 · hileci var,Player_2,10,0.865
+de_dust2 · wi_15 · hileci var,Player_2,11,0.695
+de_dust2 · wi_15 · hileci var,Player_2,12,0.715
+de_dust2 · wi_15 · hileci var,Player_2,13,0.716
+de_dust2 · wi_15 · hileci var,Player_2,14,0.364
+de_dust2 · wi_15 · hileci var,Player_4,1,0.535
+de_dust2 · wi_15 · hileci var,Player_4,2,0.797
+de_dust2 · wi_15 · hileci var,Player_4,3,0.84
+de_dust2 · wi_15 · hileci var,Player_4,4,0.684
+de_dust2 · wi_15 · hileci var,Player_4,5,0.507
+de_dust2 · wi_15 · hileci var,Player_4,6,0.74
+de_dust2 · wi_15 · hileci var,Player_4,7,0.75
+de_dust2 · wi_15 · hileci var,Player_4,8,0.573
+de_dust2 · wi_15 · hileci var,Player_4,9,0.615
+de_dust2 · wi_15 · hileci var,Player_4,10,0.624
+de_dust2 · wi_15 · hileci var,Player_4,11,0.72
+de_dust2 · wi_15 · hileci var,Player_4,12,0.444
+de_dust2 · wi_15 · hileci var,Player_4,13,0.166
+de_dust2 · wi_15 · hileci var,Player_4,14,0.498
+de_dust2 · wi_15 · hileci var,Player_1,1,0.739
+de_dust2 · wi_15 · hileci var,Player_1,2,0.467
+de_dust2 · wi_15 · hileci var,Player_1,3,0.378
+de_dust2 · wi_15 · hileci var,Player_1,4,0.695
+de_dust2 · wi_15 · hileci var,Player_1,5,0.769
+de_dust2 · wi_15 · hileci var,Player_1,6,0.695
+de_dust2 · wi_15 · hileci var,Player_1,7,0.715
+de_dust2 · wi_15 · hileci var,Player_1,8,0.505
+de_dust2 · wi_15 · hileci var,Player_1,9,0.324
+de_dust2 · wi_15 · hileci var,Player_1,10,0.558
+de_dust2 · wi_15 · hileci var,Player_1,11,0.312
+de_dust2 · wi_15 · hileci var,Player_1,12,0.206
+de_dust2 · wi_15 · hileci var,Player_1,13,0.338
+de_dust2 · wi_15 · hileci var,Player_1,14,0.68
+de_dust2 · wi_15 · hileci var,Player_8,1,0.456
+de_dust2 · wi_15 · hileci var,Player_8,2,0.445
+de_dust2 · wi_15 · hileci var,Player_8,3,0.504
+de_dust2 · wi_15 · hileci var,Player_8,4,0.496
+de_dust2 · wi_15 · hileci var,Player_8,5,0.488
+de_dust2 · wi_15 · hileci var,Player_8,6,0.229
+de_dust2 · wi_15 · hileci var,Player_8,7,0.396
+de_dust2 · wi_15 · hileci var,Player_8,8,0.701
+de_dust2 · wi_15 · hileci var,Player_8,9,0.556
+de_dust2 · wi_15 · hileci var,Player_8,10,0.13
+de_dust2 · wi_15 · hileci var,Player_8,11,0.428
+de_dust2 · wi_15 · hileci var,Player_8,12,0.189
+de_dust2 · wi_15 · hileci var,Player_8,13,0.558
+de_dust2 · wi_15 · hileci var,Player_8,14,0.845
+de_dust2 · wi_15 · hileci var,Player_7,1,0.33
+de_dust2 · wi_15 · hileci var,Player_7,2,0.299
+de_dust2 · wi_15 · hileci var,Player_7,3,0.652
+de_dust2 · wi_15 · hileci var,Player_7,4,0.481
+de_dust2 · wi_15 · hileci var,Player_7,5,0.504
+de_dust2 · wi_15 · hileci var,Player_7,6,0.51
+de_dust2 · wi_15 · hileci var,Player_7,7,0.707
+de_dust2 · wi_15 · hileci var,Player_7,8,0.183
+de_dust2 · wi_15 · hileci var,Player_7,9,0.46
+de_dust2 · wi_15 · hileci var,Player_7,10,0.32
+de_dust2 · wi_15 · hileci var,Player_7,11,0.334
+de_dust2 · wi_15 · hileci var,Player_7,12,0.568
+de_dust2 · wi_15 · hileci var,Player_7,13,0.259
+de_dust2 · wi_15 · hileci var,Player_7,14,0.464
+de_dust2 · wi_15 · hileci var,Player_9,1,0.207
+de_dust2 · wi_15 · hileci var,Player_9,2,0.286
+de_dust2 · wi_15 · hileci var,Player_9,3,0.206
+de_dust2 · wi_15 · hileci var,Player_9,4,0.293
+de_dust2 · wi_15 · hileci var,Player_9,5,0.293
+de_dust2 · wi_15 · hileci var,Player_9,6,0.303
+de_dust2 · wi_15 · hileci var,Player_9,7,0.475
+de_dust2 · wi_15 · hileci var,Player_9,8,0.745
+de_dust2 · wi_15 · hileci var,Player_9,9,0.329
+de_dust2 · wi_15 · hileci var,Player_9,10,0.131
+de_dust2 · wi_15 · hileci var,Player_9,11,0.701
+de_dust2 · wi_15 · hileci var,Player_9,12,0.762
+de_dust2 · wi_15 · hileci var,Player_9,13,0.551
+de_dust2 · wi_15 · hileci var,Player_9,14,0.133
+de_dust2 · wi_15 · hileci var,Player_10,1,0.602
+de_dust2 · wi_15 · hileci var,Player_10,2,0.321
+de_dust2 · wi_15 · hileci var,Player_10,3,0.301
+de_dust2 · wi_15 · hileci var,Player_10,4,0.199
+de_dust2 · wi_15 · hileci var,Player_10,5,0.614
+de_dust2 · wi_15 · hileci var,Player_10,6,0.203
+de_dust2 · wi_15 · hileci var,Player_10,7,0.274
+de_dust2 · wi_15 · hileci var,Player_10,8,0.261
+de_dust2 · wi_15 · hileci var,Player_10,9,0.35
+de_dust2 · wi_15 · hileci var,Player_10,10,0.44
+de_dust2 · wi_15 · hileci var,Player_10,11,0.491
+de_dust2 · wi_15 · hileci var,Player_10,12,0.238
+de_dust2 · wi_15 · hileci var,Player_10,13,0.583
+de_dust2 · wi_15 · hileci var,Player_10,14,0.281
+de_dust2 · wi_15 · hileci var,Player_6,1,0.255
+de_dust2 · wi_15 · hileci var,Player_6,2,0.364
+de_dust2 · wi_15 · hileci var,Player_6,3,0.373
+de_dust2 · wi_15 · hileci var,Player_6,4,0.281
+de_dust2 · wi_15 · hileci var,Player_6,5,0.262
+de_dust2 · wi_15 · hileci var,Player_6,6,0.203
+de_dust2 · wi_15 · hileci var,Player_6,7,0.309
+de_dust2 · wi_15 · hileci var,Player_6,8,0.493
+de_dust2 · wi_15 · hileci var,Player_6,9,0.239
+de_dust2 · wi_15 · hileci var,Player_6,10,0.124
+de_dust2 · wi_15 · hileci var,Player_6,11,0.094
+de_dust2 · wi_15 · hileci var,Player_6,12,0.104
+de_dust2 · wi_15 · hileci var,Player_6,13,0.261
+de_dust2 · wi_15 · hileci var,Player_6,14,0.339
+de_inferno · wi_152 · hileci var,Player_2,1,0.37
+de_inferno · wi_152 · hileci var,Player_2,2,0.581
+de_inferno · wi_152 · hileci var,Player_2,3,0.694
+de_inferno · wi_152 · hileci var,Player_2,4,0.687
+de_inferno · wi_152 · hileci var,Player_2,5,0.484
+de_inferno · wi_152 · hileci var,Player_2,6,0.496
+de_inferno · wi_152 · hileci var,Player_2,7,0.397
+de_inferno · wi_152 · hileci var,Player_2,8,0.739
+de_inferno · wi_152 · hileci var,Player_2,9,0.789
+de_inferno · wi_152 · hileci var,Player_2,10,0.836
+de_inferno · wi_152 · hileci var,Player_2,11,0.735
+de_inferno · wi_152 · hileci var,Player_2,12,0.701
+de_inferno · wi_152 · hileci var,Player_2,13,0.572
+de_inferno · wi_152 · hileci var,Player_2,14,0.557
+de_inferno · wi_152 · hileci var,Player_2,15,0.89
+de_inferno · wi_152 · hileci var,Player_1,1,0.161
+de_inferno · wi_152 · hileci var,Player_1,2,0.189
+de_inferno · wi_152 · hileci var,Player_1,3,0.574
+de_inferno · wi_152 · hileci var,Player_1,4,0.475
+de_inferno · wi_152 · hileci var,Player_1,5,0.452
+de_inferno · wi_152 · hileci var,Player_1,6,0.496
+de_inferno · wi_152 · hileci var,Player_1,7,0.287
+de_inferno · wi_152 · hileci var,Player_1,8,0.444
+de_inferno · wi_152 · hileci var,Player_1,9,0.743
+de_inferno · wi_152 · hileci var,Player_1,10,0.615
+de_inferno · wi_152 · hileci var,Player_1,11,0.621
+de_inferno · wi_152 · hileci var,Player_1,12,0.655
+de_inferno · wi_152 · hileci var,Player_1,13,0.425
+de_inferno · wi_152 · hileci var,Player_1,14,0.087
+de_inferno · wi_152 · hileci var,Player_1,15,0.865
+de_inferno · wi_152 · hileci var,Player_3,1,0.288
+de_inferno · wi_152 · hileci var,Player_3,2,0.478
+de_inferno · wi_152 · hileci var,Player_3,3,0.256
+de_inferno · wi_152 · hileci var,Player_3,4,0.216
+de_inferno · wi_152 · hileci var,Player_3,5,0.05
+de_inferno · wi_152 · hileci var,Player_3,6,0.446
+de_inferno · wi_152 · hileci var,Player_3,7,0.153
+de_inferno · wi_152 · hileci var,Player_3,8,0.399
+de_inferno · wi_152 · hileci var,Player_3,9,0.395
+de_inferno · wi_152 · hileci var,Player_3,10,0.64
+de_inferno · wi_152 · hileci var,Player_3,11,0.508
+de_inferno · wi_152 · hileci var,Player_3,12,0.265
+de_inferno · wi_152 · hileci var,Player_3,13,0.881
+de_inferno · wi_152 · hileci var,Player_3,14,0.271
+de_inferno · wi_152 · hileci var,Player_3,15,0.797
+de_inferno · wi_152 · hileci var,Player_9,1,0.235
+de_inferno · wi_152 · hileci var,Player_9,2,0.373
+de_inferno · wi_152 · hileci var,Player_9,3,0.309
+de_inferno · wi_152 · hileci var,Player_9,4,0.587
+de_inferno · wi_152 · hileci var,Player_9,5,0.436
+de_inferno · wi_152 · hileci var,Player_9,6,0.615
+de_inferno · wi_152 · hileci var,Player_9,7,0.193
+de_inferno · wi_152 · hileci var,Player_9,8,0.251
+de_inferno · wi_152 · hileci var,Player_9,9,0.296
+de_inferno · wi_152 · hileci var,Player_9,10,0.359
+de_inferno · wi_152 · hileci var,Player_9,11,0.44
+de_inferno · wi_152 · hileci var,Player_9,12,0.38
+de_inferno · wi_152 · hileci var,Player_9,13,0.502
+de_inferno · wi_152 · hileci var,Player_9,14,0.579
+de_inferno · wi_152 · hileci var,Player_9,15,0.403
+de_inferno · wi_152 · hileci var,Player_8,1,0.725
+de_inferno · wi_152 · hileci var,Player_8,2,0.282
+de_inferno · wi_152 · hileci var,Player_8,3,0.233
+de_inferno · wi_152 · hileci var,Player_8,4,0.195
+de_inferno · wi_152 · hileci var,Player_8,5,0.556
+de_inferno · wi_152 · hileci var,Player_8,6,0.187
+de_inferno · wi_152 · hileci var,Player_8,7,0.182
+de_inferno · wi_152 · hileci var,Player_8,8,0.112
+de_inferno · wi_152 · hileci var,Player_8,9,0.096
+de_inferno · wi_152 · hileci var,Player_8,10,0.378
+de_inferno · wi_152 · hileci var,Player_8,11,0.46
+de_inferno · wi_152 · hileci var,Player_8,12,0.421
+de_inferno · wi_152 · hileci var,Player_8,13,0.45
+de_inferno · wi_152 · hileci var,Player_8,14,0.447
+de_inferno · wi_152 · hileci var,Player_5,1,0.141
+de_inferno · wi_152 · hileci var,Player_5,2,0.151
+de_inferno · wi_152 · hileci var,Player_5,3,0.128
+de_inferno · wi_152 · hileci var,Player_5,4,0.182
+de_inferno · wi_152 · hileci var,Player_5,5,0.655
+de_inferno · wi_152 · hileci var,Player_5,6,0.155
+de_inferno · wi_152 · hileci var,Player_5,7,0.45
+de_inferno · wi_152 · hileci var,Player_5,8,0.469
+de_inferno · wi_152 · hileci var,Player_5,9,0.022
+de_inferno · wi_152 · hileci var,Player_5,10,0.749
+de_inferno · wi_152 · hileci var,Player_5,11,0.19
+de_inferno · wi_152 · hileci var,Player_5,12,0.297
+de_inferno · wi_152 · hileci var,Player_5,13,0.415
+de_inferno · wi_152 · hileci var,Player_5,14,0.186
+de_inferno · wi_152 · hileci var,Player_5,15,0.764
+de_inferno · wi_152 · hileci var,Player_10,1,0.304
+de_inferno · wi_152 · hileci var,Player_10,2,0.117
+de_inferno · wi_152 · hileci var,Player_10,3,0.476
+de_inferno · wi_152 · hileci var,Player_10,4,0.424
+de_inferno · wi_152 · hileci var,Player_10,5,0.314
+de_inferno · wi_152 · hileci var,Player_10,6,0.54
+de_inferno · wi_152 · hileci var,Player_10,7,0.176
+de_inferno · wi_152 · hileci var,Player_10,8,0.081
+de_inferno · wi_152 · hileci var,Player_10,9,0.402
+de_inferno · wi_152 · hileci var,Player_10,10,0.429
+de_inferno · wi_152 · hileci var,Player_10,11,0.45
+de_inferno · wi_152 · hileci var,Player_10,12,0.252
+de_inferno · wi_152 · hileci var,Player_10,13,0.324
+de_inferno · wi_152 · hileci var,Player_10,14,0.293
+de_inferno · wi_152 · hileci var,Player_10,15,0.196
+de_inferno · wi_152 · hileci var,Player_7,1,0.208
+de_inferno · wi_152 · hileci var,Player_7,2,0.266
+de_inferno · wi_152 · hileci var,Player_7,3,0.213
+de_inferno · wi_152 · hileci var,Player_7,4,0.232
+de_inferno · wi_152 · hileci var,Player_7,5,0.131
+de_inferno · wi_152 · hileci var,Player_7,6,0.209
+de_inferno · wi_152 · hileci var,Player_7,7,0.287
+de_inferno · wi_152 · hileci var,Player_7,8,0.167
+de_inferno · wi_152 · hileci var,Player_7,9,0.049
+de_inferno · wi_152 · hileci var,Player_7,10,0.368
+de_inferno · wi_152 · hileci var,Player_7,11,0.418
+de_inferno · wi_152 · hileci var,Player_7,12,0.253
+de_inferno · wi_152 · hileci var,Player_7,13,0.649
+de_inferno · wi_152 · hileci var,Player_7,14,0.257
+de_inferno · wi_152 · hileci var,Player_7,15,0.511
+de_inferno · wi_152 · hileci var,Player_4,1,0.163
+de_inferno · wi_152 · hileci var,Player_4,2,0.243
+de_inferno · wi_152 · hileci var,Player_4,3,0.032
+de_inferno · wi_152 · hileci var,Player_4,4,0.173
+de_inferno · wi_152 · hileci var,Player_4,5,0.137
+de_inferno · wi_152 · hileci var,Player_4,6,0.148
+de_inferno · wi_152 · hileci var,Player_4,7,0.161
+de_inferno · wi_152 · hileci var,Player_4,8,0.475
+de_inferno · wi_152 · hileci var,Player_4,9,0.206
+de_inferno · wi_152 · hileci var,Player_4,10,0.426
+de_inferno · wi_152 · hileci var,Player_4,11,0.542
+de_inferno · wi_152 · hileci var,Player_4,12,0.345
+de_inferno · wi_152 · hileci var,Player_4,13,0.32
+de_inferno · wi_152 · hileci var,Player_4,14,0.101
+de_inferno · wi_152 · hileci var,Player_4,15,0.724
+de_inferno · wi_152 · hileci var,Player_6,1,0.156
+de_inferno · wi_152 · hileci var,Player_6,2,0.305
+de_inferno · wi_152 · hileci var,Player_6,3,0.41
+de_inferno · wi_152 · hileci var,Player_6,4,0.38
+de_inferno · wi_152 · hileci var,Player_6,5,0.179
+de_inferno · wi_152 · hileci var,Player_6,6,0.216
+de_inferno · wi_152 · hileci var,Player_6,7,0.36
+de_inferno · wi_152 · hileci var,Player_6,8,0.131
+de_inferno · wi_152 · hileci var,Player_6,9,0.051
+de_inferno · wi_152 · hileci var,Player_6,10,0.089
+de_inferno · wi_152 · hileci var,Player_6,11,0.17
+de_inferno · wi_152 · hileci var,Player_6,12,0.221
+de_inferno · wi_152 · hileci var,Player_6,13,0.181
+de_inferno · wi_152 · hileci var,Player_6,14,0.258
+de_inferno · wi_152 · hileci var,Player_6,15,0.211
+de_vertigo · wi_193 · hileci var,Player_2,1,0.874
+de_vertigo · wi_193 · hileci var,Player_2,2,0.819
+de_vertigo · wi_193 · hileci var,Player_2,3,0.716
+de_vertigo · wi_193 · hileci var,Player_2,4,0.848
+de_vertigo · wi_193 · hileci var,Player_2,5,0.861
+de_vertigo · wi_193 · hileci var,Player_2,6,0.601
+de_vertigo · wi_193 · hileci var,Player_2,7,0.858
+de_vertigo · wi_193 · hileci var,Player_2,8,0.808
+de_vertigo · wi_193 · hileci var,Player_2,9,0.838
+de_vertigo · wi_193 · hileci var,Player_2,10,0.8
+de_vertigo · wi_193 · hileci var,Player_2,11,0.907
+de_vertigo · wi_193 · hileci var,Player_2,12,0.905
+de_vertigo · wi_193 · hileci var,Player_2,13,0.384
+de_vertigo · wi_193 · hileci var,Player_1,1,0.834
+de_vertigo · wi_193 · hileci var,Player_1,2,0.695
+de_vertigo · wi_193 · hileci var,Player_1,3,0.695
+de_vertigo · wi_193 · hileci var,Player_1,4,0.662
+de_vertigo · wi_193 · hileci var,Player_1,5,0.725
+de_vertigo · wi_193 · hileci var,Player_1,6,0.84
+de_vertigo · wi_193 · hileci var,Player_1,7,0.898
+de_vertigo · wi_193 · hileci var,Player_1,8,0.623
+de_vertigo · wi_193 · hileci var,Player_1,9,0.869
+de_vertigo · wi_193 · hileci var,Player_1,10,0.878
+de_vertigo · wi_193 · hileci var,Player_1,11,0.621
+de_vertigo · wi_193 · hileci var,Player_1,12,0.811
+de_vertigo · wi_193 · hileci var,Player_1,13,0.899
+de_vertigo · wi_193 · hileci var,Player_4,1,0.722
+de_vertigo · wi_193 · hileci var,Player_4,2,0.9
+de_vertigo · wi_193 · hileci var,Player_4,3,0.849
+de_vertigo · wi_193 · hileci var,Player_4,4,0.86
+de_vertigo · wi_193 · hileci var,Player_4,5,0.869
+de_vertigo · wi_193 · hileci var,Player_4,6,0.807
+de_vertigo · wi_193 · hileci var,Player_4,7,0.329
+de_vertigo · wi_193 · hileci var,Player_4,8,0.615
+de_vertigo · wi_193 · hileci var,Player_4,9,0.896
+de_vertigo · wi_193 · hileci var,Player_4,10,0.342
+de_vertigo · wi_193 · hileci var,Player_4,11,0.766
+de_vertigo · wi_193 · hileci var,Player_4,12,0.78
+de_vertigo · wi_193 · hileci var,Player_4,13,0.898
+de_vertigo · wi_193 · hileci var,Player_3,1,0.445
+de_vertigo · wi_193 · hileci var,Player_3,2,0.426
+de_vertigo · wi_193 · hileci var,Player_3,3,0.775
+de_vertigo · wi_193 · hileci var,Player_3,4,0.335
+de_vertigo · wi_193 · hileci var,Player_3,5,0.701
+de_vertigo · wi_193 · hileci var,Player_3,6,0.695
+de_vertigo · wi_193 · hileci var,Player_3,7,0.695
+de_vertigo · wi_193 · hileci var,Player_3,8,0.591
+de_vertigo · wi_193 · hileci var,Player_3,9,0.759
+de_vertigo · wi_193 · hileci var,Player_3,10,0.436
+de_vertigo · wi_193 · hileci var,Player_3,11,0.695
+de_vertigo · wi_193 · hileci var,Player_3,12,0.398
+de_vertigo · wi_193 · hileci var,Player_3,13,0.764
+de_vertigo · wi_193 · hileci var,Player_5,1,0.276
+de_vertigo · wi_193 · hileci var,Player_5,2,0.293
+de_vertigo · wi_193 · hileci var,Player_5,3,0.136
+de_vertigo · wi_193 · hileci var,Player_5,4,0.453
+de_vertigo · wi_193 · hileci var,Player_5,5,0.537
+de_vertigo · wi_193 · hileci var,Player_5,6,0.587
+de_vertigo · wi_193 · hileci var,Player_5,7,0.496
+de_vertigo · wi_193 · hileci var,Player_5,8,0.564
+de_vertigo · wi_193 · hileci var,Player_5,9,0.384
+de_vertigo · wi_193 · hileci var,Player_5,10,0.657
+de_vertigo · wi_193 · hileci var,Player_5,11,0.434
+de_vertigo · wi_193 · hileci var,Player_5,12,0.695
+de_vertigo · wi_193 · hileci var,Player_5,13,0.424
+de_vertigo · wi_193 · hileci var,Player_10,1,0.269
+de_vertigo · wi_193 · hileci var,Player_10,2,0.3
+de_vertigo · wi_193 · hileci var,Player_10,3,0.568
+de_vertigo · wi_193 · hileci var,Player_10,4,0.416
+de_vertigo · wi_193 · hileci var,Player_10,5,0.301
+de_vertigo · wi_193 · hileci var,Player_10,6,0.333
+de_vertigo · wi_193 · hileci var,Player_10,7,0.629
+de_vertigo · wi_193 · hileci var,Player_10,8,0.056
+de_vertigo · wi_193 · hileci var,Player_10,9,0.272
+de_vertigo · wi_193 · hileci var,Player_10,10,0.422
+de_vertigo · wi_193 · hileci var,Player_10,11,0.252
+de_vertigo · wi_193 · hileci var,Player_10,12,0.658
+de_vertigo · wi_193 · hileci var,Player_10,13,0.133
+de_vertigo · wi_193 · hileci var,Player_9,1,0.582
+de_vertigo · wi_193 · hileci var,Player_9,2,0.153
+de_vertigo · wi_193 · hileci var,Player_9,3,0.5
+de_vertigo · wi_193 · hileci var,Player_9,4,0.307
+de_vertigo · wi_193 · hileci var,Player_9,5,0.283
+de_vertigo · wi_193 · hileci var,Player_9,6,0.306
+de_vertigo · wi_193 · hileci var,Player_9,7,0.196
+de_vertigo · wi_193 · hileci var,Player_9,8,0.474
+de_vertigo · wi_193 · hileci var,Player_9,9,0.365
+de_vertigo · wi_193 · hileci var,Player_9,10,0.276
+de_vertigo · wi_193 · hileci var,Player_9,11,0.192
+de_vertigo · wi_193 · hileci var,Player_9,12,0.378
+de_vertigo · wi_193 · hileci var,Player_9,13,0.304
+de_vertigo · wi_193 · hileci var,Player_7,1,0.3
+de_vertigo · wi_193 · hileci var,Player_7,2,0.28
+de_vertigo · wi_193 · hileci var,Player_7,3,0.228
+de_vertigo · wi_193 · hileci var,Player_7,4,0.459
+de_vertigo · wi_193 · hileci var,Player_7,5,0.501
+de_vertigo · wi_193 · hileci var,Player_7,6,0.289
+de_vertigo · wi_193 · hileci var,Player_7,7,0.217
+de_vertigo · wi_193 · hileci var,Player_7,8,0.218
+de_vertigo · wi_193 · hileci var,Player_7,9,0.372
+de_vertigo · wi_193 · hileci var,Player_7,10,0.102
+de_vertigo · wi_193 · hileci var,Player_7,11,0.425
+de_vertigo · wi_193 · hileci var,Player_7,12,0.205
+de_vertigo · wi_193 · hileci var,Player_7,13,0.56
+de_vertigo · wi_193 · hileci var,Player_8,1,0.275
+de_vertigo · wi_193 · hileci var,Player_8,2,0.296
+de_vertigo · wi_193 · hileci var,Player_8,3,0.431
+de_vertigo · wi_193 · hileci var,Player_8,4,0.29
+de_vertigo · wi_193 · hileci var,Player_8,5,0.267
+de_vertigo · wi_193 · hileci var,Player_8,6,0.039
+de_vertigo · wi_193 · hileci var,Player_8,7,0.209
+de_vertigo · wi_193 · hileci var,Player_8,8,0.262
+de_vertigo · wi_193 · hileci var,Player_8,9,0.639
+de_vertigo · wi_193 · hileci var,Player_8,10,0.328
+de_vertigo · wi_193 · hileci var,Player_8,11,0.28
+de_vertigo · wi_193 · hileci var,Player_8,12,0.547
+de_vertigo · wi_193 · hileci var,Player_8,13,0.23
+de_vertigo · wi_193 · hileci var,Player_6,1,0.228
+de_vertigo · wi_193 · hileci var,Player_6,2,0.472
+de_vertigo · wi_193 · hileci var,Player_6,3,0.29
+de_vertigo · wi_193 · hileci var,Player_6,4,0.296
+de_vertigo · wi_193 · hileci var,Player_6,5,0.376
+de_vertigo · wi_193 · hileci var,Player_6,6,0.028
+de_vertigo · wi_193 · hileci var,Player_6,7,0.093
+de_vertigo · wi_193 · hileci var,Player_6,8,0.164
+de_vertigo · wi_193 · hileci var,Player_6,9,0.073
+de_vertigo · wi_193 · hileci var,Player_6,10,0.271
+de_vertigo · wi_193 · hileci var,Player_6,11,0.254
+de_vertigo · wi_193 · hileci var,Player_6,12,0.221
+de_vertigo · wi_193 · hileci var,Player_6,13,0.233
+de_vertigo · wi_204 · hileci var,Player_8,1,0.908
+de_vertigo · wi_204 · hileci var,Player_8,2,0.903
+de_vertigo · wi_204 · hileci var,Player_8,3,0.899
+de_vertigo · wi_204 · hileci var,Player_8,4,0.677
+de_vertigo · wi_204 · hileci var,Player_8,5,0.433
+de_vertigo · wi_204 · hileci var,Player_8,6,0.873
+de_vertigo · wi_204 · hileci var,Player_8,7,0.876
+de_vertigo · wi_204 · hileci var,Player_8,8,0.882
+de_vertigo · wi_204 · hileci var,Player_8,9,0.383
+de_vertigo · wi_204 · hileci var,Player_8,10,0.867
+de_vertigo · wi_204 · hileci var,Player_8,11,0.455
+de_vertigo · wi_204 · hileci var,Player_8,12,0.902
+de_vertigo · wi_204 · hileci var,Player_8,13,0.828
+de_vertigo · wi_204 · hileci var,Player_7,1,0.853
+de_vertigo · wi_204 · hileci var,Player_7,2,0.789
+de_vertigo · wi_204 · hileci var,Player_7,3,0.805
+de_vertigo · wi_204 · hileci var,Player_7,4,0.515
+de_vertigo · wi_204 · hileci var,Player_7,5,0.608
+de_vertigo · wi_204 · hileci var,Player_7,6,0.883
+de_vertigo · wi_204 · hileci var,Player_7,7,0.768
+de_vertigo · wi_204 · hileci var,Player_7,8,0.873
+de_vertigo · wi_204 · hileci var,Player_7,9,0.675
+de_vertigo · wi_204 · hileci var,Player_7,10,0.732
+de_vertigo · wi_204 · hileci var,Player_7,11,0.746
+de_vertigo · wi_204 · hileci var,Player_7,12,0.699
+de_vertigo · wi_204 · hileci var,Player_7,13,0.539
+de_vertigo · wi_204 · hileci var,Player_6,1,0.675
+de_vertigo · wi_204 · hileci var,Player_6,2,0.413
+de_vertigo · wi_204 · hileci var,Player_6,3,0.545
+de_vertigo · wi_204 · hileci var,Player_6,4,0.576
+de_vertigo · wi_204 · hileci var,Player_6,5,0.323
+de_vertigo · wi_204 · hileci var,Player_6,6,0.548
+de_vertigo · wi_204 · hileci var,Player_6,7,0.807
+de_vertigo · wi_204 · hileci var,Player_6,8,0.705
+de_vertigo · wi_204 · hileci var,Player_6,9,0.919
+de_vertigo · wi_204 · hileci var,Player_6,10,0.817
+de_vertigo · wi_204 · hileci var,Player_6,11,0.72
+de_vertigo · wi_204 · hileci var,Player_6,12,0.787
+de_vertigo · wi_204 · hileci var,Player_6,13,0.882
+de_vertigo · wi_204 · hileci var,Player_10,1,0.836
+de_vertigo · wi_204 · hileci var,Player_10,2,0.825
+de_vertigo · wi_204 · hileci var,Player_10,3,0.415
+de_vertigo · wi_204 · hileci var,Player_10,4,0.496
+de_vertigo · wi_204 · hileci var,Player_10,5,0.16
+de_vertigo · wi_204 · hileci var,Player_10,6,0.68
+de_vertigo · wi_204 · hileci var,Player_10,7,0.551
+de_vertigo · wi_204 · hileci var,Player_10,8,0.434
+de_vertigo · wi_204 · hileci var,Player_10,9,0.467
+de_vertigo · wi_204 · hileci var,Player_10,10,0.881
+de_vertigo · wi_204 · hileci var,Player_10,11,0.902
+de_vertigo · wi_204 · hileci var,Player_10,12,0.855
+de_vertigo · wi_204 · hileci var,Player_10,13,0.833
+de_vertigo · wi_204 · hileci var,Player_9,1,0.784
+de_vertigo · wi_204 · hileci var,Player_9,2,0.659
+de_vertigo · wi_204 · hileci var,Player_9,3,0.497
+de_vertigo · wi_204 · hileci var,Player_9,4,0.35
+de_vertigo · wi_204 · hileci var,Player_9,5,0.945
+de_vertigo · wi_204 · hileci var,Player_9,6,0.527
+de_vertigo · wi_204 · hileci var,Player_9,7,0.389
+de_vertigo · wi_204 · hileci var,Player_9,8,0.594
+de_vertigo · wi_204 · hileci var,Player_9,9,0.651
+de_vertigo · wi_204 · hileci var,Player_9,10,0.616
+de_vertigo · wi_204 · hileci var,Player_9,11,0.884
+de_vertigo · wi_204 · hileci var,Player_9,12,0.748
+de_vertigo · wi_204 · hileci var,Player_9,13,0.666
+de_vertigo · wi_204 · hileci var,Player_4,1,0.449
+de_vertigo · wi_204 · hileci var,Player_4,2,0.562
+de_vertigo · wi_204 · hileci var,Player_4,3,0.212
+de_vertigo · wi_204 · hileci var,Player_4,4,0.501
+de_vertigo · wi_204 · hileci var,Player_4,5,0.181
+de_vertigo · wi_204 · hileci var,Player_4,6,0.44
+de_vertigo · wi_204 · hileci var,Player_4,7,0.387
+de_vertigo · wi_204 · hileci var,Player_4,8,0.177
+de_vertigo · wi_204 · hileci var,Player_4,9,0.397
+de_vertigo · wi_204 · hileci var,Player_4,10,0.251
+de_vertigo · wi_204 · hileci var,Player_4,11,0.422
+de_vertigo · wi_204 · hileci var,Player_4,12,0.164
+de_vertigo · wi_204 · hileci var,Player_4,13,0.406
+de_vertigo · wi_204 · hileci var,Player_1,1,0.217
+de_vertigo · wi_204 · hileci var,Player_1,2,0.235
+de_vertigo · wi_204 · hileci var,Player_1,3,0.207
+de_vertigo · wi_204 · hileci var,Player_1,4,0.23
+de_vertigo · wi_204 · hileci var,Player_1,5,0.436
+de_vertigo · wi_204 · hileci var,Player_1,6,0.228
+de_vertigo · wi_204 · hileci var,Player_1,7,0.548
+de_vertigo · wi_204 · hileci var,Player_1,8,0.509
+de_vertigo · wi_204 · hileci var,Player_1,9,0.199
+de_vertigo · wi_204 · hileci var,Player_1,10,0.403
+de_vertigo · wi_204 · hileci var,Player_1,11,0.193
+de_vertigo · wi_204 · hileci var,Player_1,12,0.247
+de_vertigo · wi_204 · hileci var,Player_1,13,0.504
+de_vertigo · wi_204 · hileci var,Player_3,1,0.379
+de_vertigo · wi_204 · hileci var,Player_3,2,0.19
+de_vertigo · wi_204 · hileci var,Player_3,3,0.29
+de_vertigo · wi_204 · hileci var,Player_3,4,0.242
+de_vertigo · wi_204 · hileci var,Player_3,5,0.16
+de_vertigo · wi_204 · hileci var,Player_3,6,0.297
+de_vertigo · wi_204 · hileci var,Player_3,7,0.188
+de_vertigo · wi_204 · hileci var,Player_3,8,0.09
+de_vertigo · wi_204 · hileci var,Player_3,9,0.334
+de_vertigo · wi_204 · hileci var,Player_3,10,0.257
+de_vertigo · wi_204 · hileci var,Player_3,11,0.187
+de_vertigo · wi_204 · hileci var,Player_3,12,0.342
+de_vertigo · wi_204 · hileci var,Player_3,13,0.693
+de_vertigo · wi_204 · hileci var,Player_2,1,0.225
+de_vertigo · wi_204 · hileci var,Player_2,2,0.165
+de_vertigo · wi_204 · hileci var,Player_2,3,0.304
+de_vertigo · wi_204 · hileci var,Player_2,4,0.113
+de_vertigo · wi_204 · hileci var,Player_2,5,0.306
+de_vertigo · wi_204 · hileci var,Player_2,6,0.118
+de_vertigo · wi_204 · hileci var,Player_2,7,0.146
+de_vertigo · wi_204 · hileci var,Player_2,8,0.069
+de_vertigo · wi_204 · hileci var,Player_2,9,0.286
+de_vertigo · wi_204 · hileci var,Player_2,10,0.286
+de_vertigo · wi_204 · hileci var,Player_2,11,0.177
+de_vertigo · wi_204 · hileci var,Player_2,12,0.625
+de_vertigo · wi_204 · hileci var,Player_2,13,0.642
+de_vertigo · wi_204 · hileci var,Player_5,1,0.162
+de_vertigo · wi_204 · hileci var,Player_5,2,0.231
+de_vertigo · wi_204 · hileci var,Player_5,3,0.363
+de_vertigo · wi_204 · hileci var,Player_5,4,0.17
+de_vertigo · wi_204 · hileci var,Player_5,5,0.23
+de_vertigo · wi_204 · hileci var,Player_5,6,0.215
+de_vertigo · wi_204 · hileci var,Player_5,7,0.202
+de_vertigo · wi_204 · hileci var,Player_5,8,0.187
+de_vertigo · wi_204 · hileci var,Player_5,9,0.214
+de_vertigo · wi_204 · hileci var,Player_5,10,0.257
+de_vertigo · wi_204 · hileci var,Player_5,11,0.248
+de_vertigo · wi_204 · hileci var,Player_5,12,0.207
+de_vertigo · wi_204 · hileci var,Player_5,13,0.647
+de_mirage · wi_214 · hileci var,Player_5,1,0.604
+de_mirage · wi_214 · hileci var,Player_5,2,0.769
+de_mirage · wi_214 · hileci var,Player_5,3,0.568
+de_mirage · wi_214 · hileci var,Player_5,4,0.796
+de_mirage · wi_214 · hileci var,Player_5,5,0.553
+de_mirage · wi_214 · hileci var,Player_5,6,0.839
+de_mirage · wi_214 · hileci var,Player_2,1,0.31
+de_mirage · wi_214 · hileci var,Player_2,2,0.716
+de_mirage · wi_214 · hileci var,Player_2,3,0.46
+de_mirage · wi_214 · hileci var,Player_2,4,0.426
+de_mirage · wi_214 · hileci var,Player_2,5,0.18
+de_mirage · wi_214 · hileci var,Player_2,6,0.8
+de_mirage · wi_214 · hileci var,Player_1,1,0.665
+de_mirage · wi_214 · hileci var,Player_1,2,0.306
+de_mirage · wi_214 · hileci var,Player_1,3,0.611
+de_mirage · wi_214 · hileci var,Player_1,4,0.056
+de_mirage · wi_214 · hileci var,Player_1,5,0.335
+de_mirage · wi_214 · hileci var,Player_1,6,0.886
+de_mirage · wi_214 · hileci var,Player_3,1,0.493
+de_mirage · wi_214 · hileci var,Player_3,2,0.268
+de_mirage · wi_214 · hileci var,Player_3,3,0.286
+de_mirage · wi_214 · hileci var,Player_3,4,0.277
+de_mirage · wi_214 · hileci var,Player_3,5,0.383
+de_mirage · wi_214 · hileci var,Player_3,6,0.882
+de_mirage · wi_214 · hileci var,Player_4,1,0.434
+de_mirage · wi_214 · hileci var,Player_4,2,0.428
+de_mirage · wi_214 · hileci var,Player_4,3,0.389
+de_mirage · wi_214 · hileci var,Player_4,4,0.24
+de_mirage · wi_214 · hileci var,Player_4,5,0.249
+de_mirage · wi_214 · hileci var,Player_4,6,0.844
+de_mirage · wi_214 · hileci var,Player_7,1,0.351
+de_mirage · wi_214 · hileci var,Player_7,2,0.35
+de_mirage · wi_214 · hileci var,Player_7,3,0.458
+de_mirage · wi_214 · hileci var,Player_7,4,0.786
+de_mirage · wi_214 · hileci var,Player_7,5,0.169
+de_mirage · wi_214 · hileci var,Player_7,6,0.313
+de_mirage · wi_214 · hileci var,Player_6,1,0.614
+de_mirage · wi_214 · hileci var,Player_6,2,0.469
+de_mirage · wi_214 · hileci var,Player_6,3,0.284
+de_mirage · wi_214 · hileci var,Player_6,4,0.232
+de_mirage · wi_214 · hileci var,Player_6,5,0.24
+de_mirage · wi_214 · hileci var,Player_6,6,0.532
+de_mirage · wi_214 · hileci var,Player_9,1,0.288
+de_mirage · wi_214 · hileci var,Player_9,2,0.301
+de_mirage · wi_214 · hileci var,Player_9,3,0.265
+de_mirage · wi_214 · hileci var,Player_9,4,0.192
+de_mirage · wi_214 · hileci var,Player_9,5,0.543
+de_mirage · wi_214 · hileci var,Player_9,6,0.147
+de_mirage · wi_214 · hileci var,Player_8,1,0.354
+de_mirage · wi_214 · hileci var,Player_8,2,0.274
+de_mirage · wi_214 · hileci var,Player_8,3,0.406
+de_mirage · wi_214 · hileci var,Player_8,4,0.232
+de_mirage · wi_214 · hileci var,Player_8,5,0.105
+de_mirage · wi_214 · hileci var,Player_8,6,0.285
+de_mirage · wi_214 · hileci var,Player_10,1,0.152
+de_mirage · wi_214 · hileci var,Player_10,2,0.129
+de_mirage · wi_214 · hileci var,Player_10,3,0.247
+de_mirage · wi_214 · hileci var,Player_10,4,0.243
+de_mirage · wi_214 · hileci var,Player_10,5,0.181
+de_mirage · wi_214 · hileci var,Player_10,6,0.246
+de_inferno · wi_224 · hileci var,Player_4,1,0.373
+de_inferno · wi_224 · hileci var,Player_4,2,0.863
+de_inferno · wi_224 · hileci var,Player_4,3,0.365
+de_inferno · wi_224 · hileci var,Player_4,4,0.686
+de_inferno · wi_224 · hileci var,Player_4,5,0.822
+de_inferno · wi_224 · hileci var,Player_4,6,0.556
+de_inferno · wi_224 · hileci var,Player_4,7,0.528
+de_inferno · wi_224 · hileci var,Player_4,8,0.842
+de_inferno · wi_224 · hileci var,Player_4,9,0.478
+de_inferno · wi_224 · hileci var,Player_4,10,0.708
+de_inferno · wi_224 · hileci var,Player_4,11,0.645
+de_inferno · wi_224 · hileci var,Player_4,12,0.926
+de_inferno · wi_224 · hileci var,Player_4,13,0.332
+de_inferno · wi_224 · hileci var,Player_3,1,0.64
+de_inferno · wi_224 · hileci var,Player_3,2,0.387
+de_inferno · wi_224 · hileci var,Player_3,3,0.703
+de_inferno · wi_224 · hileci var,Player_3,4,0.908
+de_inferno · wi_224 · hileci var,Player_3,5,0.317
+de_inferno · wi_224 · hileci var,Player_3,6,0.695
+de_inferno · wi_224 · hileci var,Player_3,7,0.682
+de_inferno · wi_224 · hileci var,Player_3,8,0.469
+de_inferno · wi_224 · hileci var,Player_3,9,0.447
+de_inferno · wi_224 · hileci var,Player_3,10,0.695
+de_inferno · wi_224 · hileci var,Player_3,11,0.695
+de_inferno · wi_224 · hileci var,Player_3,12,0.695
+de_inferno · wi_224 · hileci var,Player_3,13,0.213
+de_inferno · wi_224 · hileci var,Player_2,1,0.328
+de_inferno · wi_224 · hileci var,Player_2,2,0.529
+de_inferno · wi_224 · hileci var,Player_2,3,0.899
+de_inferno · wi_224 · hileci var,Player_2,4,0.421
+de_inferno · wi_224 · hileci var,Player_2,5,0.468
+de_inferno · wi_224 · hileci var,Player_2,6,0.866
+de_inferno · wi_224 · hileci var,Player_2,7,0.736
+de_inferno · wi_224 · hileci var,Player_2,8,0.588
+de_inferno · wi_224 · hileci var,Player_2,9,0.613
+de_inferno · wi_224 · hileci var,Player_2,10,0.51
+de_inferno · wi_224 · hileci var,Player_2,11,0.544
+de_inferno · wi_224 · hileci var,Player_2,12,0.67
+de_inferno · wi_224 · hileci var,Player_2,13,0.285
+de_inferno · wi_224 · hileci var,Player_1,1,0.104
+de_inferno · wi_224 · hileci var,Player_1,2,0.535
+de_inferno · wi_224 · hileci var,Player_1,3,0.513
+de_inferno · wi_224 · hileci var,Player_1,4,0.117
+de_inferno · wi_224 · hileci var,Player_1,5,0.223
+de_inferno · wi_224 · hileci var,Player_1,6,0.713
+de_inferno · wi_224 · hileci var,Player_1,7,0.848
+de_inferno · wi_224 · hileci var,Player_1,8,0.372
+de_inferno · wi_224 · hileci var,Player_1,9,0.387
+de_inferno · wi_224 · hileci var,Player_1,10,0.79
+de_inferno · wi_224 · hileci var,Player_1,11,0.912
+de_inferno · wi_224 · hileci var,Player_1,12,0.614
+de_inferno · wi_224 · hileci var,Player_1,13,0.694
+de_inferno · wi_224 · hileci var,Player_8,1,0.323
+de_inferno · wi_224 · hileci var,Player_8,2,0.316
+de_inferno · wi_224 · hileci var,Player_8,3,0.082
+de_inferno · wi_224 · hileci var,Player_8,4,0.288
+de_inferno · wi_224 · hileci var,Player_8,5,0.764
+de_inferno · wi_224 · hileci var,Player_8,6,0.219
+de_inferno · wi_224 · hileci var,Player_8,7,0.327
+de_inferno · wi_224 · hileci var,Player_8,8,0.153
+de_inferno · wi_224 · hileci var,Player_8,9,0.1
+de_inferno · wi_224 · hileci var,Player_8,10,0.579
+de_inferno · wi_224 · hileci var,Player_8,11,0.121
+de_inferno · wi_224 · hileci var,Player_8,12,0.734
+de_inferno · wi_224 · hileci var,Player_8,13,0.187
+de_inferno · wi_224 · hileci var,Player_6,1,0.252
+de_inferno · wi_224 · hileci var,Player_6,2,0.422
+de_inferno · wi_224 · hileci var,Player_6,3,0.262
+de_inferno · wi_224 · hileci var,Player_6,4,0.213
+de_inferno · wi_224 · hileci var,Player_6,5,0.297
+de_inferno · wi_224 · hileci var,Player_6,6,0.456
+de_inferno · wi_224 · hileci var,Player_6,7,0.291
+de_inferno · wi_224 · hileci var,Player_6,8,0.493
+de_inferno · wi_224 · hileci var,Player_6,9,0.421
+de_inferno · wi_224 · hileci var,Player_6,10,0.217
+de_inferno · wi_224 · hileci var,Player_6,11,0.189
+de_inferno · wi_224 · hileci var,Player_6,12,0.226
+de_inferno · wi_224 · hileci var,Player_6,13,0.303
+de_inferno · wi_224 · hileci var,Player_5,1,0.402
+de_inferno · wi_224 · hileci var,Player_5,2,0.518
+de_inferno · wi_224 · hileci var,Player_5,3,0.414
+de_inferno · wi_224 · hileci var,Player_5,4,0.185
+de_inferno · wi_224 · hileci var,Player_5,5,0.042
+de_inferno · wi_224 · hileci var,Player_5,6,0.077
+de_inferno · wi_224 · hileci var,Player_5,7,0.431
+de_inferno · wi_224 · hileci var,Player_5,8,0.193
+de_inferno · wi_224 · hileci var,Player_5,9,0.187
+de_inferno · wi_224 · hileci var,Player_5,10,0.165
+de_inferno · wi_224 · hileci var,Player_5,11,0.664
+de_inferno · wi_224 · hileci var,Player_5,12,0.672
+de_inferno · wi_224 · hileci var,Player_5,13,0.018
+de_inferno · wi_224 · hileci var,Player_9,1,0.218
+de_inferno · wi_224 · hileci var,Player_9,2,0.168
+de_inferno · wi_224 · hileci var,Player_9,3,0.342
+de_inferno · wi_224 · hileci var,Player_9,4,0.356
+de_inferno · wi_224 · hileci var,Player_9,5,0.187
+de_inferno · wi_224 · hileci var,Player_9,6,0.291
+de_inferno · wi_224 · hileci var,Player_9,7,0.143
+de_inferno · wi_224 · hileci var,Player_9,8,0.107
+de_inferno · wi_224 · hileci var,Player_9,9,0.102
+de_inferno · wi_224 · hileci var,Player_9,10,0.555
+de_inferno · wi_224 · hileci var,Player_9,11,0.41
+de_inferno · wi_224 · hileci var,Player_9,12,0.27
+de_inferno · wi_224 · hileci var,Player_9,13,0.156
+de_inferno · wi_224 · hileci var,Player_7,1,0.098
+de_inferno · wi_224 · hileci var,Player_7,2,0.373
+de_inferno · wi_224 · hileci var,Player_7,3,0.09
+de_inferno · wi_224 · hileci var,Player_7,4,0.163
+de_inferno · wi_224 · hileci var,Player_7,5,0.064
+de_inferno · wi_224 · hileci var,Player_7,6,0.391
+de_inferno · wi_224 · hileci var,Player_7,7,0.126
+de_inferno · wi_224 · hileci var,Player_7,8,0.362
+de_inferno · wi_224 · hileci var,Player_7,9,0.095
+de_inferno · wi_224 · hileci var,Player_7,10,0.163
+de_inferno · wi_224 · hileci var,Player_7,11,0.203
+de_inferno · wi_224 · hileci var,Player_7,12,0.13
+de_inferno · wi_224 · hileci var,Player_7,13,0.146
+de_inferno · wi_224 · hileci var,Player_10,1,0.222
+de_inferno · wi_224 · hileci var,Player_10,2,0.27
+de_inferno · wi_224 · hileci var,Player_10,3,0.062
+de_inferno · wi_224 · hileci var,Player_10,4,0.175
+de_inferno · wi_224 · hileci var,Player_10,5,0.105
+de_inferno · wi_224 · hileci var,Player_10,6,0.124
+de_inferno · wi_224 · hileci var,Player_10,7,0.195
+de_inferno · wi_224 · hileci var,Player_10,8,0.271
+de_inferno · wi_224 · hileci var,Player_10,9,0.063
+de_inferno · wi_224 · hileci var,Player_10,10,0.116
+de_inferno · wi_224 · hileci var,Player_10,11,0.175
+de_inferno · wi_224 · hileci var,Player_10,12,0.172
+de_inferno · wi_224 · hileci var,Player_10,13,0.078
+cs_office · wi_278 · hileci var,Player_8,1,0.184
+cs_office · wi_278 · hileci var,Player_8,2,0.612
+cs_office · wi_278 · hileci var,Player_8,3,0.855
+cs_office · wi_278 · hileci var,Player_8,4,0.923
+cs_office · wi_278 · hileci var,Player_8,5,0.862
+cs_office · wi_278 · hileci var,Player_8,6,0.919
+cs_office · wi_278 · hileci var,Player_8,7,0.832
+cs_office · wi_278 · hileci var,Player_8,8,0.905
+cs_office · wi_278 · hileci var,Player_8,9,0.91
+cs_office · wi_278 · hileci var,Player_8,10,0.944
+cs_office · wi_278 · hileci var,Player_8,11,0.866
+cs_office · wi_278 · hileci var,Player_8,12,0.896
+cs_office · wi_278 · hileci var,Player_8,13,0.844
+cs_office · wi_278 · hileci var,Player_9,1,0.597
+cs_office · wi_278 · hileci var,Player_9,2,0.862
+cs_office · wi_278 · hileci var,Player_9,3,0.845
+cs_office · wi_278 · hileci var,Player_9,4,0.521
+cs_office · wi_278 · hileci var,Player_9,5,0.835
+cs_office · wi_278 · hileci var,Player_9,6,0.796
+cs_office · wi_278 · hileci var,Player_9,7,0.716
+cs_office · wi_278 · hileci var,Player_9,8,0.713
+cs_office · wi_278 · hileci var,Player_9,9,0.877
+cs_office · wi_278 · hileci var,Player_9,10,0.848
+cs_office · wi_278 · hileci var,Player_9,11,0.853
+cs_office · wi_278 · hileci var,Player_9,12,0.649
+cs_office · wi_278 · hileci var,Player_9,13,0.882
+cs_office · wi_278 · hileci var,Player_7,1,0.308
+cs_office · wi_278 · hileci var,Player_7,2,0.541
+cs_office · wi_278 · hileci var,Player_7,3,0.61
+cs_office · wi_278 · hileci var,Player_7,4,0.561
+cs_office · wi_278 · hileci var,Player_7,5,0.713
+cs_office · wi_278 · hileci var,Player_7,6,0.659
+cs_office · wi_278 · hileci var,Player_7,7,0.383
+cs_office · wi_278 · hileci var,Player_7,8,0.67
+cs_office · wi_278 · hileci var,Player_7,9,0.815
+cs_office · wi_278 · hileci var,Player_7,10,0.725
+cs_office · wi_278 · hileci var,Player_7,11,0.746
+cs_office · wi_278 · hileci var,Player_7,12,0.604
+cs_office · wi_278 · hileci var,Player_7,13,0.471
+cs_office · wi_278 · hileci var,Player_1,1,0.719
+cs_office · wi_278 · hileci var,Player_1,2,0.673
+cs_office · wi_278 · hileci var,Player_1,3,0.486
+cs_office · wi_278 · hileci var,Player_1,4,0.717
+cs_office · wi_278 · hileci var,Player_1,5,0.489
+cs_office · wi_278 · hileci var,Player_1,6,0.843
+cs_office · wi_278 · hileci var,Player_1,7,0.431
+cs_office · wi_278 · hileci var,Player_1,8,0.583
+cs_office · wi_278 · hileci var,Player_1,9,0.4
+cs_office · wi_278 · hileci var,Player_1,10,0.414
+cs_office · wi_278 · hileci var,Player_1,11,0.394
+cs_office · wi_278 · hileci var,Player_1,12,0.495
+cs_office · wi_278 · hileci var,Player_1,13,0.65
+cs_office · wi_278 · hileci var,Player_10,1,0.649
+cs_office · wi_278 · hileci var,Player_10,2,0.278
+cs_office · wi_278 · hileci var,Player_10,3,0.704
+cs_office · wi_278 · hileci var,Player_10,4,0.237
+cs_office · wi_278 · hileci var,Player_10,5,0.587
+cs_office · wi_278 · hileci var,Player_10,6,0.415
+cs_office · wi_278 · hileci var,Player_10,7,0.506
+cs_office · wi_278 · hileci var,Player_10,8,0.255
+cs_office · wi_278 · hileci var,Player_10,9,0.588
+cs_office · wi_278 · hileci var,Player_10,10,0.751
+cs_office · wi_278 · hileci var,Player_10,11,0.298
+cs_office · wi_278 · hileci var,Player_10,12,0.809
+cs_office · wi_278 · hileci var,Player_10,13,0.642
+cs_office · wi_278 · hileci var,Player_3,1,0.333
+cs_office · wi_278 · hileci var,Player_3,2,0.357
+cs_office · wi_278 · hileci var,Player_3,3,0.602
+cs_office · wi_278 · hileci var,Player_3,4,0.341
+cs_office · wi_278 · hileci var,Player_3,5,0.199
+cs_office · wi_278 · hileci var,Player_3,6,0.449
+cs_office · wi_278 · hileci var,Player_3,7,0.255
+cs_office · wi_278 · hileci var,Player_3,8,0.255
+cs_office · wi_278 · hileci var,Player_3,9,0.432
+cs_office · wi_278 · hileci var,Player_3,10,0.445
+cs_office · wi_278 · hileci var,Player_3,11,0.47
+cs_office · wi_278 · hileci var,Player_3,12,0.312
+cs_office · wi_278 · hileci var,Player_3,13,0.427
+cs_office · wi_278 · hileci var,Player_6,1,0.209
+cs_office · wi_278 · hileci var,Player_6,2,0.115
+cs_office · wi_278 · hileci var,Player_6,3,0.312
+cs_office · wi_278 · hileci var,Player_6,4,0.139
+cs_office · wi_278 · hileci var,Player_6,5,0.587
+cs_office · wi_278 · hileci var,Player_6,6,0.592
+cs_office · wi_278 · hileci var,Player_6,7,0.576
+cs_office · wi_278 · hileci var,Player_6,8,0.082
+cs_office · wi_278 · hileci var,Player_6,9,0.186
+cs_office · wi_278 · hileci var,Player_6,10,0.614
+cs_office · wi_278 · hileci var,Player_6,11,0.266
+cs_office · wi_278 · hileci var,Player_6,12,0.235
+cs_office · wi_278 · hileci var,Player_6,13,0.467
+cs_office · wi_278 · hileci var,Player_4,1,0.148
+cs_office · wi_278 · hileci var,Player_4,2,0.226
+cs_office · wi_278 · hileci var,Player_4,3,0.216
+cs_office · wi_278 · hileci var,Player_4,4,0.365
+cs_office · wi_278 · hileci var,Player_4,5,0.314
+cs_office · wi_278 · hileci var,Player_4,6,0.299
+cs_office · wi_278 · hileci var,Player_4,7,0.447
+cs_office · wi_278 · hileci var,Player_4,8,0.425
+cs_office · wi_278 · hileci var,Player_4,9,0.234
+cs_office · wi_278 · hileci var,Player_4,10,0.229
+cs_office · wi_278 · hileci var,Player_4,11,0.577
+cs_office · wi_278 · hileci var,Player_4,12,0.353
+cs_office · wi_278 · hileci var,Player_4,13,0.203
+cs_office · wi_278 · hileci var,Player_2,1,0.486
+cs_office · wi_278 · hileci var,Player_2,2,0.363
+cs_office · wi_278 · hileci var,Player_2,3,0.139
+cs_office · wi_278 · hileci var,Player_2,4,0.177
+cs_office · wi_278 · hileci var,Player_2,5,0.283
+cs_office · wi_278 · hileci var,Player_2,6,0.192
+cs_office · wi_278 · hileci var,Player_2,7,0.151
+cs_office · wi_278 · hileci var,Player_2,8,0.185
+cs_office · wi_278 · hileci var,Player_2,9,0.413
+cs_office · wi_278 · hileci var,Player_2,10,0.566
+cs_office · wi_278 · hileci var,Player_2,11,0.302
+cs_office · wi_278 · hileci var,Player_2,12,0.414
+cs_office · wi_278 · hileci var,Player_2,13,0.189
+cs_office · wi_278 · hileci var,Player_5,1,0.12
+cs_office · wi_278 · hileci var,Player_5,2,0.218
+cs_office · wi_278 · hileci var,Player_5,3,0.233
+cs_office · wi_278 · hileci var,Player_5,4,0.038
+cs_office · wi_278 · hileci var,Player_5,5,0.076
+cs_office · wi_278 · hileci var,Player_5,6,0.213
+cs_office · wi_278 · hileci var,Player_5,7,0.232
+cs_office · wi_278 · hileci var,Player_5,8,0.407
+cs_office · wi_278 · hileci var,Player_5,9,0.182
+cs_office · wi_278 · hileci var,Player_5,10,0.306
+cs_office · wi_278 · hileci var,Player_5,11,0.152
+cs_office · wi_278 · hileci var,Player_5,12,0.216
+cs_office · wi_278 · hileci var,Player_5,13,0.206
+de_dust2 · wi_32 · hileci var,Player_1,1,0.736
+de_dust2 · wi_32 · hileci var,Player_1,2,0.798
+de_dust2 · wi_32 · hileci var,Player_1,3,0.43
+de_dust2 · wi_32 · hileci var,Player_1,4,0.689
+de_dust2 · wi_32 · hileci var,Player_1,5,0.812
+de_dust2 · wi_32 · hileci var,Player_1,6,0.79
+de_dust2 · wi_32 · hileci var,Player_1,7,0.768
+de_dust2 · wi_32 · hileci var,Player_1,8,0.551
+de_dust2 · wi_32 · hileci var,Player_1,9,0.615
+de_dust2 · wi_32 · hileci var,Player_1,10,0.804
+de_dust2 · wi_32 · hileci var,Player_1,11,0.257
+de_dust2 · wi_32 · hileci var,Player_1,12,0.722
+de_dust2 · wi_32 · hileci var,Player_1,13,0.744
+de_dust2 · wi_32 · hileci var,Player_1,14,0.614
+de_dust2 · wi_32 · hileci var,Player_2,1,0.69
+de_dust2 · wi_32 · hileci var,Player_2,2,0.493
+de_dust2 · wi_32 · hileci var,Player_2,3,0.511
+de_dust2 · wi_32 · hileci var,Player_2,4,0.858
+de_dust2 · wi_32 · hileci var,Player_2,5,0.546
+de_dust2 · wi_32 · hileci var,Player_2,6,0.713
+de_dust2 · wi_32 · hileci var,Player_2,7,0.438
+de_dust2 · wi_32 · hileci var,Player_2,8,0.35
+de_dust2 · wi_32 · hileci var,Player_2,9,0.563
+de_dust2 · wi_32 · hileci var,Player_2,10,0.792
+de_dust2 · wi_32 · hileci var,Player_2,11,0.501
+de_dust2 · wi_32 · hileci var,Player_2,12,0.779
+de_dust2 · wi_32 · hileci var,Player_2,13,0.744
+de_dust2 · wi_32 · hileci var,Player_2,14,0.719
+de_dust2 · wi_32 · hileci var,Player_6,1,0.232
+de_dust2 · wi_32 · hileci var,Player_6,2,0.414
+de_dust2 · wi_32 · hileci var,Player_6,3,0.334
+de_dust2 · wi_32 · hileci var,Player_6,4,0.67
+de_dust2 · wi_32 · hileci var,Player_6,5,0.299
+de_dust2 · wi_32 · hileci var,Player_6,6,0.798
+de_dust2 · wi_32 · hileci var,Player_6,7,0.196
+de_dust2 · wi_32 · hileci var,Player_6,8,0.787
+de_dust2 · wi_32 · hileci var,Player_6,9,0.427
+de_dust2 · wi_32 · hileci var,Player_6,10,0.385
+de_dust2 · wi_32 · hileci var,Player_6,11,0.277
+de_dust2 · wi_32 · hileci var,Player_6,12,0.647
+de_dust2 · wi_32 · hileci var,Player_6,13,0.216
+de_dust2 · wi_32 · hileci var,Player_6,14,0.109
+de_dust2 · wi_32 · hileci var,Player_5,1,0.498
+de_dust2 · wi_32 · hileci var,Player_5,2,0.291
+de_dust2 · wi_32 · hileci var,Player_5,3,0.518
+de_dust2 · wi_32 · hileci var,Player_5,4,0.652
+de_dust2 · wi_32 · hileci var,Player_5,5,0.405
+de_dust2 · wi_32 · hileci var,Player_5,6,0.253
+de_dust2 · wi_32 · hileci var,Player_5,7,0.217
+de_dust2 · wi_32 · hileci var,Player_5,8,0.294
+de_dust2 · wi_32 · hileci var,Player_5,9,0.359
+de_dust2 · wi_32 · hileci var,Player_5,10,0.617
+de_dust2 · wi_32 · hileci var,Player_5,11,0.286
+de_dust2 · wi_32 · hileci var,Player_5,12,0.732
+de_dust2 · wi_32 · hileci var,Player_5,13,0.321
+de_dust2 · wi_32 · hileci var,Player_5,14,0.225
+de_dust2 · wi_32 · hileci var,Player_10,1,0.082
+de_dust2 · wi_32 · hileci var,Player_10,2,0.294
+de_dust2 · wi_32 · hileci var,Player_10,3,0.429
+de_dust2 · wi_32 · hileci var,Player_10,4,0.333
+de_dust2 · wi_32 · hileci var,Player_10,5,0.624
+de_dust2 · wi_32 · hileci var,Player_10,6,0.288
+de_dust2 · wi_32 · hileci var,Player_10,7,0.164
+de_dust2 · wi_32 · hileci var,Player_10,8,0.254
+de_dust2 · wi_32 · hileci var,Player_10,9,0.565
+de_dust2 · wi_32 · hileci var,Player_10,10,0.751
+de_dust2 · wi_32 · hileci var,Player_10,11,0.376
+de_dust2 · wi_32 · hileci var,Player_10,12,0.471
+de_dust2 · wi_32 · hileci var,Player_10,13,0.325
+de_dust2 · wi_32 · hileci var,Player_10,14,0.166
+de_dust2 · wi_32 · hileci var,Player_3,1,0.162
+de_dust2 · wi_32 · hileci var,Player_3,2,0.283
+de_dust2 · wi_32 · hileci var,Player_3,3,0.563
+de_dust2 · wi_32 · hileci var,Player_3,4,0.106
+de_dust2 · wi_32 · hileci var,Player_3,5,0.242
+de_dust2 · wi_32 · hileci var,Player_3,6,0.364
+de_dust2 · wi_32 · hileci var,Player_3,7,0.095
+de_dust2 · wi_32 · hileci var,Player_3,8,0.308
+de_dust2 · wi_32 · hileci var,Player_3,9,0.348
+de_dust2 · wi_32 · hileci var,Player_3,10,0.335
+de_dust2 · wi_32 · hileci var,Player_3,11,0.31
+de_dust2 · wi_32 · hileci var,Player_3,12,0.65
+de_dust2 · wi_32 · hileci var,Player_3,13,0.133
+de_dust2 · wi_32 · hileci var,Player_3,14,0.873
+de_dust2 · wi_32 · hileci var,Player_4,1,0.154
+de_dust2 · wi_32 · hileci var,Player_4,2,0.052
+de_dust2 · wi_32 · hileci var,Player_4,3,0.079
+de_dust2 · wi_32 · hileci var,Player_4,4,0.471
+de_dust2 · wi_32 · hileci var,Player_4,5,0.095
+de_dust2 · wi_32 · hileci var,Player_4,6,0.237
+de_dust2 · wi_32 · hileci var,Player_4,7,0.661
+de_dust2 · wi_32 · hileci var,Player_4,8,0.561
+de_dust2 · wi_32 · hileci var,Player_4,9,0.308
+de_dust2 · wi_32 · hileci var,Player_4,10,0.56
+de_dust2 · wi_32 · hileci var,Player_4,11,0.316
+de_dust2 · wi_32 · hileci var,Player_4,12,0.305
+de_dust2 · wi_32 · hileci var,Player_4,13,0.553
+de_dust2 · wi_32 · hileci var,Player_4,14,0.363
+de_dust2 · wi_32 · hileci var,Player_9,1,0.547
+de_dust2 · wi_32 · hileci var,Player_9,2,0.317
+de_dust2 · wi_32 · hileci var,Player_9,3,0.312
+de_dust2 · wi_32 · hileci var,Player_9,4,0.096
+de_dust2 · wi_32 · hileci var,Player_9,5,0.507
+de_dust2 · wi_32 · hileci var,Player_9,6,0.204
+de_dust2 · wi_32 · hileci var,Player_9,7,0.211
+de_dust2 · wi_32 · hileci var,Player_9,8,0.243
+de_dust2 · wi_32 · hileci var,Player_9,9,0.194
+de_dust2 · wi_32 · hileci var,Player_9,10,0.346
+de_dust2 · wi_32 · hileci var,Player_9,11,0.251
+de_dust2 · wi_32 · hileci var,Player_9,12,0.454
+de_dust2 · wi_32 · hileci var,Player_9,13,0.731
+de_dust2 · wi_32 · hileci var,Player_9,14,0.083
+de_dust2 · wi_32 · hileci var,Player_8,1,0.117
+de_dust2 · wi_32 · hileci var,Player_8,2,0.328
+de_dust2 · wi_32 · hileci var,Player_8,3,0.117
+de_dust2 · wi_32 · hileci var,Player_8,4,0.207
+de_dust2 · wi_32 · hileci var,Player_8,5,0.047
+de_dust2 · wi_32 · hileci var,Player_8,6,0.045
+de_dust2 · wi_32 · hileci var,Player_8,7,0.237
+de_dust2 · wi_32 · hileci var,Player_8,8,0.433
+de_dust2 · wi_32 · hileci var,Player_8,9,0.37
+de_dust2 · wi_32 · hileci var,Player_8,10,0.44
+de_dust2 · wi_32 · hileci var,Player_8,11,0.771
+de_dust2 · wi_32 · hileci var,Player_8,12,0.357
+de_dust2 · wi_32 · hileci var,Player_8,13,0.268
+de_dust2 · wi_32 · hileci var,Player_8,14,0.345
+de_dust2 · wi_32 · hileci var,Player_7,1,0.214
+de_dust2 · wi_32 · hileci var,Player_7,2,0.393
+de_dust2 · wi_32 · hileci var,Player_7,3,0.185
+de_dust2 · wi_32 · hileci var,Player_7,4,0.198
+de_dust2 · wi_32 · hileci var,Player_7,5,0.22
+de_dust2 · wi_32 · hileci var,Player_7,6,0.243
+de_dust2 · wi_32 · hileci var,Player_7,7,0.179
+de_dust2 · wi_32 · hileci var,Player_7,8,0.154
+de_dust2 · wi_32 · hileci var,Player_7,9,0.277
+de_dust2 · wi_32 · hileci var,Player_7,10,0.363
+de_dust2 · wi_32 · hileci var,Player_7,11,0.425
+de_dust2 · wi_32 · hileci var,Player_7,12,0.53
+de_dust2 · wi_32 · hileci var,Player_7,13,0.184
+de_dust2 · wi_32 · hileci var,Player_7,14,0.244

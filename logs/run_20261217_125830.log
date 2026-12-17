@@ -1,0 +1,94 @@
+2026-12-17 12:58:30 | INFO    | Orkestratör başladı. Adımlar: ['preprocess', 'analysis']
+2026-12-17 12:58:30 | INFO    | ======================================================================
+2026-12-17 12:58:30 | INFO    | ADIM BAŞLADI: preprocess
+2026-12-17 12:58:31 | INFO    | Ham: 446 örnek, 121 hileci
+2026-12-17 12:58:31 | INFO    | 3 round'dan kısa olduğu için çıkarılan maçlar: ['wi_291', 'no_455']
+2026-12-17 12:58:31 | INFO    | Etiket stratejisi 'clean_matches': 259 örnek (120 pozitif / 139 negatif), 43 maç
+2026-12-17 12:58:31 | INFO    | Eksik oranı >%50 olduğu için atılan: []
+2026-12-17 12:58:31 | INFO    | Yarı-sabit (tek değer >%95) olduğu için atılan: {}
+2026-12-17 12:58:31 | INFO    | Çarpıklık (skewness) — |skew|>1 olanlar ağır kuyruklu, bu yüzden Yeo-Johnson seçildi:
+kills_per_round           1.05
+kill_distance_mean        1.25
+adr                       1.46
+airborne_ratio            1.70
+reaction_time_median      1.78
+mouse_active_ratio        1.88
+aim_accel_p95             2.21
+kd_ratio                  2.77
+snap_rate                 4.25
+aim_speed_p95             4.27
+aim_speed_mean            4.82
+aim_accel_mean            4.84
+thrusmoke_kill_ratio      5.33
+aim_no_mouse_ratio        5.58
+blind_kill_ratio          6.11
+air_kill_ratio            7.14
+aim_speed_std             8.02
+prekill_rotation_mean    10.20
+aim_speed_p99            11.02
+prekill_settle_mean      14.64
+prekill_flick_mean       14.73
+2026-12-17 12:58:32 | INFO    | ADIM BİTTİ: preprocess (2.3 sn)
+2026-12-17 12:58:32 | INFO    | ======================================================================
+2026-12-17 12:58:32 | INFO    | ADIM BAŞLADI: analysis
+2026-12-17 12:58:33 | INFO    | Tek değişkenli analiz: 21/31 feature BH-düzeltmeli p<0.05 ile anlamlı
+2026-12-17 12:58:33 | INFO    | 
+                     feature    auc       direction  p_adj_BH  mutual_info
+              head_hit_ratio 0.8454 hilecide yüksek    0.0000       0.1624
+reaction_unspotted_hit_ratio 0.8195 hilecide yüksek    0.0000       0.1652
+                    accuracy 0.8028 hilecide yüksek    0.0000       0.1673
+            deaths_per_round 0.2029  hilecide düşük    0.0000       0.1923
+        unspotted_kill_ratio 0.7940 hilecide yüksek    0.0000       0.1595
+                    kd_ratio 0.7871 hilecide yüksek    0.0000       0.1856
+               hs_kill_ratio 0.7073 hilecide yüksek    0.0000       0.0878
+         wallbang_kill_ratio 0.7071 hilecide yüksek    0.0000       0.0403
+              airborne_ratio 0.6884 hilecide yüksek    0.0000       0.1176
+        reaction_time_median 0.3415  hilecide düşük    0.0000       0.0981
+                         adr 0.6538 hilecide yüksek    0.0001       0.0538
+               aim_speed_p99 0.3540  hilecide düşük    0.0001       0.0082
+             aim_still_ratio 0.6386 hilecide yüksek    0.0003       0.0000
+             kills_per_round 0.6380 hilecide yüksek    0.0003       0.0820
+          kill_distance_mean 0.6352 hilecide yüksek    0.0004       0.0378
+          mouse_active_ratio 0.3809  hilecide düşük    0.0019       0.0490
+              aim_speed_mean 0.4098  hilecide düşük    0.0201       0.0264
+               aim_speed_p95 0.4108  hilecide düşük    0.0207       0.0014
+               aim_accel_p95 0.4152  hilecide düşük    0.0276       0.0000
+          aim_no_mouse_ratio 0.5681 hilecide yüksek    0.0832       0.0197
+            blind_kill_ratio 0.5524 hilecide yüksek    0.0129       0.0116
+              air_kill_ratio 0.5483 hilecide yüksek    0.0154       0.0000
+              aim_accel_mean 0.4564  hilecide düşük    0.2930       0.0118
+               aim_speed_std 0.5426 hilecide yüksek    0.2942       0.0007
+             yaw_pitch_ratio 0.5350 hilecide yüksek    0.3934       0.0281
+               velocity_mean 0.5342 hilecide yüksek    0.3934       0.0369
+        thrusmoke_kill_ratio 0.5312 hilecide yüksek    0.2401       0.0000
+          prekill_flick_mean 0.5287 hilecide yüksek    0.4722       0.0455
+                   snap_rate 0.4724  hilecide düşük    0.4753       0.0584
+         prekill_settle_mean 0.5139 hilecide yüksek    0.7228       0.0141
+       prekill_rotation_mean 0.4984  hilecide düşük    0.9648       0.0000
+2026-12-17 12:58:33 | INFO    | |rho|>0.85 gereksiz çiftler: [('aim_speed_mean', 'aim_speed_p95', np.float64(0.966)), ('aim_speed_mean', 'aim_speed_p99', np.float64(0.887)), ('aim_accel_p95', 'aim_accel_mean', np.float64(0.957)), ('kills_per_round', 'adr', np.float64(0.946))]
+2026-12-17 12:58:33 | INFO    | k seçimi için 3x5 = 15 gruplu fold
+2026-12-17 12:58:41 | INFO    | Gereksizlik sonrası fold başına aday sayısı: [28, 28, 25, 27, 28, 27, 27, 27, 28, 26, 28, 28, 26, 27, 28] → denenecek k: [3, 5, 8, 10, 12, 15, 20, 25]
+2026-12-17 12:58:54 | INFO    | k= 3: KNN=0.800, RandomForest=0.823, XGBoost=0.795, IsolationForest=0.705
+2026-12-17 12:59:09 | INFO    | k= 5: KNN=0.806, RandomForest=0.832, XGBoost=0.840, IsolationForest=0.748
+2026-12-17 12:59:27 | INFO    | k= 8: KNN=0.840, RandomForest=0.855, XGBoost=0.851, IsolationForest=0.822
+2026-12-17 12:59:45 | INFO    | k=10: KNN=0.812, RandomForest=0.852, XGBoost=0.855, IsolationForest=0.801
+2026-12-17 13:00:06 | INFO    | k=12: KNN=0.809, RandomForest=0.853, XGBoost=0.859, IsolationForest=0.789
+2026-12-17 13:00:28 | INFO    | k=15: KNN=0.798, RandomForest=0.850, XGBoost=0.863, IsolationForest=0.770
+2026-12-17 13:00:55 | INFO    | k=20: KNN=0.766, RandomForest=0.849, XGBoost=0.861, IsolationForest=0.744
+2026-12-17 13:01:24 | INFO    | k=25: KNN=0.789, RandomForest=0.847, XGBoost=0.852, IsolationForest=0.770
+2026-12-17 13:01:24 | INFO    | k eğrisi (denetimli 3 modelin ort. PR-AUC):
+      mean     std  count      se
+k                                
+3   0.8057  0.0794     15  0.0205
+5   0.8263  0.0688     15  0.0178
+8   0.8485  0.0770     15  0.0199
+10  0.8397  0.0747     15  0.0193
+12  0.8401  0.0794     15  0.0205
+15  0.8371  0.0797     15  0.0206
+20  0.8254  0.0837     15  0.0216
+25  0.8293  0.0854     15  0.0220
+2026-12-17 13:01:24 | INFO    | En iyi k=8 (PR-AUC=0.849); 1-SE eşiği=0.829 → SEÇİLEN k=8
+2026-12-17 13:01:25 | INFO    | Seçilen 8 feature: ['head_hit_ratio', 'deaths_per_round', 'accuracy', 'reaction_unspotted_hit_ratio', 'kd_ratio', 'unspotted_kill_ratio', 'airborne_ratio', 'hs_kill_ratio']
+2026-12-17 13:01:25 | INFO    | Fold kararlılığı (kaç fold'da ilk k'da, /15): {'head_hit_ratio': 15, 'deaths_per_round': 15, 'accuracy': 15, 'reaction_unspotted_hit_ratio': 15, 'kd_ratio': 13, 'unspotted_kill_ratio': 12, 'airborne_ratio': 15, 'hs_kill_ratio': 7, 'reaction_time_median': 5, 'adr': 0, 'wallbang_kill_ratio': 5, 'mouse_active_ratio': 1, 'aim_speed_p99': 0, 'snap_rate': 0, 'aim_still_ratio': 0, 'kill_distance_mean': 2, 'aim_no_mouse_ratio': 0, 'yaw_pitch_ratio': 0, 'prekill_flick_mean': 0, 'velocity_mean': 0, 'aim_speed_std': 0, 'aim_accel_p95': 0, 'aim_speed_p95': 0, 'blind_kill_ratio': 0, 'prekill_settle_mean': 0, 'prekill_rotation_mean': 0, 'air_kill_ratio': 0, 'thrusmoke_kill_ratio': 0}
+2026-12-17 13:01:25 | INFO    | ADIM BİTTİ: analysis (173.1 sn)
+2026-12-17 13:01:25 | INFO    | Orkestratör tamamlandı.

@@ -1,0 +1,30 @@
+2026-12-17 12:46:16 | INFO    | Orkestratör başladı. Adımlar: ['download']
+2026-12-17 12:46:16 | INFO    | ======================================================================
+2026-12-17 12:46:16 | INFO    | ADIM BAŞLADI: download
+2026-12-17 12:46:17 | INFO    | with_cheater_present: toplam 317 maç, boyut filtresi sonrası 174, seçilen 30 -> ['8', '17', '29', '32', '39', '45', '50', '56', '61', '73', '85', '96', '100', '113', '121', '136', '142', '150', '152', '163', '167', '186', '193', '201', '236', '247', '269', '287', '291', '316']
+2026-12-17 12:46:20 | INFO    |   indirildi: with_cheater_present/8.parquet
+2026-12-17 12:46:22 | INFO    |   indirildi: with_cheater_present/8.json
+2026-12-17 12:46:23 | INFO    |   indirildi: with_cheater_present/17.parquet
+2026-12-17 12:46:24 | INFO    |   indirildi: with_cheater_present/17.json
+2026-12-17 12:46:29 | INFO    |   indirildi: with_cheater_present/29.parquet
+2026-12-17 12:46:30 | INFO    |   indirildi: with_cheater_present/29.json
+2026-12-17 12:46:35 | INFO    |   indirildi: with_cheater_present/32.parquet
+2026-12-17 12:46:36 | INFO    |   indirildi: with_cheater_present/32.json
+2026-12-17 12:46:41 | INFO    |   indirildi: with_cheater_present/39.parquet
+2026-12-17 12:46:42 | INFO    |   indirildi: with_cheater_present/39.json
+2026-12-17 12:46:46 | INFO    |   indirildi: with_cheater_present/45.parquet
+2026-12-17 12:46:47 | INFO    |   indirildi: with_cheater_present/45.json
+2026-12-17 12:46:51 | INFO    |   indirildi: with_cheater_present/50.parquet
+2026-12-17 12:46:53 | INFO    |   indirildi: with_cheater_present/50.json
+2026-12-17 12:46:57 | INFO    |   indirildi: with_cheater_present/56.parquet
+2026-12-17 12:46:58 | INFO    |   indirildi: with_cheater_present/56.json
+2026-12-17 12:47:03 | INFO    |   indirildi: with_cheater_present/61.parquet
+2026-12-17 12:47:04 | INFO    |   indirildi: with_cheater_present/61.json
+2026-12-17 12:47:08 | INFO    |   indirildi: with_cheater_present/73.parquet
+2026-12-17 12:47:09 | INFO    |   indirildi: with_cheater_present/73.json
+2026-12-17 12:47:13 | INFO    |   indirildi: with_cheater_present/85.parquet
+2026-12-17 12:47:14 | INFO    |   indirildi: with_cheater_present/85.json
+2026-12-17 12:47:19 | INFO    |   indirildi: with_cheater_present/96.parquet
+2026-12-17 12:47:21 | INFO    |   indirildi: with_cheater_present/96.json
+2026-12-17 12:47:21 | INFO    |   zaten var: with_cheater_present/100.parquet
+2026-12-17 12:47:21 | INFO    |   zaten var: with_cheater_present/100.json

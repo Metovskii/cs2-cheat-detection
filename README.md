@@ -53,6 +53,26 @@ python run_pipeline.py --steps compare final_test report   # sadece modelleri ye
 
 ## Boru hattı (orkestratör: `run_pipeline.py`)
 
+```mermaid
+flowchart LR
+    subgraph V["Veri"]
+        A1["1 · download<br/>örneklem"] --> A2["2 · split<br/>🔒 test kilidi"] --> A3["3 · round_features<br/>33 feature"]
+    end
+    subgraph Y["Yöntem (yalnız dev)"]
+        B4["4 · design<br/>kısayol teşhisi"] --> B5["5 · preprocess<br/>kalite + normalizasyon"] --> B6["6 · analysis<br/>k = 10 (1-SE)"] --> B7["7 · compare<br/>5×5 CV + testler"]
+    end
+    subgraph D["Değerlendirme"]
+        C8["8 · final_test<br/>🔓 test bir kez"] --> C9["9 · robustness<br/>sağlamlık"] --> C10["10 · strengthen<br/>ek kanıt"] --> C11["11 · external<br/>🔓 67 yeni maç"] --> C12["12 · report<br/>REPORT.md"]
+    end
+    A3 --> B4
+    B7 --> C8
+    classDef lock fill:#14181F,color:#F4F2EC,stroke:#14181F
+    class A2,C8,C11 lock
+```
+
+Koyu kutular verinin kilitlendiği ve bir kez açıldığı yerler: test maçları 2. adımda ayrılıp yalnız 8. adımda açılır;
+dış doğrulama maçları 11. adıma kadar hiç görülmez. Tüm seçimler (tasarım, feature sayısı, hiperparametreler, eşikler) 4–7. adımlarda yalnız dev verisiyle yapılır.
+
 | Adım | Modül | Ne yapar |
 |---|---|---|
 | `download` | `src/download.py` | Seed'li örneklem: 100 hileci-içeren + ≤100 hilecisiz maç (parquet ≤45 MB) |
